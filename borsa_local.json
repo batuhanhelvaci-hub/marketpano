@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T11:30:45.793347+00:00",
+  "generated_at": "2026-12-03T10:58:47.580179+00:00",
   "kapsam": "Yerel Binance+Bybit",
   "exchanges": [
     "Binance",
@@ -10,15 +10,15 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "rank": 1,
-      "market_cap_usd": 1233619100636.101,
+      "market_cap_usd": 1062659745388.7283,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 10760600550.19,
-          "open_interest_usd": 5681529355.4019
+          "perp_volume_usd": 27322257540.1,
+          "open_interest_usd": 6240928971.8336
         },
         "Bybit": {
-          "perp_volume_usd": 4383904515.3578,
-          "open_interest_usd": 4155871498.01
+          "perp_volume_usd": 11518372284.0054,
+          "open_interest_usd": 4065624287.77
         }
       }
     },
@@ -26,15 +26,15 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "rank": 2,
-      "market_cap_usd": 210708009783.7486,
+      "market_cap_usd": 185771229686.9358,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 5800195922.22,
-          "open_interest_usd": 4042826739.6308393
+          "perp_volume_usd": 12374814020.11,
+          "open_interest_usd": 4149561244.8735003
         },
         "Bybit": {
-          "perp_volume_usd": 1337665572.6211,
-          "open_interest_usd": 1319890222.84
+          "perp_volume_usd": 3155853903.1155,
+          "open_interest_usd": 1267116313.24
         }
       }
     },
@@ -42,38 +42,38 @@
       "symbol": "USDT",
       "name": "Tether USDt",
       "rank": 3,
-      "market_cap_usd": 174627835674.76596,
+      "market_cap_usd": 172998929374.087,
       "exchanges": {}
-    },
-    {
-      "symbol": "BNB",
-      "name": "BNB",
-      "rank": 4,
-      "market_cap_usd": 73111207005.57411,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 213077990.556,
-          "open_interest_usd": 284596733.7408
-        },
-        "Bybit": {
-          "perp_volume_usd": 13170742.5454,
-          "open_interest_usd": 70222493.13
-        }
-      }
     },
     {
       "symbol": "USDC",
       "name": "USDC",
-      "rank": 5,
-      "market_cap_usd": 68502306644.539024,
+      "rank": 4,
+      "market_cap_usd": 68400136670.677986,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 3103525.793013,
-          "open_interest_usd": 7886518.20768
+          "perp_volume_usd": 3120181.458684,
+          "open_interest_usd": 7531617.5768989995
         },
         "Bybit": {
-          "perp_volume_usd": 2503400.0211,
-          "open_interest_usd": 11586021.44
+          "perp_volume_usd": 807805.4213,
+          "open_interest_usd": 10637638.55
+        }
+      }
+    },
+    {
+      "symbol": "BNB",
+      "name": "BNB",
+      "rank": 5,
+      "market_cap_usd": 67397710146.16081,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 393131606.915,
+          "open_interest_usd": 277933593.3936
+        },
+        "Bybit": {
+          "perp_volume_usd": 39486418.9567,
+          "open_interest_usd": 78059069.36
         }
       }
     },
@@ -81,15 +81,15 @@
       "symbol": "XRP",
       "name": "XRP",
       "rank": 6,
-      "market_cap_usd": 59665599701.649864,
+      "market_cap_usd": 55842647038.01643,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 427467031.2844,
-          "open_interest_usd": 256529348.09726003
+          "perp_volume_usd": 849112464.2799,
+          "open_interest_usd": 253612678.80312
         },
         "Bybit": {
-          "perp_volume_usd": 150666153.2327,
-          "open_interest_usd": 182424038.46
+          "perp_volume_usd": 344042206.214,
+          "open_interest_usd": 163543880.74
         }
       }
     },
@@ -97,15 +97,15 @@
       "symbol": "SOL",
       "name": "Solana",
       "rank": 7,
-      "market_cap_usd": 42863777193.175026,
+      "market_cap_usd": 38315326052.278,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 973219420.2339,
-          "open_interest_usd": 569824428.9582001
+          "perp_volume_usd": 2329955604.7514,
+          "open_interest_usd": 579562648.7969999
         },
         "Bybit": {
-          "perp_volume_usd": 301737878.598,
-          "open_interest_usd": 418694233.74
+          "perp_volume_usd": 750654612.62,
+          "open_interest_usd": 365097090.86
         }
       }
     },
@@ -113,15 +113,15 @@
       "symbol": "TRX",
       "name": "TRON",
       "rank": 8,
-      "market_cap_usd": 29194210400.057617,
+      "market_cap_usd": 27253242547.780952,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 22616173.69465,
-          "open_interest_usd": 66658151.17799
+          "perp_volume_usd": 37989146.42918,
+          "open_interest_usd": 60344236.372320004
         },
         "Bybit": {
-          "perp_volume_usd": 4602818.9146,
-          "open_interest_usd": 58186613.62
+          "perp_volume_usd": 7786377.355,
+          "open_interest_usd": 59076951.5
         }
       }
     },
@@ -129,15 +129,15 @@
       "symbol": "HYPE",
       "name": "Hyperliquid",
       "rank": 9,
-      "market_cap_usd": 16140083816.279312,
+      "market_cap_usd": 15101370392.245684,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 328124111.26814,
-          "open_interest_usd": 280353143.40510005
+          "perp_volume_usd": 897380813.23276,
+          "open_interest_usd": 254544220.59065998
         },
         "Bybit": {
-          "perp_volume_usd": 101717124.6316,
-          "open_interest_usd": 201124185.71
+          "perp_volume_usd": 314178509.3858,
+          "open_interest_usd": 204505877.61
         }
       }
     },
@@ -145,70 +145,70 @@
       "symbol": "ZEC",
       "name": "Zcash",
       "rank": 10,
-      "market_cap_usd": 13397206863.541954,
+      "market_cap_usd": 12149234669.253355,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 855835929.92,
-          "open_interest_usd": 375504781.4757
+          "perp_volume_usd": 1769164954.26,
+          "open_interest_usd": 357036007.19181
         },
         "Bybit": {
-          "perp_volume_usd": 170144204.4995,
-          "open_interest_usd": 125673676.72
-        }
-      }
-    },
-    {
-      "symbol": "XMR",
-      "name": "Monero",
-      "rank": 11,
-      "market_cap_usd": 9467363923.994623,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 32233275.26,
-          "open_interest_usd": 41338358.204220004
-        },
-        "Bybit": {
-          "perp_volume_usd": 9076380.3892,
-          "open_interest_usd": 28285496.24
+          "perp_volume_usd": 347500922.6765,
+          "open_interest_usd": 120104496.29
         }
       }
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "rank": 12,
-      "market_cap_usd": 8738652542.782589,
+      "rank": 11,
+      "market_cap_usd": 8521348920.405994,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 155530613.87277,
-          "open_interest_usd": 127902680.2716
+          "perp_volume_usd": 387392902.01324,
+          "open_interest_usd": 132912911.02698
         },
         "Bybit": {
-          "perp_volume_usd": 34665569.4965,
-          "open_interest_usd": 81361470.35
+          "perp_volume_usd": 88516980.2497,
+          "open_interest_usd": 66309948.07
         }
       }
     },
     {
       "symbol": "LEO",
       "name": "UNUS SED LEO",
-      "rank": 13,
-      "market_cap_usd": 8412775510.603633,
+      "rank": 12,
+      "market_cap_usd": 8417991290.916356,
       "exchanges": {}
+    },
+    {
+      "symbol": "XMR",
+      "name": "Monero",
+      "rank": 13,
+      "market_cap_usd": 6514834795.534065,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 67362817.25,
+          "open_interest_usd": 33072967.334000003
+        },
+        "Bybit": {
+          "perp_volume_usd": 28445324.5514,
+          "open_interest_usd": 27153049.8
+        }
+      }
     },
     {
       "symbol": "LINK",
       "name": "Chainlink",
       "rank": 14,
-      "market_cap_usd": 6854810130.617524,
+      "market_cap_usd": 6402126519.658847,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 64659758.345,
-          "open_interest_usd": 62334912.50853
+          "perp_volume_usd": 149281320.03,
+          "open_interest_usd": 64259762.0145
         },
         "Bybit": {
-          "perp_volume_usd": 15607162.7109,
-          "open_interest_usd": 41480408.99
+          "perp_volume_usd": 38694625.0632,
+          "open_interest_usd": 40032237.88
         }
       }
     },
@@ -216,15 +216,15 @@
       "symbol": "ADA",
       "name": "Cardano",
       "rank": 15,
-      "market_cap_usd": 5372069797.919509,
+      "market_cap_usd": 5025848570.743146,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 86281973.7344,
-          "open_interest_usd": 60546010.8001
+          "perp_volume_usd": 194898955.8909,
+          "open_interest_usd": 52729638.5133
         },
         "Bybit": {
-          "perp_volume_usd": 25650923.3929,
-          "open_interest_usd": 37639315.07
+          "perp_volume_usd": 67187003.5332,
+          "open_interest_usd": 36135801.85
         }
       }
     },
@@ -232,66 +232,66 @@
       "symbol": "USDE",
       "name": "Ethena USDe",
       "rank": 16,
-      "market_cap_usd": 4870449810.807492,
+      "market_cap_usd": 4790237021.472064,
       "exchanges": {
         "Bybit": {
-          "perp_volume_usd": 209343.7314,
-          "open_interest_usd": 673704.35
-        }
-      }
-    },
-    {
-      "symbol": "XLM",
-      "name": "Stellar",
-      "rank": 17,
-      "market_cap_usd": 4578046228.639951,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 23279557.01602,
-          "open_interest_usd": 25421024.38767
-        },
-        "Bybit": {
-          "perp_volume_usd": 5370222.9996,
-          "open_interest_usd": 20532183.03
+          "perp_volume_usd": 99719.5421,
+          "open_interest_usd": 664073.26
         }
       }
     },
     {
       "symbol": "DAI",
       "name": "Dai",
-      "rank": 18,
-      "market_cap_usd": 4361346666.45975,
+      "rank": 17,
+      "market_cap_usd": 4309655633.193485,
       "exchanges": {}
-    },
-    {
-      "symbol": "BCH",
-      "name": "Bitcoin Cash",
-      "rank": 19,
-      "market_cap_usd": 4025223582.8203506,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 33879013.41,
-          "open_interest_usd": 44050409.2698
-        },
-        "Bybit": {
-          "perp_volume_usd": 6161899.5067,
-          "open_interest_usd": 22412867.38
-        }
-      }
     },
     {
       "symbol": "NEAR",
       "name": "NEAR Protocol",
-      "rank": 20,
-      "market_cap_usd": 3959481024.1063633,
+      "rank": 18,
+      "market_cap_usd": 4110295842.3045354,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 243942637.219,
-          "open_interest_usd": 160172322.86
+          "perp_volume_usd": 670734385.724,
+          "open_interest_usd": 141387182.768
         },
         "Bybit": {
-          "perp_volume_usd": 81832559.7206,
-          "open_interest_usd": 97211250.37
+          "perp_volume_usd": 252370775.8018,
+          "open_interest_usd": 96382958.87
+        }
+      }
+    },
+    {
+      "symbol": "XLM",
+      "name": "Stellar",
+      "rank": 19,
+      "market_cap_usd": 4027378872.3441296,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 54430118.23828,
+          "open_interest_usd": 24456155.96025
+        },
+        "Bybit": {
+          "perp_volume_usd": 20519291.3665,
+          "open_interest_usd": 18374662.71
+        }
+      }
+    },
+    {
+      "symbol": "BCH",
+      "name": "Bitcoin Cash",
+      "rank": 20,
+      "market_cap_usd": 3970376341.518193,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 67692742.83,
+          "open_interest_usd": 45526687.36139999
+        },
+        "Bybit": {
+          "perp_volume_usd": 12963482.5841,
+          "open_interest_usd": 22414473.9
         }
       }
     },
@@ -299,417 +299,417 @@
       "symbol": "LTC",
       "name": "Litecoin",
       "rank": 21,
-      "market_cap_usd": 3170811314.12705,
+      "market_cap_usd": 3075661048.3279657,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 41365230.0,
-          "open_interest_usd": 48977731.1935
+          "perp_volume_usd": 78980678.42,
+          "open_interest_usd": 44288556.45151
         },
         "Bybit": {
-          "perp_volume_usd": 8945372.738,
-          "open_interest_usd": 44568290.84
-        }
-      }
-    },
-    {
-      "symbol": "CC",
-      "name": "Canton",
-      "rank": 22,
-      "market_cap_usd": 3058706234.0387444,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 5140700.99649,
-          "open_interest_usd": 10424781.45872
-        },
-        "Bybit": {
-          "perp_volume_usd": 1508956.4903,
-          "open_interest_usd": 11386918.46
-        }
-      }
-    },
-    {
-      "symbol": "AVAX",
-      "name": "Avalanche",
-      "rank": 23,
-      "market_cap_usd": 3001576157.5437274,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 47352133.588,
-          "open_interest_usd": 54262293.05
-        },
-        "Bybit": {
-          "perp_volume_usd": 11264593.0248,
-          "open_interest_usd": 38370867.62
-        }
-      }
-    },
-    {
-      "symbol": "UNI",
-      "name": "Uniswap",
-      "rank": 24,
-      "market_cap_usd": 2968681469.3351994,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 104530673.848,
-          "open_interest_usd": 80393660.719
-        },
-        "Bybit": {
-          "perp_volume_usd": 19608780.7263,
-          "open_interest_usd": 26902609.07
-        }
-      }
-    },
-    {
-      "symbol": "GRAM",
-      "name": "Gram (prev. Toncoin)",
-      "rank": 25,
-      "market_cap_usd": 2845992423.5789146,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 12308342.4262,
-          "open_interest_usd": 14262971.382000001
-        },
-        "Bybit": {
-          "perp_volume_usd": 5021348.3747,
-          "open_interest_usd": 19334172.66
+          "perp_volume_usd": 26901680.864,
+          "open_interest_usd": 41294724.5
         }
       }
     },
     {
       "symbol": "RLUSD",
       "name": "Ripple USD",
-      "rank": 26,
-      "market_cap_usd": 2839999447.928647,
+      "rank": 22,
+      "market_cap_usd": 2845852718.870089,
       "exchanges": {
         "Bybit": {
-          "perp_volume_usd": 17361.1813,
-          "open_interest_usd": 292376.12
+          "perp_volume_usd": 35355.1617,
+          "open_interest_usd": 273893.6
         }
       }
     },
     {
-      "symbol": "USD1",
-      "name": "World Liberty Financial USD",
-      "rank": 27,
-      "market_cap_usd": 2826317600.7173038,
-      "exchanges": {
-        "Bybit": {
-          "perp_volume_usd": 75332.7245,
-          "open_interest_usd": 572018.38
-        }
-      }
-    },
-    {
-      "symbol": "SUI",
-      "name": "Sui",
-      "rank": 28,
-      "market_cap_usd": 2769569176.080005,
+      "symbol": "CC",
+      "name": "Canton",
+      "rank": 23,
+      "market_cap_usd": 2812524935.283507,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 90624918.00194,
-          "open_interest_usd": 63213602.4725
+          "perp_volume_usd": 9951587.20971,
+          "open_interest_usd": 9548385.632199999
         },
         "Bybit": {
-          "perp_volume_usd": 25838196.799,
-          "open_interest_usd": 51355981.98
+          "perp_volume_usd": 1924781.5273,
+          "open_interest_usd": 8714345.45
         }
       }
     },
     {
       "symbol": "XAUT",
       "name": "Tether Gold",
-      "rank": 29,
-      "market_cap_usd": 2704301770.425894,
+      "rank": 24,
+      "market_cap_usd": 2784289833.5895514,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 34697443.82,
-          "open_interest_usd": 51008887.90566
+          "perp_volume_usd": 39255801.33,
+          "open_interest_usd": 46254460.274440005
         },
         "Bybit": {
-          "perp_volume_usd": 30356722.0161,
-          "open_interest_usd": 136314000.66
+          "perp_volume_usd": 41810096.0617,
+          "open_interest_usd": 129805121.76
+        }
+      }
+    },
+    {
+      "symbol": "UNI",
+      "name": "Uniswap",
+      "rank": 25,
+      "market_cap_usd": 2736442467.841253,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 168225212.898,
+          "open_interest_usd": 73081012.73
+        },
+        "Bybit": {
+          "perp_volume_usd": 35921932.9398,
+          "open_interest_usd": 23064364.27
+        }
+      }
+    },
+    {
+      "symbol": "AVAX",
+      "name": "Avalanche",
+      "rank": 26,
+      "market_cap_usd": 2680247370.2114754,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 104790288.443,
+          "open_interest_usd": 45827259.339999996
+        },
+        "Bybit": {
+          "perp_volume_usd": 28518846.3888,
+          "open_interest_usd": 30236136.62
         }
       }
     },
     {
       "symbol": "USDG",
       "name": "Global Dollar",
-      "rank": 30,
-      "market_cap_usd": 2600157839.7249794,
+      "rank": 27,
+      "market_cap_usd": 2630353442.831983,
       "exchanges": {}
+    },
+    {
+      "symbol": "SUI",
+      "name": "Sui",
+      "rank": 28,
+      "market_cap_usd": 2557222397.660533,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 193117112.33192,
+          "open_interest_usd": 58993334.60492
+        },
+        "Bybit": {
+          "perp_volume_usd": 54186374.16,
+          "open_interest_usd": 40958326.08
+        }
+      }
+    },
+    {
+      "symbol": "GRAM",
+      "name": "Gram (prev. Toncoin)",
+      "rank": 29,
+      "market_cap_usd": 2554024581.339578,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 30908183.5152,
+          "open_interest_usd": 12056658.4427
+        },
+        "Bybit": {
+          "perp_volume_usd": 21800064.84,
+          "open_interest_usd": 18063374.0
+        }
+      }
+    },
+    {
+      "symbol": "USD1",
+      "name": "World Liberty Financial USD",
+      "rank": 30,
+      "market_cap_usd": 2355893654.839471,
+      "exchanges": {
+        "Bybit": {
+          "perp_volume_usd": 574004.2981,
+          "open_interest_usd": 3772155.64
+        }
+      }
     },
     {
       "symbol": "PYUSD",
       "name": "PayPal USD",
       "rank": 31,
-      "market_cap_usd": 2323950194.8152356,
+      "market_cap_usd": 2287950408.788425,
       "exchanges": {}
     },
     {
       "symbol": "HBAR",
       "name": "Hedera",
       "rank": 32,
-      "market_cap_usd": 2302222352.935178,
+      "market_cap_usd": 2144540484.6885636,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 14802765.12771,
-          "open_interest_usd": 23052885.22618
+          "perp_volume_usd": 36749043.38864,
+          "open_interest_usd": 20149757.84304
         },
         "Bybit": {
-          "perp_volume_usd": 5758700.8777,
-          "open_interest_usd": 15980247.3
-        }
-      }
-    },
-    {
-      "symbol": "TAO",
-      "name": "Bittensor",
-      "rank": 33,
-      "market_cap_usd": 2253325066.4554605,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 42775351.9,
-          "open_interest_usd": 39851241.77046
-        },
-        "Bybit": {
-          "perp_volume_usd": 7831862.8366,
-          "open_interest_usd": 25281814.15
+          "perp_volume_usd": 17467087.4362,
+          "open_interest_usd": 15770383.21
         }
       }
     },
     {
       "symbol": "SHIB",
       "name": "Shiba Inu",
-      "rank": 34,
-      "market_cap_usd": 2134188472.1598077,
+      "rank": 33,
+      "market_cap_usd": 2011644983.1711485,
       "exchanges": {}
+    },
+    {
+      "symbol": "TAO",
+      "name": "Bittensor",
+      "rank": 34,
+      "market_cap_usd": 1975923881.4484434,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 120467898.89,
+          "open_interest_usd": 38698213.05532
+        },
+        "Bybit": {
+          "perp_volume_usd": 30230687.3366,
+          "open_interest_usd": 25351970.88
+        }
+      }
     },
     {
       "symbol": "CRO",
       "name": "Cronos",
       "rank": 35,
-      "market_cap_usd": 2125625873.6904118,
+      "market_cap_usd": 1820386184.9008918,
       "exchanges": {
         "Bybit": {
-          "perp_volume_usd": 619066.0036,
-          "open_interest_usd": 2625566.07
-        }
-      }
-    },
-    {
-      "symbol": "QNT",
-      "name": "Quant",
-      "rank": 36,
-      "market_cap_usd": 1898916199.252321,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 32091443.229,
-          "open_interest_usd": 16503452.553000001
-        },
-        "Bybit": {
-          "perp_volume_usd": 5703937.7075,
-          "open_interest_usd": 9524758.64
-        }
-      }
-    },
-    {
-      "symbol": "M",
-      "name": "MemeCore",
-      "rank": 37,
-      "market_cap_usd": 1741216504.167885,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 759915.8769,
-          "open_interest_usd": 3021959.5146000003
-        },
-        "Bybit": {
-          "perp_volume_usd": 201211.3982,
-          "open_interest_usd": 2453413.38
+          "perp_volume_usd": 1782888.3809,
+          "open_interest_usd": 1885747.51
         }
       }
     },
     {
       "symbol": "OKB",
       "name": "OKB",
-      "rank": 38,
-      "market_cap_usd": 1738227237.9402494,
+      "rank": 36,
+      "market_cap_usd": 1682912273.5558465,
       "exchanges": {
         "Bybit": {
-          "perp_volume_usd": 277082.4646,
-          "open_interest_usd": 660710.73
+          "perp_volume_usd": 176288.2365,
+          "open_interest_usd": 463617.2
+        }
+      }
+    },
+    {
+      "symbol": "PAXG",
+      "name": "PAX Gold",
+      "rank": 37,
+      "market_cap_usd": 1663488945.539093,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 89078652.6705,
+          "open_interest_usd": 80927752.21692
+        },
+        "Bybit": {
+          "perp_volume_usd": 6369445.7248,
+          "open_interest_usd": 20534352.28
+        }
+      }
+    },
+    {
+      "symbol": "M",
+      "name": "MemeCore",
+      "rank": 38,
+      "market_cap_usd": 1631129480.7008364,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 1116204.3711,
+          "open_interest_usd": 2977974.176
+        },
+        "Bybit": {
+          "perp_volume_usd": 472920.1028,
+          "open_interest_usd": 2400840.19
+        }
+      }
+    },
+    {
+      "symbol": "QNT",
+      "name": "Quant",
+      "rank": 39,
+      "market_cap_usd": 1625527558.8338928,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 37711342.111,
+          "open_interest_usd": 12620212.286000002
+        },
+        "Bybit": {
+          "perp_volume_usd": 10334466.648,
+          "open_interest_usd": 7386082.72
         }
       }
     },
     {
       "symbol": "U",
       "name": "United Stables",
-      "rank": 39,
-      "market_cap_usd": 1644132123.8550494,
-      "exchanges": {}
-    },
-    {
-      "symbol": "PAXG",
-      "name": "PAX Gold",
       "rank": 40,
-      "market_cap_usd": 1614780730.2508602,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 73144512.7962,
-          "open_interest_usd": 81309356.23458001
-        },
-        "Bybit": {
-          "perp_volume_usd": 4477971.1389,
-          "open_interest_usd": 22367618.31
-        }
-      }
-    },
-    {
-      "symbol": "AAVE",
-      "name": "Aave",
-      "rank": 41,
-      "market_cap_usd": 1515052750.071031,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 65839232.727,
-          "open_interest_usd": 41501998.669999994
-        },
-        "Bybit": {
-          "perp_volume_usd": 22738331.6422,
-          "open_interest_usd": 33568586.78
-        }
-      }
+      "market_cap_usd": 1605780829.814521,
+      "exchanges": {}
     },
     {
       "symbol": "USDD",
       "name": "USDD",
-      "rank": 42,
-      "market_cap_usd": 1471607507.1168752,
+      "rank": 41,
+      "market_cap_usd": 1442164008.4519396,
       "exchanges": {}
+    },
+    {
+      "symbol": "AAVE",
+      "name": "Aave",
+      "rank": 42,
+      "market_cap_usd": 1348101834.6443822,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 103278571.858,
+          "open_interest_usd": 39894594.495000005
+        },
+        "Bybit": {
+          "perp_volume_usd": 28920458.5948,
+          "open_interest_usd": 30461742.17
+        }
+      }
     },
     {
       "symbol": "PEPE",
       "name": "Pepe",
       "rank": 43,
-      "market_cap_usd": 1422566595.192617,
+      "market_cap_usd": 1313877773.2672827,
       "exchanges": {}
-    },
-    {
-      "symbol": "ONDO",
-      "name": "Ondo",
-      "rank": 44,
-      "market_cap_usd": 1418358045.7197797,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 23560214.35858,
-          "open_interest_usd": 20745752.4222
-        },
-        "Bybit": {
-          "perp_volume_usd": 9032415.6457,
-          "open_interest_usd": 26897472.86
-        }
-      }
-    },
-    {
-      "symbol": "ASTER",
-      "name": "Aster",
-      "rank": 45,
-      "market_cap_usd": 1411807295.8539736,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 22870348.7283,
-          "open_interest_usd": 71107568.3179
-        },
-        "Bybit": {
-          "perp_volume_usd": 4235459.4011,
-          "open_interest_usd": 29913411.37
-        }
-      }
     },
     {
       "symbol": "ENA",
       "name": "Ethena",
-      "rank": 46,
-      "market_cap_usd": 1394910789.0681405,
+      "rank": 44,
+      "market_cap_usd": 1301927399.5851076,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 99782649.15304,
-          "open_interest_usd": 53904883.72401
+          "perp_volume_usd": 225401101.3038,
+          "open_interest_usd": 45437030.41131
         },
         "Bybit": {
-          "perp_volume_usd": 26220205.4096,
-          "open_interest_usd": 36181743.05
+          "perp_volume_usd": 119425411.358,
+          "open_interest_usd": 39788713.69
         }
       }
     },
     {
-      "symbol": "WLFI",
-      "name": "World Liberty Financial",
-      "rank": 47,
-      "market_cap_usd": 1362491147.6009364,
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "rank": 45,
+      "market_cap_usd": 1262892032.6245594,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 15018745.65515,
-          "open_interest_usd": 161808749.5962
+          "perp_volume_usd": 36471221.45902,
+          "open_interest_usd": 19748540.86076
         },
         "Bybit": {
-          "perp_volume_usd": 3952918.32,
-          "open_interest_usd": 18905493.37
+          "perp_volume_usd": 21503076.6422,
+          "open_interest_usd": 24809425.45
         }
       }
     },
     {
       "symbol": "MNT",
       "name": "Mantle",
-      "rank": 48,
-      "market_cap_usd": 1326969956.4837198,
+      "rank": 46,
+      "market_cap_usd": 1190458723.2422094,
       "exchanges": {
         "Bybit": {
-          "perp_volume_usd": 5945566.7148,
-          "open_interest_usd": 28733105.49
-        }
-      }
-    },
-    {
-      "symbol": "VVV",
-      "name": "Venice Token",
-      "rank": 49,
-      "market_cap_usd": 1285899431.6850812,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 61082919.26137,
-          "open_interest_usd": 24921942.043770004
-        },
-        "Bybit": {
-          "perp_volume_usd": 18978926.1691,
-          "open_interest_usd": 34317585.77
-        }
-      }
-    },
-    {
-      "symbol": "JST",
-      "name": "JUST",
-      "rank": 50,
-      "market_cap_usd": 1179495083.3951187,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 2489987.61049,
-          "open_interest_usd": 5764136.483999999
-        },
-        "Bybit": {
-          "perp_volume_usd": 288261.941,
-          "open_interest_usd": 1799201.74
+          "perp_volume_usd": 13068701.5848,
+          "open_interest_usd": 24215578.13
         }
       }
     },
     {
       "symbol": "PUMP",
       "name": "Pump.fun",
-      "rank": 51,
-      "market_cap_usd": 1170071828.4318254,
+      "rank": 47,
+      "market_cap_usd": 1185287211.3778489,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 86050128.943822,
-          "open_interest_usd": 44614399.67314
+          "perp_volume_usd": 82636141.940019,
+          "open_interest_usd": 40415489.505572
+        }
+      }
+    },
+    {
+      "symbol": "JST",
+      "name": "JUST",
+      "rank": 48,
+      "market_cap_usd": 1181606882.4159672,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 6322384.13546,
+          "open_interest_usd": 5045562.987079999
+        },
+        "Bybit": {
+          "perp_volume_usd": 687357.812,
+          "open_interest_usd": 1449210.13
+        }
+      }
+    },
+    {
+      "symbol": "SKY",
+      "name": "Sky",
+      "rank": 49,
+      "market_cap_usd": 1135696356.7072217,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 8597434.21074,
+          "open_interest_usd": 11592518.09625
+        },
+        "Bybit": {
+          "perp_volume_usd": 2175259.7232,
+          "open_interest_usd": 3223231.27
+        }
+      }
+    },
+    {
+      "symbol": "ASTER",
+      "name": "Aster",
+      "rank": 50,
+      "market_cap_usd": 1125481293.0440063,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 85458836.9922,
+          "open_interest_usd": 53866897.7763
+        },
+        "Bybit": {
+          "perp_volume_usd": 13930401.958,
+          "open_interest_usd": 23876454.94
+        }
+      }
+    },
+    {
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "rank": 51,
+      "market_cap_usd": 1065307382.1954923,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 45623295.6759,
+          "open_interest_usd": 17838197.88205
+        },
+        "Bybit": {
+          "perp_volume_usd": 18721102.7131,
+          "open_interest_usd": 24494048.58
         }
       }
     },
@@ -717,15 +717,15 @@
       "symbol": "DOT",
       "name": "Polkadot",
       "rank": 52,
-      "market_cap_usd": 1156863545.458358,
+      "market_cap_usd": 1047083505.7379694,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 23391578.1796,
-          "open_interest_usd": 23598066.32413
+          "perp_volume_usd": 49124254.72954,
+          "open_interest_usd": 23036117.49296
         },
         "Bybit": {
-          "perp_volume_usd": 5811698.3462,
-          "open_interest_usd": 14640577.93
+          "perp_volume_usd": 15902446.6271,
+          "open_interest_usd": 14206198.67
         }
       }
     },
@@ -733,125 +733,134 @@
       "symbol": "ICP",
       "name": "Internet Computer",
       "rank": 53,
-      "market_cap_usd": 1149770930.7074203,
+      "market_cap_usd": 1026470475.0261794,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 18934115.094,
-          "open_interest_usd": 17183445.63
+          "perp_volume_usd": 28130362.509,
+          "open_interest_usd": 16129254.151
         },
         "Bybit": {
-          "perp_volume_usd": 6163524.6435,
-          "open_interest_usd": 9524412.44
-        }
-      }
-    },
-    {
-      "symbol": "PIEVERSE",
-      "name": "Pieverse",
-      "rank": 54,
-      "market_cap_usd": 1078714334.8915677,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 654981347.7672,
-          "open_interest_usd": 43411184.3478
-        },
-        "Bybit": {
-          "perp_volume_usd": 209637600.7264,
-          "open_interest_usd": 19032522.84
+          "perp_volume_usd": 8850638.1869,
+          "open_interest_usd": 8647384.05
         }
       }
     },
     {
       "symbol": "BGB",
       "name": "Bitget Token",
-      "rank": 55,
-      "market_cap_usd": 1086799701.728856,
+      "rank": 54,
+      "market_cap_usd": 1013445356.7640983,
       "exchanges": {}
-    },
-    {
-      "symbol": "SKY",
-      "name": "Sky",
-      "rank": 56,
-      "market_cap_usd": 929939204.570225,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 28640914.11445,
-          "open_interest_usd": 10043858.52096
-        },
-        "Bybit": {
-          "perp_volume_usd": 5516455.0503,
-          "open_interest_usd": 2895636.24
-        }
-      }
-    },
-    {
-      "symbol": "ETC",
-      "name": "Ethereum Classic",
-      "rank": 57,
-      "market_cap_usd": 930355297.8318808,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 18925549.311,
-          "open_interest_usd": 14229791.668400003
-        },
-        "Bybit": {
-          "perp_volume_usd": 2820851.3856,
-          "open_interest_usd": 5461066.09
-        }
-      }
     },
     {
       "symbol": "MORPHO",
       "name": "Morpho",
-      "rank": 58,
-      "market_cap_usd": 919693724.1057765,
+      "rank": 55,
+      "market_cap_usd": 925820852.5094286,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 4693753.144,
-          "open_interest_usd": 8108188.4142
+          "perp_volume_usd": 6002114.60061,
+          "open_interest_usd": 7295141.1942
         },
         "Bybit": {
-          "perp_volume_usd": 782222.8597,
-          "open_interest_usd": 4449385.13
+          "perp_volume_usd": 1065587.237,
+          "open_interest_usd": 3809715.98
+        }
+      }
+    },
+    {
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "rank": 56,
+      "market_cap_usd": 865882139.1502918,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 65923087.064716,
+          "open_interest_usd": 11704824.618342001
+        },
+        "Bybit": {
+          "perp_volume_usd": 23928861.1703,
+          "open_interest_usd": 10516318.21
         }
       }
     },
     {
       "symbol": "WLD",
       "name": "Worldcoin",
-      "rank": 59,
-      "market_cap_usd": 901304428.8723308,
+      "rank": 57,
+      "market_cap_usd": 862763369.817368,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 70028417.4213,
-          "open_interest_usd": 53217887.976
+          "perp_volume_usd": 113944475.866,
+          "open_interest_usd": 46589993.2795
         },
         "Bybit": {
-          "perp_volume_usd": 16555624.0215,
-          "open_interest_usd": 31313615.35
+          "perp_volume_usd": 29565687.2456,
+          "open_interest_usd": 30027451.59
         }
       }
     },
     {
-      "symbol": "KCS",
-      "name": "KuCoin Token",
+      "symbol": "ETC",
+      "name": "Ethereum Classic",
+      "rank": 58,
+      "market_cap_usd": 827216285.3491638,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 28046793.171,
+          "open_interest_usd": 11799078.672239998
+        },
+        "Bybit": {
+          "perp_volume_usd": 5122931.73,
+          "open_interest_usd": 5077787.2
+        }
+      }
+    },
+    {
+      "symbol": "PIEVERSE",
+      "name": "Pieverse",
+      "rank": 59,
+      "market_cap_usd": 826068099.0168025,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 54108506.0083,
+          "open_interest_usd": 29645253.5868
+        },
+        "Bybit": {
+          "perp_volume_usd": 14099091.311,
+          "open_interest_usd": 14098936.04
+        }
+      }
+    },
+    {
+      "symbol": "ARB",
+      "name": "Arbitrum",
       "rank": 60,
-      "market_cap_usd": 835510465.2437559,
-      "exchanges": {}
+      "market_cap_usd": 776651551.6086888,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 56609513.377598,
+          "open_interest_usd": 23290154.62288
+        },
+        "Bybit": {
+          "perp_volume_usd": 20663590.9832,
+          "open_interest_usd": 14545148.57
+        }
+      }
     },
     {
       "symbol": "POL",
       "name": "Polygon (prev. MATIC)",
       "rank": 61,
-      "market_cap_usd": 822724625.6983457,
+      "market_cap_usd": 753784835.7739608,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 6248084.48529,
-          "open_interest_usd": 9692278.279959999
+          "perp_volume_usd": 9600284.70662,
+          "open_interest_usd": 8518445.804790001
         },
         "Bybit": {
-          "perp_volume_usd": 2362321.3533,
-          "open_interest_usd": 9524347.64
+          "perp_volume_usd": 3603839.4872,
+          "open_interest_usd": 7975750.23
         }
       }
     },
@@ -859,118 +868,109 @@
       "symbol": "NIGHT",
       "name": "Midnight",
       "rank": 62,
-      "market_cap_usd": 804343788.2388064,
+      "market_cap_usd": 748557524.3876493,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 40805334.30538,
-          "open_interest_usd": 11038558.43011
+          "perp_volume_usd": 14413836.25522,
+          "open_interest_usd": 7853201.96448
         },
         "Bybit": {
-          "perp_volume_usd": 5919749.757,
-          "open_interest_usd": 3627073.41
+          "perp_volume_usd": 3627994.0923,
+          "open_interest_usd": 2916499.57
+        }
+      }
+    },
+    {
+      "symbol": "KCS",
+      "name": "KuCoin Token",
+      "rank": 63,
+      "market_cap_usd": 734425333.5547527,
+      "exchanges": {}
+    },
+    {
+      "symbol": "ZRO",
+      "name": "LayerZero",
+      "rank": 64,
+      "market_cap_usd": 727938846.6961341,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 45397291.32572,
+          "open_interest_usd": 15946253.75214
+        },
+        "Bybit": {
+          "perp_volume_usd": 16614819.0202,
+          "open_interest_usd": 15461499.77
         }
       }
     },
     {
       "symbol": "JUP",
       "name": "Jupiter",
-      "rank": 63,
-      "market_cap_usd": 800138228.747137,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 34788561.5192,
-          "open_interest_usd": 14137046.882399999
-        },
-        "Bybit": {
-          "perp_volume_usd": 7009123.9165,
-          "open_interest_usd": 6660002.42
-        }
-      }
-    },
-    {
-      "symbol": "ARB",
-      "name": "Arbitrum",
-      "rank": 64,
-      "market_cap_usd": 798996187.171397,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 34511513.372201,
-          "open_interest_usd": 24883882.644495
-        },
-        "Bybit": {
-          "perp_volume_usd": 10584348.6253,
-          "open_interest_usd": 14913139.33
-        }
-      }
-    },
-    {
-      "symbol": "KAS",
-      "name": "Kaspa",
       "rank": 65,
-      "market_cap_usd": 754056426.1176624,
+      "market_cap_usd": 713048471.7378283,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 2488984.57015,
-          "open_interest_usd": 1842588.04722
+          "perp_volume_usd": 17596736.7562,
+          "open_interest_usd": 11821764.8052
         },
         "Bybit": {
-          "perp_volume_usd": 1771523.5687,
-          "open_interest_usd": 5078990.7
-        }
-      }
-    },
-    {
-      "symbol": "ALGO",
-      "name": "Algorand",
-      "rank": 66,
-      "market_cap_usd": 743517480.2227304,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 9476788.306239,
-          "open_interest_usd": 6983093.009042999
-        },
-        "Bybit": {
-          "perp_volume_usd": 3694175.231,
-          "open_interest_usd": 6246310.49
-        }
-      }
-    },
-    {
-      "symbol": "RENDER",
-      "name": "Render",
-      "rank": 67,
-      "market_cap_usd": 743444882.9958358,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 9583899.9881,
-          "open_interest_usd": 9080766.6901
-        },
-        "Bybit": {
-          "perp_volume_usd": 1622777.1569,
-          "open_interest_usd": 5342760.31
+          "perp_volume_usd": 6518910.5086,
+          "open_interest_usd": 6391828.74
         }
       }
     },
     {
       "symbol": "GT",
       "name": "GateToken",
-      "rank": 68,
-      "market_cap_usd": 706280858.0961407,
+      "rank": 66,
+      "market_cap_usd": 692156736.692177,
       "exchanges": {}
     },
     {
-      "symbol": "ATOM",
-      "name": "Cosmos",
-      "rank": 69,
-      "market_cap_usd": 644151188.0044503,
+      "symbol": "RENDER",
+      "name": "Render",
+      "rank": 67,
+      "market_cap_usd": 679861424.8458165,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 10451051.721,
-          "open_interest_usd": 14679877.80089
+          "perp_volume_usd": 12257146.2826,
+          "open_interest_usd": 8976143.6898
         },
         "Bybit": {
-          "perp_volume_usd": 3796368.0461,
-          "open_interest_usd": 9617237.42
+          "perp_volume_usd": 4292475.5098,
+          "open_interest_usd": 4600770.04
+        }
+      }
+    },
+    {
+      "symbol": "KAS",
+      "name": "Kaspa",
+      "rank": 68,
+      "market_cap_usd": 670018623.9256335,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 3863225.68805,
+          "open_interest_usd": 1814107.44946
+        },
+        "Bybit": {
+          "perp_volume_usd": 2650036.6957,
+          "open_interest_usd": 4156730.22
+        }
+      }
+    },
+    {
+      "symbol": "LIT",
+      "name": "Lighter",
+      "rank": 69,
+      "market_cap_usd": 597557191.1891142,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 56340504.66848,
+          "open_interest_usd": 34395489.25377
+        },
+        "Bybit": {
+          "perp_volume_usd": 18091569.3299,
+          "open_interest_usd": 28364162.99
         }
       }
     },
@@ -978,137 +978,124 @@
       "symbol": "INJ",
       "name": "Injective",
       "rank": 70,
-      "market_cap_usd": 640263173.0894375,
+      "market_cap_usd": 587809313.8587897,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 65527094.6975,
-          "open_interest_usd": 25109516.0316
+          "perp_volume_usd": 78960417.8659,
+          "open_interest_usd": 19898073.2532
         },
         "Bybit": {
-          "perp_volume_usd": 14785177.3982,
-          "open_interest_usd": 12194050.57
+          "perp_volume_usd": 22562048.3368,
+          "open_interest_usd": 10438698.23
         }
       }
     },
     {
-      "symbol": "PI",
-      "name": "Pi",
+      "symbol": "ATOM",
+      "name": "Cosmos",
       "rank": 71,
-      "market_cap_usd": 625700729.402265,
-      "exchanges": {}
-    },
-    {
-      "symbol": "LIT",
-      "name": "Lighter",
-      "rank": 72,
-      "market_cap_usd": 610557672.2788748,
+      "market_cap_usd": 587122426.1590117,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 34543359.75479,
-          "open_interest_usd": 30498514.9685
+          "perp_volume_usd": 18710791.548,
+          "open_interest_usd": 12652338.60282
         },
         "Bybit": {
-          "perp_volume_usd": 11374618.3541,
-          "open_interest_usd": 32145869.87
+          "perp_volume_usd": 8029569.3511,
+          "open_interest_usd": 8083377.16
         }
       }
     },
     {
       "symbol": "XDC",
       "name": "XDC Network",
-      "rank": 73,
-      "market_cap_usd": 574167391.6390415,
+      "rank": 72,
+      "market_cap_usd": 550978442.9374568,
       "exchanges": {
         "Bybit": {
-          "perp_volume_usd": 1020366.4465,
-          "open_interest_usd": 3015358.37
+          "perp_volume_usd": 1032596.7185,
+          "open_interest_usd": 2708950.98
         }
       }
     },
     {
-      "symbol": "ZRO",
-      "name": "LayerZero",
-      "rank": 74,
-      "market_cap_usd": 502822602.3577156,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 21265208.34771,
-          "open_interest_usd": 20479745.51896
-        },
-        "Bybit": {
-          "perp_volume_usd": 8605366.0564,
-          "open_interest_usd": 20292142.98
-        }
-      }
+      "symbol": "PI",
+      "name": "Pi",
+      "rank": 73,
+      "market_cap_usd": 540876553.410162,
+      "exchanges": {}
     },
     {
       "symbol": "TUSD",
       "name": "TrueUSD",
-      "rank": 75,
-      "market_cap_usd": 493687714.01345897,
+      "rank": 74,
+      "market_cap_usd": 493473003.9783627,
       "exchanges": {}
     },
     {
       "symbol": "STX",
       "name": "Stacks",
-      "rank": 76,
-      "market_cap_usd": 487340888.9006762,
+      "rank": 75,
+      "market_cap_usd": 452356459.74239457,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 5956158.443,
-          "open_interest_usd": 4698592.4427
+          "perp_volume_usd": 6955369.4106,
+          "open_interest_usd": 4098810.006
         },
         "Bybit": {
-          "perp_volume_usd": 1953306.1086,
-          "open_interest_usd": 4902331.01
+          "perp_volume_usd": 2273024.9986,
+          "open_interest_usd": 3687274.45
         }
       }
     },
     {
       "symbol": "CAKE",
-      "name": "PancakeSwap",
-      "rank": 77,
-      "market_cap_usd": 486158163.44695836,
+      "name": "Pancake",
+      "rank": 76,
+      "market_cap_usd": 448473638.2204399,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 4234888.6519,
-          "open_interest_usd": 6100031.812899999
+          "perp_volume_usd": 7683552.0667,
+          "open_interest_usd": 4376300.0523
         },
         "Bybit": {
-          "perp_volume_usd": 718955.1464,
-          "open_interest_usd": 2271695.45
+          "perp_volume_usd": 764955.1262,
+          "open_interest_usd": 1949899.1
+        }
+      }
+    },
+    {
+      "symbol": "EURC",
+      "name": "EURC",
+      "rank": 77,
+      "market_cap_usd": 438160067.2247372,
+      "exchanges": {}
+    },
+    {
+      "symbol": "币安人生",
+      "name": "币安人生",
+      "rank": 78,
+      "market_cap_usd": 430911044.03084624,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 4596767.17699,
+          "open_interest_usd": 30677633.8434
         }
       }
     },
     {
       "symbol": "ETHFI",
       "name": "ether.fi",
-      "rank": 78,
-      "market_cap_usd": 483517044.5015702,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 21673708.83337,
-          "open_interest_usd": 22521773.0796
-        },
-        "Bybit": {
-          "perp_volume_usd": 3358906.4026,
-          "open_interest_usd": 11039409.93
-        }
-      }
-    },
-    {
-      "symbol": "FIL",
-      "name": "Filecoin",
       "rank": 79,
-      "market_cap_usd": 461094324.59152657,
+      "market_cap_usd": 426473230.0521965,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 39231389.49759,
-          "open_interest_usd": 28329530.747449998
+          "perp_volume_usd": 23601305.53253,
+          "open_interest_usd": 18670467.8385
         },
         "Bybit": {
-          "perp_volume_usd": 2783000.4691,
-          "open_interest_usd": 8764268.83
+          "perp_volume_usd": 2913739.6231,
+          "open_interest_usd": 9596686.98
         }
       }
     },
@@ -1116,156 +1103,169 @@
       "symbol": "DASH",
       "name": "Dash",
       "rank": 80,
-      "market_cap_usd": 455841602.4288733,
+      "market_cap_usd": 403486780.64038885,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 13805520.01,
-          "open_interest_usd": 10454051.50456
+          "perp_volume_usd": 20872354.53,
+          "open_interest_usd": 10031575.169680001
         },
         "Bybit": {
-          "perp_volume_usd": 2592671.6224,
-          "open_interest_usd": 3881660.55
+          "perp_volume_usd": 4946588.1157,
+          "open_interest_usd": 3169591.66
+        }
+      }
+    },
+    {
+      "symbol": "FIL",
+      "name": "Filecoin",
+      "rank": 81,
+      "market_cap_usd": 402555119.5167955,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 125923229.61762,
+          "open_interest_usd": 29072344.81382
+        },
+        "Bybit": {
+          "perp_volume_usd": 12116938.5647,
+          "open_interest_usd": 7820753.71
         }
       }
     },
     {
       "symbol": "FLR",
       "name": "Flare",
-      "rank": 81,
-      "market_cap_usd": 453816682.4985034,
-      "exchanges": {
-        "Bybit": {
-          "perp_volume_usd": 324850.1316,
-          "open_interest_usd": 1064994.03
-        }
-      }
-    },
-    {
-      "symbol": "币安人生",
-      "name": "币安人生",
       "rank": 82,
-      "market_cap_usd": 448080530.0768026,
+      "market_cap_usd": 393914442.5679063,
       "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 2302568.32979,
-          "open_interest_usd": 32114883.9264
-        }
-      }
-    },
-    {
-      "symbol": "EURC",
-      "name": "EURC",
-      "rank": 83,
-      "market_cap_usd": 443553820.7347183,
-      "exchanges": {}
-    },
-    {
-      "symbol": "NEXO",
-      "name": "Nexo",
-      "rank": 84,
-      "market_cap_usd": 408641125.1385255,
-      "exchanges": {}
-    },
-    {
-      "symbol": "PYTH",
-      "name": "Pyth Network",
-      "rank": 85,
-      "market_cap_usd": 405191296.9051639,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 11039392.00652,
-          "open_interest_usd": 5779189.25089
-        },
         "Bybit": {
-          "perp_volume_usd": 2364039.3086,
-          "open_interest_usd": 4243458.61
+          "perp_volume_usd": 324382.6283,
+          "open_interest_usd": 845940.87
         }
       }
     },
     {
       "symbol": "STABLE",
       "name": "Stable",
-      "rank": 86,
-      "market_cap_usd": 405158545.0788255,
+      "rank": 83,
+      "market_cap_usd": 389242555.6395933,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 1029399.335014,
-          "open_interest_usd": 5145146.9238599995
+          "perp_volume_usd": 1384535.231994,
+          "open_interest_usd": 4663064.111099999
         },
         "Bybit": {
-          "perp_volume_usd": 128291.032,
-          "open_interest_usd": 2210289.88
+          "perp_volume_usd": 389006.0396,
+          "open_interest_usd": 2090261.91
         }
       }
     },
     {
       "symbol": "VET",
       "name": "VeChain",
-      "rank": 87,
-      "market_cap_usd": 404297004.950033,
+      "rank": 84,
+      "market_cap_usd": 377255252.1344702,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 3098684.079818,
-          "open_interest_usd": 2874612.0853560003
+          "perp_volume_usd": 4854212.664245,
+          "open_interest_usd": 2770260.3572839997
         },
         "Bybit": {
-          "perp_volume_usd": 440181.7508,
-          "open_interest_usd": 2535663.43
+          "perp_volume_usd": 854160.1083,
+          "open_interest_usd": 2521597.4
         }
       }
     },
     {
-      "symbol": "KITE",
-      "name": "Kite",
-      "rank": 88,
-      "market_cap_usd": 396605785.1795688,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 4513690.0778,
-          "open_interest_usd": 24512541.54102
-        },
-        "Bybit": {
-          "perp_volume_usd": 620938.1416,
-          "open_interest_usd": 1671616.9
-        }
-      }
+      "symbol": "NEXO",
+      "name": "Nexo",
+      "rank": 85,
+      "market_cap_usd": 367903781.60613614,
+      "exchanges": {}
     },
     {
-      "symbol": "FF",
-      "name": "Falcon Finance",
-      "rank": 89,
-      "market_cap_usd": 360477345.1587146,
+      "symbol": "PYTH",
+      "name": "Pyth Network",
+      "rank": 86,
+      "market_cap_usd": 346489649.2012492,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 2437182.92083,
-          "open_interest_usd": 36567461.69856
+          "perp_volume_usd": 13181507.66557,
+          "open_interest_usd": 5489467.2612
         },
         "Bybit": {
-          "perp_volume_usd": 1256783.71,
-          "open_interest_usd": 9861118.82
+          "perp_volume_usd": 2710184.1413,
+          "open_interest_usd": 3626386.79
         }
       }
     },
     {
       "symbol": "RAY",
       "name": "Raydium",
-      "rank": 90,
-      "market_cap_usd": 358395414.44369996,
+      "rank": 87,
+      "market_cap_usd": 332187569.4616321,
       "exchanges": {}
+    },
+    {
+      "symbol": "FF",
+      "name": "Falcon Finance",
+      "rank": 88,
+      "market_cap_usd": 321859347.5823489,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 9971520.03796,
+          "open_interest_usd": 31691476.2812
+        },
+        "Bybit": {
+          "perp_volume_usd": 1663513.3434,
+          "open_interest_usd": 8561260.62
+        }
+      }
     },
     {
       "symbol": "APT",
       "name": "Aptos",
-      "rank": 91,
-      "market_cap_usd": 338475877.84278417,
+      "rank": 89,
+      "market_cap_usd": 317822082.49143666,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 17447107.78551,
-          "open_interest_usd": 13918799.34952
+          "perp_volume_usd": 32839737.65198,
+          "open_interest_usd": 10837323.668159999
         },
         "Bybit": {
-          "perp_volume_usd": 6442032.7467,
-          "open_interest_usd": 10361295.83
+          "perp_volume_usd": 11097516.6484,
+          "open_interest_usd": 9211301.4
+        }
+      }
+    },
+    {
+      "symbol": "WLFI",
+      "name": "World Liberty Financial",
+      "rank": 90,
+      "market_cap_usd": 313362098.02346134,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 78634246.08169,
+          "open_interest_usd": 20482597.582200002
+        },
+        "Bybit": {
+          "perp_volume_usd": 40374630.1088,
+          "open_interest_usd": 13745862.18
+        }
+      }
+    },
+    {
+      "symbol": "KITE",
+      "name": "Kite",
+      "rank": 91,
+      "market_cap_usd": 303723316.8785212,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 6910510.6617,
+          "open_interest_usd": 19046748.04318
+        },
+        "Bybit": {
+          "perp_volume_usd": 665814.8709,
+          "open_interest_usd": 1193448.81
         }
       }
     },
@@ -1273,15 +1273,15 @@
       "symbol": "TIA",
       "name": "Celestia",
       "rank": 92,
-      "market_cap_usd": 334881964.3893729,
+      "market_cap_usd": 297291424.53857243,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 19738199.602,
-          "open_interest_usd": 11189931.0828
+          "perp_volume_usd": 34609413.4045,
+          "open_interest_usd": 12191183.576
         },
         "Bybit": {
-          "perp_volume_usd": 3757012.5048,
-          "open_interest_usd": 5232466.87
+          "perp_volume_usd": 11840158.6405,
+          "open_interest_usd": 5821284.18
         }
       }
     },
@@ -1289,523 +1289,514 @@
       "symbol": "AERO",
       "name": "Aero",
       "rank": 93,
-      "market_cap_usd": 333521133.6982333,
+      "market_cap_usd": 293957466.68388605,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 16601162.99375,
-          "open_interest_usd": 16124641.779990003
+          "perp_volume_usd": 18279398.8564,
+          "open_interest_usd": 13451081.65704
         },
         "Bybit": {
-          "perp_volume_usd": 4853248.9739,
-          "open_interest_usd": 10273000.02
-        }
-      }
-    },
-    {
-      "symbol": "CRV",
-      "name": "Curve DAO Token",
-      "rank": 94,
-      "market_cap_usd": 291444833.9408342,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 16203075.62998,
-          "open_interest_usd": 13743344.01605
-        },
-        "Bybit": {
-          "perp_volume_usd": 4739346.1717,
-          "open_interest_usd": 9485910.8
+          "perp_volume_usd": 7022841.4498,
+          "open_interest_usd": 7012967.01
         }
       }
     },
     {
       "symbol": "BTT",
       "name": "BitTorrent [New]",
-      "rank": 95,
-      "market_cap_usd": 289932285.0744383,
+      "rank": 94,
+      "market_cap_usd": 287468623.2640075,
       "exchanges": {}
     },
     {
-      "symbol": "BSV",
-      "name": "Bitcoin SV",
-      "rank": 96,
-      "market_cap_usd": 283025162.05426854,
+      "symbol": "FET",
+      "name": "Artificial Superintelligence Alliance",
+      "rank": 95,
+      "market_cap_usd": 283304177.1755827,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 655518.124,
-          "open_interest_usd": 863529.86
-        },
-        "Bybit": {
-          "perp_volume_usd": 463283.5688,
-          "open_interest_usd": 671281.47
-        }
-      }
-    },
-    {
-      "symbol": "SUN",
-      "name": "Sun [New]",
-      "rank": 97,
-      "market_cap_usd": 281492917.0003487,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 536477.022592,
-          "open_interest_usd": 1220836.72725
-        },
-        "Bybit": {
-          "perp_volume_usd": 63236.5769,
-          "open_interest_usd": 422290.7
+          "perp_volume_usd": 37003878.2179,
+          "open_interest_usd": 15625725.624
         }
       }
     },
     {
       "symbol": "FDUSD",
       "name": "First Digital USD",
-      "rank": 98,
-      "market_cap_usd": 276577451.8549388,
+      "rank": 96,
+      "market_cap_usd": 270937751.0573017,
       "exchanges": {}
     },
     {
-      "symbol": "PENGU",
-      "name": "Pudgy Penguins",
-      "rank": 99,
-      "market_cap_usd": 274559515.1401564,
+      "symbol": "BSV",
+      "name": "Bitcoin SV",
+      "rank": 97,
+      "market_cap_usd": 269764313.2166731,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 16387428.798729,
-          "open_interest_usd": 18538709.442888
+          "perp_volume_usd": 1370572.306,
+          "open_interest_usd": 828008.436
         },
         "Bybit": {
-          "perp_volume_usd": 3450755.0664,
-          "open_interest_usd": 9167028.24
+          "perp_volume_usd": 344174.0485,
+          "open_interest_usd": 629527.13
         }
       }
     },
     {
-      "symbol": "FET",
-      "name": "Artificial Superintelligence Alliance",
-      "rank": 100,
-      "market_cap_usd": 270955919.21510017,
+      "symbol": "SUN",
+      "name": "Sun [New]",
+      "rank": 98,
+      "market_cap_usd": 264943620.80491504,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 26966390.5283,
-          "open_interest_usd": 15944841.77
+          "perp_volume_usd": 1386562.212146,
+          "open_interest_usd": 1345964.547069
+        },
+        "Bybit": {
+          "perp_volume_usd": 119834.7193,
+          "open_interest_usd": 375383.58
         }
       }
     },
     {
       "symbol": "SEI",
       "name": "Sei",
+      "rank": 99,
+      "market_cap_usd": 260083228.55050576,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 14052537.11702,
+          "open_interest_usd": 7070226.3168
+        },
+        "Bybit": {
+          "perp_volume_usd": 4332813.5721,
+          "open_interest_usd": 4818668.58
+        }
+      }
+    },
+    {
+      "symbol": "PENGU",
+      "name": "Pudgy Penguins",
+      "rank": 100,
+      "market_cap_usd": 252465909.41838947,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 27734497.728072,
+          "open_interest_usd": 15266200.882848
+        },
+        "Bybit": {
+          "perp_volume_usd": 6379425.9924,
+          "open_interest_usd": 8561725.66
+        }
+      }
+    },
+    {
+      "symbol": "CRV",
+      "name": "Curve DAO Token",
       "rank": 101,
-      "market_cap_usd": 271688156.2259621,
+      "market_cap_usd": 252887697.84478492,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 6943905.56544,
-          "open_interest_usd": 6677101.717
+          "perp_volume_usd": 25838278.94436,
+          "open_interest_usd": 13702888.7736
         },
         "Bybit": {
-          "perp_volume_usd": 2153655.4287,
-          "open_interest_usd": 4685023.5
-        }
-      }
-    },
-    {
-      "symbol": "SPX",
-      "name": "SPX6900",
-      "rank": 102,
-      "market_cap_usd": 266036828.61080587,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 3261358.1237,
-          "open_interest_usd": 2302400.386
-        },
-        "Bybit": {
-          "perp_volume_usd": 1614314.3479,
-          "open_interest_usd": 7126797.68
-        }
-      }
-    },
-    {
-      "symbol": "TRUMP",
-      "name": "OFFICIAL TRUMP",
-      "rank": 103,
-      "market_cap_usd": 251054225.8397527,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 36946828.11676,
-          "open_interest_usd": 26585862.85582
-        },
-        "Bybit": {
-          "perp_volume_usd": 7820843.4834,
-          "open_interest_usd": 17483782.5
-        }
-      }
-    },
-    {
-      "symbol": "VIRTUAL",
-      "name": "Virtuals Protocol",
-      "rank": 104,
-      "market_cap_usd": 253198825.74340236,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 6659160.39419,
-          "open_interest_usd": 8473534.768399999
-        },
-        "Bybit": {
-          "perp_volume_usd": 4483499.8109,
-          "open_interest_usd": 4434294.48
+          "perp_volume_usd": 7340731.3484,
+          "open_interest_usd": 8014738.32
         }
       }
     },
     {
       "symbol": "STRK",
       "name": "Starknet",
-      "rank": 105,
-      "market_cap_usd": 253091890.88411322,
+      "rank": 102,
+      "market_cap_usd": 243106474.7613684,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 12147148.923854,
-          "open_interest_usd": 10611809.215988
+          "perp_volume_usd": 99535066.566718,
+          "open_interest_usd": 16815802.01689
         },
         "Bybit": {
-          "perp_volume_usd": 8590839.8726,
-          "open_interest_usd": 10135965.86
+          "perp_volume_usd": 52890322.5936,
+          "open_interest_usd": 13171193.87
         }
       }
-    },
-    {
-      "symbol": "LUNC",
-      "name": "Terra Classic",
-      "rank": 106,
-      "market_cap_usd": 232356578.5726148,
-      "exchanges": {}
-    },
-    {
-      "symbol": "GNO",
-      "name": "Gnosis",
-      "rank": 107,
-      "market_cap_usd": 232302946.63460195,
-      "exchanges": {}
     },
     {
       "symbol": "XTZ",
       "name": "Tezos",
-      "rank": 108,
-      "market_cap_usd": 231898899.40789208,
+      "rank": 103,
+      "market_cap_usd": 239835912.40541825,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 2610105.56164,
-          "open_interest_usd": 2335068.8259599996
+          "perp_volume_usd": 3467161.09912,
+          "open_interest_usd": 2291737.2124799998
         },
         "Bybit": {
-          "perp_volume_usd": 838259.8143,
-          "open_interest_usd": 2092423.59
+          "perp_volume_usd": 735639.4092,
+          "open_interest_usd": 2248063.34
         }
       }
     },
     {
-      "symbol": "PENDLE",
-      "name": "Pendle",
-      "rank": 109,
-      "market_cap_usd": 231195040.77320874,
+      "symbol": "SPX",
+      "name": "SPX6900",
+      "rank": 104,
+      "market_cap_usd": 237252057.5269653,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 5016032.4858,
-          "open_interest_usd": 8488490.626
+          "perp_volume_usd": 4339755.6947,
+          "open_interest_usd": 2096855.3212000001
         },
         "Bybit": {
-          "perp_volume_usd": 832841.7575,
-          "open_interest_usd": 7195564.07
+          "perp_volume_usd": 2947984.8747,
+          "open_interest_usd": 6067366.87
         }
       }
     },
     {
       "symbol": "XPL",
       "name": "Plasma",
-      "rank": 110,
-      "market_cap_usd": 221650797.21289578,
+      "rank": 105,
+      "market_cap_usd": 224435603.60609567,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 48374389.19397,
-          "open_interest_usd": 32850677.6424
+          "perp_volume_usd": 22529870.68954,
+          "open_interest_usd": 31683052.9894
         },
         "Bybit": {
-          "perp_volume_usd": 5715425.121,
-          "open_interest_usd": 16643923.27
+          "perp_volume_usd": 9962860.4202,
+          "open_interest_usd": 19321783.05
+        }
+      }
+    },
+    {
+      "symbol": "TRUMP",
+      "name": "OFFICIAL TRUMP",
+      "rank": 106,
+      "market_cap_usd": 222165484.48879793,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 169497189.4728,
+          "open_interest_usd": 29283827.14204
+        },
+        "Bybit": {
+          "perp_volume_usd": 45439672.8502,
+          "open_interest_usd": 16843674.31
+        }
+      }
+    },
+    {
+      "symbol": "LUNC",
+      "name": "Terra Classic",
+      "rank": 107,
+      "market_cap_usd": 222651297.84185466,
+      "exchanges": {}
+    },
+    {
+      "symbol": "GNO",
+      "name": "Gnosis",
+      "rank": 108,
+      "market_cap_usd": 221080175.69251233,
+      "exchanges": {}
+    },
+    {
+      "symbol": "VIRTUAL",
+      "name": "Virtuals Protocol",
+      "rank": 109,
+      "market_cap_usd": 217695303.3401694,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 14394877.96875,
+          "open_interest_usd": 7556744.927250001
+        },
+        "Bybit": {
+          "perp_volume_usd": 9754071.7869,
+          "open_interest_usd": 4286653.8
+        }
+      }
+    },
+    {
+      "symbol": "MON",
+      "name": "Monad",
+      "rank": 110,
+      "market_cap_usd": 216458435.19904372,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 41557598.06149,
+          "open_interest_usd": 11180193.4554
+        },
+        "Bybit": {
+          "perp_volume_usd": 11764938.7374,
+          "open_interest_usd": 5312215.6
+        }
+      }
+    },
+    {
+      "symbol": "BEAM",
+      "name": "Beam",
+      "rank": 111,
+      "market_cap_usd": 193971273.08691505,
+      "exchanges": {
+        "Bybit": {
+          "perp_volume_usd": 1447822.06,
+          "open_interest_usd": 3305554.18
+        }
+      }
+    },
+    {
+      "symbol": "PENDLE",
+      "name": "Pendle",
+      "rank": 112,
+      "market_cap_usd": 192096773.20111528,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 8102840.0081,
+          "open_interest_usd": 7969775.531899999
+        },
+        "Bybit": {
+          "perp_volume_usd": 1901018.3841,
+          "open_interest_usd": 5777896.37
         }
       }
     },
     {
       "symbol": "LDO",
       "name": "Lido DAO",
-      "rank": 111,
-      "market_cap_usd": 199698105.78919545,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 6292154.6137,
-          "open_interest_usd": 8565323.5456
-        },
-        "Bybit": {
-          "perp_volume_usd": 1581299.9666,
-          "open_interest_usd": 8340369.71
-        }
-      }
-    },
-    {
-      "symbol": "BONK",
-      "name": "Bonk",
-      "rank": 112,
-      "market_cap_usd": 189300037.03790396,
-      "exchanges": {}
-    },
-    {
-      "symbol": "ZBCN",
-      "name": "Zebec Network",
       "rank": 113,
-      "market_cap_usd": 184861458.05534446,
-      "exchanges": {
-        "Bybit": {
-          "perp_volume_usd": 1023726.9762,
-          "open_interest_usd": 393414.27
-        }
-      }
-    },
-    {
-      "symbol": "KAIA",
-      "name": "Kaia",
-      "rank": 114,
-      "market_cap_usd": 184032217.81544945,
+      "market_cap_usd": 179264590.74320817,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 1625225.32255,
-          "open_interest_usd": 1717586.3052
+          "perp_volume_usd": 14370443.1304,
+          "open_interest_usd": 8096461.0546
         },
         "Bybit": {
-          "perp_volume_usd": 508569.2738,
-          "open_interest_usd": 1029982.7
+          "perp_volume_usd": 3251143.6632,
+          "open_interest_usd": 8203087.26
         }
       }
-    },
-    {
-      "symbol": "GRT",
-      "name": "The Graph",
-      "rank": 115,
-      "market_cap_usd": 183787555.288276,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 1942242.32505,
-          "open_interest_usd": 2448484.79256
-        },
-        "Bybit": {
-          "perp_volume_usd": 401541.2819,
-          "open_interest_usd": 2343219.43
-        }
-      }
-    },
-    {
-      "symbol": "DCR",
-      "name": "Decred",
-      "rank": 116,
-      "market_cap_usd": 182783303.93366194,
-      "exchanges": {}
     },
     {
       "symbol": "NFT",
       "name": "AINFT",
-      "rank": 117,
-      "market_cap_usd": 177800913.54823634,
+      "rank": 114,
+      "market_cap_usd": 177439523.2134023,
       "exchanges": {}
     },
     {
-      "symbol": "BEAM",
-      "name": "Beam",
-      "rank": 118,
-      "market_cap_usd": 177071676.9720085,
+      "symbol": "BONK",
+      "name": "Bonk",
+      "rank": 115,
+      "market_cap_usd": 175698849.0642237,
+      "exchanges": {}
+    },
+    {
+      "symbol": "RUNE",
+      "name": "THORChain",
+      "rank": 116,
+      "market_cap_usd": 174682363.11827207,
       "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 5964795.7461,
+          "open_interest_usd": 4091996.2383999997
+        },
         "Bybit": {
-          "perp_volume_usd": 3128857.4843,
-          "open_interest_usd": 3967138.83
+          "perp_volume_usd": 1614505.7344,
+          "open_interest_usd": 3022538.5
         }
       }
     },
     {
-      "symbol": "IMX",
-      "name": "Immutable",
-      "rank": 119,
-      "market_cap_usd": 174159658.13327965,
+      "symbol": "SENT",
+      "name": "Sentient",
+      "rank": 117,
+      "market_cap_usd": 174124910.74491403,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 1587273.5417,
-          "open_interest_usd": 2373277.461
+          "perp_volume_usd": 14562876.36234,
+          "open_interest_usd": 8282961.456
         },
         "Bybit": {
-          "perp_volume_usd": 164815.0021,
-          "open_interest_usd": 2367450.59
+          "perp_volume_usd": 4355751.5987,
+          "open_interest_usd": 2799886.64
         }
       }
     },
     {
       "symbol": "COMP",
       "name": "Compound",
-      "rank": 120,
-      "market_cap_usd": 173832190.8768916,
+      "rank": 118,
+      "market_cap_usd": 173331498.62319392,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 1550247.88,
-          "open_interest_usd": 3412223.7339600003
+          "perp_volume_usd": 2489226.16,
+          "open_interest_usd": 3418050.5596
         },
         "Bybit": {
-          "perp_volume_usd": 570260.946,
-          "open_interest_usd": 4235551.02
+          "perp_volume_usd": 440960.2657,
+          "open_interest_usd": 3953317.47
         }
       }
     },
     {
-      "symbol": "SOON",
-      "name": "SOON",
-      "rank": 121,
-      "market_cap_usd": 172953628.82825008,
+      "symbol": "DCR",
+      "name": "Decred",
+      "rank": 119,
+      "market_cap_usd": 171483103.85855997,
+      "exchanges": {}
+    },
+    {
+      "symbol": "KAIA",
+      "name": "Kaia",
+      "rank": 120,
+      "market_cap_usd": 170849479.28370506,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 3034631.2834,
-          "open_interest_usd": 12189576.0128
+          "perp_volume_usd": 2289489.53989,
+          "open_interest_usd": 1642767.61556
         },
         "Bybit": {
-          "perp_volume_usd": 1131628.3656,
-          "open_interest_usd": 4352852.06
+          "perp_volume_usd": 874373.7155,
+          "open_interest_usd": 757583.13
+        }
+      }
+    },
+    {
+      "symbol": "IMX",
+      "name": "Immutable",
+      "rank": 121,
+      "market_cap_usd": 168564068.88053182,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 3151560.4986,
+          "open_interest_usd": 2123984.94
+        },
+        "Bybit": {
+          "perp_volume_usd": 564567.7247,
+          "open_interest_usd": 1905763.69
+        }
+      }
+    },
+    {
+      "symbol": "TEL",
+      "name": "Telcoin",
+      "rank": 122,
+      "market_cap_usd": 167826807.4778728,
+      "exchanges": {}
+    },
+    {
+      "symbol": "GRT",
+      "name": "The Graph",
+      "rank": 123,
+      "market_cap_usd": 166134789.87065905,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 3361881.05635,
+          "open_interest_usd": 2016622.0682100002
+        },
+        "Bybit": {
+          "perp_volume_usd": 1019079.3507,
+          "open_interest_usd": 2135144.41
         }
       }
     },
     {
       "symbol": "CFX",
       "name": "Conflux",
-      "rank": 122,
-      "market_cap_usd": 169384604.3959253,
+      "rank": 124,
+      "market_cap_usd": 161640756.74216786,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 2572220.47688,
-          "open_interest_usd": 2849374.4662900004
+          "perp_volume_usd": 3503158.64568,
+          "open_interest_usd": 2530552.35072
         },
         "Bybit": {
-          "perp_volume_usd": 197239.5379,
-          "open_interest_usd": 1539513.48
-        }
-      }
-    },
-    {
-      "symbol": "RUNE",
-      "name": "THORChain",
-      "rank": 123,
-      "market_cap_usd": 168380997.36684817,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 2828080.6697,
-          "open_interest_usd": 3228985.9469999997
-        },
-        "Bybit": {
-          "perp_volume_usd": 604026.7718,
-          "open_interest_usd": 2526711.24
+          "perp_volume_usd": 442894.3635,
+          "open_interest_usd": 1276448.44
         }
       }
     },
     {
       "symbol": "OP",
       "name": "Optimism",
-      "rank": 124,
-      "market_cap_usd": 164741429.1161355,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 11426446.29888,
-          "open_interest_usd": 11343723.516489001
-        },
-        "Bybit": {
-          "perp_volume_usd": 3014724.484,
-          "open_interest_usd": 6195595.47
-        }
-      }
-    },
-    {
-      "symbol": "FLOKI",
-      "name": "FLOKI",
       "rank": 125,
-      "market_cap_usd": 158717759.89328125,
-      "exchanges": {}
+      "market_cap_usd": 160163077.21168712,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 23486397.038326,
+          "open_interest_usd": 11302600.849008
+        },
+        "Bybit": {
+          "perp_volume_usd": 9304100.8659,
+          "open_interest_usd": 6279568.07
+        }
+      }
     },
     {
-      "symbol": "AR",
-      "name": "Arweave",
+      "symbol": "SOON",
+      "name": "SOON",
       "rank": 126,
-      "market_cap_usd": 156200960.53771034,
+      "market_cap_usd": 159426517.05149814,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 5440868.983,
-          "open_interest_usd": 3639122.7561
+          "perp_volume_usd": 4155079.6626,
+          "open_interest_usd": 11229538.8468
         },
         "Bybit": {
-          "perp_volume_usd": 679742.1317,
-          "open_interest_usd": 1696156.6
+          "perp_volume_usd": 2520524.2771,
+          "open_interest_usd": 4284953.91
         }
       }
     },
     {
-      "symbol": "ENS",
-      "name": "Ethereum Name Service",
+      "symbol": "ZBCN",
+      "name": "Zebec Network",
       "rank": 127,
-      "market_cap_usd": 155302269.9137177,
+      "market_cap_usd": 149593830.78536227,
       "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 1822503.666,
-          "open_interest_usd": 2125081.2636
-        },
         "Bybit": {
-          "perp_volume_usd": 458616.2523,
-          "open_interest_usd": 1754452.96
+          "perp_volume_usd": 572148.7407,
+          "open_interest_usd": 345840.33
         }
       }
+    },
+    {
+      "symbol": "GOMINING",
+      "name": "GoМining",
+      "rank": 128,
+      "market_cap_usd": 147476389.6853163,
+      "exchanges": {}
     },
     {
       "symbol": "JASMY",
       "name": "JasmyCoin",
-      "rank": 128,
-      "market_cap_usd": 154314876.25853163,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 1417616.029772,
-          "open_interest_usd": 1542294.692092
-        },
-        "Bybit": {
-          "perp_volume_usd": 610575.0182,
-          "open_interest_usd": 2011669.84
-        }
-      }
-    },
-    {
-      "symbol": "AKT",
-      "name": "Akash Network",
       "rank": 129,
-      "market_cap_usd": 153117001.77809823,
+      "market_cap_usd": 144393073.82754886,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 1684450.99316,
-          "open_interest_usd": 4590669.90372
+          "perp_volume_usd": 3295296.152702,
+          "open_interest_usd": 1531396.607664
         },
         "Bybit": {
-          "perp_volume_usd": 818360.6269,
-          "open_interest_usd": 1034111.37
+          "perp_volume_usd": 1941132.6286,
+          "open_interest_usd": 2207655.37
         }
       }
     },
     {
-      "symbol": "ZAMA",
-      "name": "Zama",
+      "symbol": "CAP",
+      "name": "Cap",
       "rank": 130,
-      "market_cap_usd": 153141121.85834074,
+      "market_cap_usd": 143174200.94672364,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 4973627.17066,
-          "open_interest_usd": 6473222.392700001
+          "perp_volume_usd": 16153926.66101,
+          "open_interest_usd": 25176432.11792
         },
         "Bybit": {
-          "perp_volume_usd": 527660.7035,
-          "open_interest_usd": 1904382.12
+          "perp_volume_usd": 3272885.3013,
+          "open_interest_usd": 7469036.27
         }
       }
     },
@@ -1813,270 +1804,279 @@
       "symbol": "IOTA",
       "name": "IOTA",
       "rank": 131,
-      "market_cap_usd": 149086271.91532362,
+      "market_cap_usd": 142332830.9028431,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 1574209.571325,
-          "open_interest_usd": 1932298.6011960001
+          "perp_volume_usd": 4675502.663522,
+          "open_interest_usd": 1776374.1440980001
         },
         "Bybit": {
-          "perp_volume_usd": 237294.1993,
-          "open_interest_usd": 1139639.04
+          "perp_volume_usd": 583381.1718,
+          "open_interest_usd": 1085456.76
         }
       }
     },
     {
-      "symbol": "GOMINING",
-      "name": "GoМining",
+      "symbol": "FLOKI",
+      "name": "FLOKI",
       "rank": 132,
-      "market_cap_usd": 146878181.9866657,
+      "market_cap_usd": 141583212.04674196,
       "exchanges": {}
     },
     {
-      "symbol": "TEL",
-      "name": "Telcoin",
+      "symbol": "AR",
+      "name": "Arweave",
       "rank": 133,
-      "market_cap_usd": 143755452.9021589,
-      "exchanges": {}
-    },
-    {
-      "symbol": "CAP",
-      "name": "Cap",
-      "rank": 134,
-      "market_cap_usd": 144182035.81590888,
+      "market_cap_usd": 137015094.08507016,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 6562434.98781,
-          "open_interest_usd": 24408319.60368
+          "perp_volume_usd": 6425516.428,
+          "open_interest_usd": 3450621.2297999994
         },
         "Bybit": {
-          "perp_volume_usd": 2108827.4258,
-          "open_interest_usd": 7802350.95
-        }
-      }
-    },
-    {
-      "symbol": "SENT",
-      "name": "Sentient",
-      "rank": 135,
-      "market_cap_usd": 140218344.38832474,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 5729961.60663,
-          "open_interest_usd": 7515830.19375
-        },
-        "Bybit": {
-          "perp_volume_usd": 2912562.7297,
-          "open_interest_usd": 2809942.21
-        }
-      }
-    },
-    {
-      "symbol": "MON",
-      "name": "Monad",
-      "rank": 136,
-      "market_cap_usd": 137173271.21680012,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 13508497.94444,
-          "open_interest_usd": 11352217.38104
-        },
-        "Bybit": {
-          "perp_volume_usd": 5838551.0907,
-          "open_interest_usd": 7342334.96
-        }
-      }
-    },
-    {
-      "symbol": "KMNO",
-      "name": "Kamino",
-      "rank": 137,
-      "market_cap_usd": 139936783.3573609,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 1928309.139,
-          "open_interest_usd": 1946630.8506999998
-        },
-        "Bybit": {
-          "perp_volume_usd": 306189.5621,
-          "open_interest_usd": 1003458.85
-        }
-      }
-    },
-    {
-      "symbol": "TRAC",
-      "name": "OriginTrail",
-      "rank": 138,
-      "market_cap_usd": 139272275.46087685,
-      "exchanges": {}
-    },
-    {
-      "symbol": "TWT",
-      "name": "Trust Wallet Token",
-      "rank": 139,
-      "market_cap_usd": 135634558.0352022,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 836327.5069,
-          "open_interest_usd": 2102352.6334
-        },
-        "Bybit": {
-          "perp_volume_usd": 372387.793,
-          "open_interest_usd": 2418998.81
-        }
-      }
-    },
-    {
-      "symbol": "JTO",
-      "name": "Jito",
-      "rank": 140,
-      "market_cap_usd": 131522261.97547317,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 8732151.4571,
-          "open_interest_usd": 5068947.8784
-        },
-        "Bybit": {
-          "perp_volume_usd": 1571852.5228,
-          "open_interest_usd": 2563565.24
-        }
-      }
-    },
-    {
-      "symbol": "MX",
-      "name": "MX Token",
-      "rank": 141,
-      "market_cap_usd": 129336224.5386024,
-      "exchanges": {}
-    },
-    {
-      "symbol": "THETA",
-      "name": "Theta Network",
-      "rank": 142,
-      "market_cap_usd": 127374418.3542919,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 1622482.8543,
-          "open_interest_usd": 1821773.88448
-        },
-        "Bybit": {
-          "perp_volume_usd": 452981.426,
-          "open_interest_usd": 1682667.6
-        }
-      }
-    },
-    {
-      "symbol": "MET",
-      "name": "Meteora",
-      "rank": 143,
-      "market_cap_usd": 126546274.80734524,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 5408542.5405,
-          "open_interest_usd": 2831156.0949999997
-        },
-        "Bybit": {
-          "perp_volume_usd": 932770.9391,
-          "open_interest_usd": 1996563.53
-        }
-      }
-    },
-    {
-      "symbol": "WIF",
-      "name": "dogwifhat",
-      "rank": 144,
-      "market_cap_usd": 123367226.16528071,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 7547828.02823,
-          "open_interest_usd": 8002905.1446
-        },
-        "Bybit": {
-          "perp_volume_usd": 3255124.1891,
-          "open_interest_usd": 6278827.44
-        }
-      }
-    },
-    {
-      "symbol": "FLUID",
-      "name": "Fluid",
-      "rank": 145,
-      "market_cap_usd": 123319112.0043414,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 2639910.2757,
-          "open_interest_usd": 1465720.2987000002
-        },
-        "Bybit": {
-          "perp_volume_usd": 1909539.5395,
-          "open_interest_usd": 1343816.81
-        }
-      }
-    },
-    {
-      "symbol": "XCN",
-      "name": "Onyxcoin",
-      "rank": 146,
-      "market_cap_usd": 121383690.278683,
-      "exchanges": {
-        "Bybit": {
-          "perp_volume_usd": 430560.6888,
-          "open_interest_usd": 1057329.86
-        }
-      }
-    },
-    {
-      "symbol": "EIGEN",
-      "name": "EigenCloud",
-      "rank": 147,
-      "market_cap_usd": 120052318.25488442,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 4201954.58822,
-          "open_interest_usd": 3113684.99538
-        },
-        "Bybit": {
-          "perp_volume_usd": 489271.5256,
-          "open_interest_usd": 3371938.17
-        }
-      }
-    },
-    {
-      "symbol": "CVX",
-      "name": "Convex Finance",
-      "rank": 148,
-      "market_cap_usd": 117667377.51993154,
-      "exchanges": {
-        "Binance": {
-          "perp_volume_usd": 2879667.6826,
-          "open_interest_usd": 1364133.0568
-        },
-        "Bybit": {
-          "perp_volume_usd": 1145492.3383,
-          "open_interest_usd": 1420368.83
+          "perp_volume_usd": 1221808.6011,
+          "open_interest_usd": 1296892.31
         }
       }
     },
     {
       "symbol": "VSN",
       "name": "Vision",
-      "rank": 149,
-      "market_cap_usd": 114965192.38249093,
+      "rank": 134,
+      "market_cap_usd": 135167679.62123507,
       "exchanges": {}
     },
     {
-      "symbol": "BAT",
-      "name": "Basic Attention Token",
-      "rank": 150,
-      "market_cap_usd": 114049180.27546518,
+      "symbol": "ENS",
+      "name": "Ethereum Name Service",
+      "rank": 135,
+      "market_cap_usd": 132536559.91797498,
       "exchanges": {
         "Binance": {
-          "perp_volume_usd": 6194752.674571,
-          "open_interest_usd": 3436542.1671209997
+          "perp_volume_usd": 3990932.511,
+          "open_interest_usd": 1982552.6877000001
         },
         "Bybit": {
-          "perp_volume_usd": 1054972.0285,
-          "open_interest_usd": 1872093.65
+          "perp_volume_usd": 1211766.0087,
+          "open_interest_usd": 1418829.49
+        }
+      }
+    },
+    {
+      "symbol": "AKT",
+      "name": "Akash Network",
+      "rank": 136,
+      "market_cap_usd": 131185650.60480843,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 2052760.58855,
+          "open_interest_usd": 3654521.11773
+        },
+        "Bybit": {
+          "perp_volume_usd": 413784.3862,
+          "open_interest_usd": 774948.56
+        }
+      }
+    },
+    {
+      "symbol": "WIF",
+      "name": "dogwifhat",
+      "rank": 137,
+      "market_cap_usd": 130279577.67919096,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 13260362.18963,
+          "open_interest_usd": 8980410.711119998
+        },
+        "Bybit": {
+          "perp_volume_usd": 8047847.2478,
+          "open_interest_usd": 7688706.76
+        }
+      }
+    },
+    {
+      "symbol": "KMNO",
+      "name": "Kamino",
+      "rank": 138,
+      "market_cap_usd": 129958532.07602923,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 2537019.40362,
+          "open_interest_usd": 1819791.994
+        },
+        "Bybit": {
+          "perp_volume_usd": 289518.3843,
+          "open_interest_usd": 708951.65
+        }
+      }
+    },
+    {
+      "symbol": "MX",
+      "name": "MX Token",
+      "rank": 139,
+      "market_cap_usd": 128316612.20747018,
+      "exchanges": {}
+    },
+    {
+      "symbol": "THETA",
+      "name": "Theta Network",
+      "rank": 140,
+      "market_cap_usd": 123874756.23841102,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 5522540.7056,
+          "open_interest_usd": 1641639.8991299998
+        },
+        "Bybit": {
+          "perp_volume_usd": 2043860.3547,
+          "open_interest_usd": 1478109.42
+        }
+      }
+    },
+    {
+      "symbol": "ZAMA",
+      "name": "Zama",
+      "rank": 141,
+      "market_cap_usd": 119119789.64457959,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 6703479.67095,
+          "open_interest_usd": 5345491.82745
+        },
+        "Bybit": {
+          "perp_volume_usd": 1086289.9591,
+          "open_interest_usd": 1559429.5
+        }
+      }
+    },
+    {
+      "symbol": "TWT",
+      "name": "Trust Wallet Token",
+      "rank": 142,
+      "market_cap_usd": 118387106.74378258,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 1291514.0365,
+          "open_interest_usd": 1903870.6500000001
+        },
+        "Bybit": {
+          "perp_volume_usd": 602653.9312,
+          "open_interest_usd": 1932927.34
+        }
+      }
+    },
+    {
+      "symbol": "JTO",
+      "name": "Jito",
+      "rank": 143,
+      "market_cap_usd": 115117094.74952921,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 20205341.7239,
+          "open_interest_usd": 4739733.061
+        },
+        "Bybit": {
+          "perp_volume_usd": 3869877.6646,
+          "open_interest_usd": 2170242.29
+        }
+      }
+    },
+    {
+      "symbol": "XCN",
+      "name": "Onyxcoin",
+      "rank": 144,
+      "market_cap_usd": 112246060.55543251,
+      "exchanges": {
+        "Bybit": {
+          "perp_volume_usd": 568959.4005,
+          "open_interest_usd": 1147585.74
+        }
+      }
+    },
+    {
+      "symbol": "S",
+      "name": "Sonic",
+      "rank": 145,
+      "market_cap_usd": 111307296.80253053,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 4502020.93067,
+          "open_interest_usd": 2929692.4134
+        },
+        "Bybit": {
+          "perp_volume_usd": 2023249.3414,
+          "open_interest_usd": 2527591.35
+        }
+      }
+    },
+    {
+      "symbol": "FLUID",
+      "name": "Fluid",
+      "rank": 146,
+      "market_cap_usd": 110438562.72157006,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 1646687.5925,
+          "open_interest_usd": 1085124.5949
+        },
+        "Bybit": {
+          "perp_volume_usd": 329388.4277,
+          "open_interest_usd": 1015037.45
+        }
+      }
+    },
+    {
+      "symbol": "TRAC",
+      "name": "OriginTrail",
+      "rank": 147,
+      "market_cap_usd": 109025667.01685339,
+      "exchanges": {}
+    },
+    {
+      "symbol": "AXS",
+      "name": "Axie Infinity",
+      "rank": 148,
+      "market_cap_usd": 104112663.67012762,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 4913023.3296,
+          "open_interest_usd": 3040389.4118
+        },
+        "Bybit": {
+          "perp_volume_usd": 1069477.9996,
+          "open_interest_usd": 977609.09
+        }
+      }
+    },
+    {
+      "symbol": "CVX",
+      "name": "Convex Finance",
+      "rank": 149,
+      "market_cap_usd": 103625534.75161602,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 3940998.189,
+          "open_interest_usd": 1230975.6896
+        },
+        "Bybit": {
+          "perp_volume_usd": 1430695.1108,
+          "open_interest_usd": 1270968.03
+        }
+      }
+    },
+    {
+      "symbol": "MANA",
+      "name": "Decentraland",
+      "rank": 150,
+      "market_cap_usd": 103011003.63164522,
+      "exchanges": {
+        "Binance": {
+          "perp_volume_usd": 2932698.34479,
+          "open_interest_usd": 1986522.68594
+        },
+        "Bybit": {
+          "perp_volume_usd": 707660.5763,
+          "open_interest_usd": 1360594.0
         }
       }
     }
