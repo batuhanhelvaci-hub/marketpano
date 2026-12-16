@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:12:55.252098+00:00",
+  "generated_at": "2026-12-16T04:09:08.579813+00:00",
   "kapsam": "GitHub 6 borsa",
   "exchanges": [
     "Hyperliquid",
@@ -13,86 +13,86 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "rank": 1,
-      "market_cap_usd": 890551241367.0526,
+      "market_cap_usd": 905402395911.098,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 3620423626.739376,
-          "open_interest_usd": 2019425202.07602
+          "perp_volume_usd": 3991312982.1474934,
+          "open_interest_usd": 1990795603.9924757
         },
         "OKX": {
-          "perp_volume_usd": 6998076297.387119,
-          "open_interest_usd": 1410462187.2932847
+          "perp_volume_usd": 9973792997.08428,
+          "open_interest_usd": 1379246298.432243
         },
         "Bitget": {
-          "perp_volume_usd": 2953264622.88851,
-          "open_interest_usd": 1603926688.2055213
+          "perp_volume_usd": 3926078165.66407,
+          "open_interest_usd": 1665061543.5890896
         },
         "Gate": {
-          "perp_volume_usd": 3538143644.0,
-          "open_interest_usd": 3136632429.8939104
+          "perp_volume_usd": 4708658668.0,
+          "open_interest_usd": 3106875318.42712
         },
         "MEXC": {
-          "perp_volume_usd": 3293735609.66984,
-          "open_interest_usd": 3597712313.26864
+          "perp_volume_usd": 4113098288.47062,
+          "open_interest_usd": 3590150954.09278
+        }
+      }
+    },
+    {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "rank": 2,
+      "market_cap_usd": 171867226784.35962,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 898310330.0261792,
+          "open_interest_usd": 1082780276.0479593
+        },
+        "OKX": {
+          "perp_volume_usd": 5956747458.890269,
+          "open_interest_usd": 956013622.2309413
+        },
+        "Bitget": {
+          "perp_volume_usd": 1278919666.3084,
+          "open_interest_usd": 1052003283.9715058
+        },
+        "Gate": {
+          "perp_volume_usd": 3715422116.0,
+          "open_interest_usd": 1080397394.9183998
+        },
+        "MEXC": {
+          "perp_volume_usd": 1007600240.1218,
+          "open_interest_usd": 892231081.3836001
         }
       }
     },
     {
       "symbol": "USDT",
       "name": "Tether USDt",
-      "rank": 2,
-      "market_cap_usd": 171728423438.74222,
-      "exchanges": {}
-    },
-    {
-      "symbol": "ETH",
-      "name": "Ethereum",
       "rank": 3,
-      "market_cap_usd": 167601386228.5214,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 989450001.0995197,
-          "open_interest_usd": 1044450818.9040798
-        },
-        "OKX": {
-          "perp_volume_usd": 5550280518.81576,
-          "open_interest_usd": 968877542.3818413
-        },
-        "Bitget": {
-          "perp_volume_usd": 1138827678.8132,
-          "open_interest_usd": 1032317551.189201
-        },
-        "Gate": {
-          "perp_volume_usd": 3122250219.0,
-          "open_interest_usd": 1162315461.4272
-        },
-        "MEXC": {
-          "perp_volume_usd": 810529273.422,
-          "open_interest_usd": 713765492.7171999
-        }
-      }
+      "market_cap_usd": 171667214206.33453,
+      "exchanges": {}
     },
     {
       "symbol": "USDC",
       "name": "USDC",
       "rank": 4,
-      "market_cap_usd": 69600813024.04927,
+      "market_cap_usd": 69067105684.30417,
       "exchanges": {
         "OKX": {
-          "perp_volume_usd": 105805.49122000001,
-          "open_interest_usd": 422111.17234000005
+          "perp_volume_usd": 25489.63544,
+          "open_interest_usd": 422160.82388
         },
         "Bitget": {
-          "perp_volume_usd": 35560.25918,
-          "open_interest_usd": 3602004.4635300008
+          "perp_volume_usd": 26038.19999,
+          "open_interest_usd": 3596239.5919199996
         },
         "Gate": {
-          "perp_volume_usd": 8550.0,
-          "open_interest_usd": 381364.2576
+          "perp_volume_usd": 15061.0,
+          "open_interest_usd": 384029.5504
         },
         "MEXC": {
-          "perp_volume_usd": 709082.5151,
-          "open_interest_usd": 9452590.14
+          "perp_volume_usd": 168288.3289,
+          "open_interest_usd": 9430351.624400001
         }
       }
     },
@@ -100,27 +100,27 @@
       "symbol": "BNB",
       "name": "BNB",
       "rank": 5,
-      "market_cap_usd": 55654158669.3961,
+      "market_cap_usd": 57225273970.54916,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 17931280.059619997,
-          "open_interest_usd": 17995000.866
+          "perp_volume_usd": 16974113.84621999,
+          "open_interest_usd": 18120722.8519
         },
         "OKX": {
-          "perp_volume_usd": 35214621.681099996,
-          "open_interest_usd": 24515183.491699997
+          "perp_volume_usd": 43743388.4024,
+          "open_interest_usd": 24413055.3974
         },
         "Bitget": {
-          "perp_volume_usd": 5225301.6841,
-          "open_interest_usd": 35933949.14650006
+          "perp_volume_usd": 6878843.263,
+          "open_interest_usd": 37624228.05489998
         },
         "Gate": {
-          "perp_volume_usd": 50794495.0,
-          "open_interest_usd": 194312927.025
+          "perp_volume_usd": 81154898.0,
+          "open_interest_usd": 207250626.07200003
         },
         "MEXC": {
-          "perp_volume_usd": 7757290.8709,
-          "open_interest_usd": 24589300.1886
+          "perp_volume_usd": 12592276.8581,
+          "open_interest_usd": 25594533.1257
         }
       }
     },
@@ -128,27 +128,27 @@
       "symbol": "XRP",
       "name": "XRP",
       "rank": 6,
-      "market_cap_usd": 46874784849.5186,
+      "market_cap_usd": 47558913632.09117,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 72908277.1518,
-          "open_interest_usd": 66796061.43168
+          "perp_volume_usd": 86225201.10298997,
+          "open_interest_usd": 66895968.29682
         },
         "OKX": {
-          "perp_volume_usd": 192096871.4709,
-          "open_interest_usd": 52435301.99819999
+          "perp_volume_usd": 182345795.42159998,
+          "open_interest_usd": 54867347.49119998
         },
         "Bitget": {
-          "perp_volume_usd": 69309284.2285,
-          "open_interest_usd": 110742004.2234
+          "perp_volume_usd": 91856131.4367,
+          "open_interest_usd": 121691277.9992
         },
         "Gate": {
-          "perp_volume_usd": 200167331.0,
-          "open_interest_usd": 133086661.356
+          "perp_volume_usd": 269620237.0,
+          "open_interest_usd": 141780023.51999998
         },
         "MEXC": {
-          "perp_volume_usd": 160599702.0586,
-          "open_interest_usd": 59587707.424
+          "perp_volume_usd": 96818953.6593,
+          "open_interest_usd": 60883685.25750001
         }
       }
     },
@@ -156,27 +156,27 @@
       "symbol": "SOL",
       "name": "Solana",
       "rank": 7,
-      "market_cap_usd": 32739078980.131897,
+      "market_cap_usd": 33312073711.227024,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 188166457.51272017,
-          "open_interest_usd": 244022751.18458015
+          "perp_volume_usd": 217592188.8948201,
+          "open_interest_usd": 252571756.37980002
         },
         "OKX": {
-          "perp_volume_usd": 610251318.503,
-          "open_interest_usd": 152281380.1120001
+          "perp_volume_usd": 626922110.0107,
+          "open_interest_usd": 153605141.90420005
         },
         "Bitget": {
-          "perp_volume_usd": 120451610.9515,
-          "open_interest_usd": 230287956.0144029
+          "perp_volume_usd": 108976587.6363,
+          "open_interest_usd": 232046845.32150033
         },
         "Gate": {
-          "perp_volume_usd": 301763135.0,
-          "open_interest_usd": 384586400.04
+          "perp_volume_usd": 316098522.0,
+          "open_interest_usd": 397901232.96
         },
         "MEXC": {
-          "perp_volume_usd": 664206803.043,
-          "open_interest_usd": 178668571.27
+          "perp_volume_usd": 525836969.974,
+          "open_interest_usd": 169948539.37600002
         }
       }
     },
@@ -184,27 +184,27 @@
       "symbol": "TRX",
       "name": "TRON",
       "rank": 8,
-      "market_cap_usd": 26311094445.282654,
+      "market_cap_usd": 26679739114.03049,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 1889919.8394899997,
-          "open_interest_usd": 7853023.046399999
+          "perp_volume_usd": 1765230.1457699998,
+          "open_interest_usd": 8341327.4256
         },
         "OKX": {
-          "perp_volume_usd": 7999374.930799999,
-          "open_interest_usd": 18426710.2231
+          "perp_volume_usd": 9937697.889,
+          "open_interest_usd": 18467761.067
         },
         "Bitget": {
-          "perp_volume_usd": 1168962.6819,
-          "open_interest_usd": 7571334.64578
+          "perp_volume_usd": 1272334.36878,
+          "open_interest_usd": 7593070.8588000005
         },
         "Gate": {
-          "perp_volume_usd": 14470200.0,
-          "open_interest_usd": 67150011.15
+          "perp_volume_usd": 21268940.0,
+          "open_interest_usd": 68730428.40799999
         },
         "MEXC": {
-          "perp_volume_usd": 1294850.5046,
-          "open_interest_usd": 3224359.1688
+          "perp_volume_usd": 1559535.2629,
+          "open_interest_usd": 3505268.2532
         }
       }
     },
@@ -212,27 +212,27 @@
       "symbol": "HYPE",
       "name": "Hyperliquid",
       "rank": 9,
-      "market_cap_usd": 15189962662.87919,
+      "market_cap_usd": 15851476671.886415,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 311799116.7579795,
-          "open_interest_usd": 1112076594.9598997
+          "perp_volume_usd": 430799872.0906603,
+          "open_interest_usd": 1169681256.6350381
         },
         "OKX": {
-          "perp_volume_usd": 174461366.75550002,
-          "open_interest_usd": 86190085.0217
+          "perp_volume_usd": 234440670.76,
+          "open_interest_usd": 94222712.6248
         },
         "Bitget": {
-          "perp_volume_usd": 31015034.34388,
-          "open_interest_usd": 139983185.60910004
+          "perp_volume_usd": 39523357.59849,
+          "open_interest_usd": 145739462.55195007
         },
         "Gate": {
-          "perp_volume_usd": 162472950.0,
-          "open_interest_usd": 293176286.7264
+          "perp_volume_usd": 174113393.0,
+          "open_interest_usd": 312966265.368
         },
         "MEXC": {
-          "perp_volume_usd": 44221045.8718,
-          "open_interest_usd": 64479285.645600006
+          "perp_volume_usd": 55242085.7507,
+          "open_interest_usd": 54961874.413600005
         }
       }
     },
@@ -240,27 +240,27 @@
       "symbol": "ZEC",
       "name": "Zcash",
       "rank": 10,
-      "market_cap_usd": 10699148021.033339,
+      "market_cap_usd": 10691313690.858583,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 250500975.75229973,
-          "open_interest_usd": 166856771.07360008
+          "perp_volume_usd": 149652418.57470027,
+          "open_interest_usd": 162818727.54
         },
         "OKX": {
-          "perp_volume_usd": 1000019117.5259999,
-          "open_interest_usd": 105588681.69299999
+          "perp_volume_usd": 946492351.2828,
+          "open_interest_usd": 102041067.2652
         },
         "Bitget": {
-          "perp_volume_usd": 88150312.10804,
-          "open_interest_usd": 70206830.11923006
+          "perp_volume_usd": 86864171.12865,
+          "open_interest_usd": 73859387.94219998
         },
         "Gate": {
-          "perp_volume_usd": 637737571.0,
-          "open_interest_usd": 244274781.95999998
+          "perp_volume_usd": 493907701.0,
+          "open_interest_usd": 269811971.4852
         },
         "MEXC": {
-          "perp_volume_usd": 725867010.2459,
-          "open_interest_usd": 70774929.83680001
+          "perp_volume_usd": 773389836.823,
+          "open_interest_usd": 73980807.3592
         }
       }
     },
@@ -268,34 +268,34 @@
       "symbol": "LEO",
       "name": "UNUS SED LEO",
       "rank": 11,
-      "market_cap_usd": 8718134775.979898,
+      "market_cap_usd": 8716269200.110825,
       "exchanges": {}
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "rank": 12,
-      "market_cap_usd": 7018844418.180869,
+      "market_cap_usd": 7066981636.909559,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 41380811.19524,
-          "open_interest_usd": 16196249.566041999
+          "perp_volume_usd": 23102949.456181988,
+          "open_interest_usd": 18001112.289776
         },
         "OKX": {
-          "perp_volume_usd": 138266394.5752,
-          "open_interest_usd": 34979024.33089999
+          "perp_volume_usd": 167932288.5546,
+          "open_interest_usd": 36911613.44159998
         },
         "Bitget": {
-          "perp_volume_usd": 17180733.5805,
-          "open_interest_usd": 43321897.8162
+          "perp_volume_usd": 17338436.84802,
+          "open_interest_usd": 42739025.09632
         },
         "Gate": {
-          "perp_volume_usd": 202945841.0,
-          "open_interest_usd": 111721952.142
+          "perp_volume_usd": 240758173.0,
+          "open_interest_usd": 117439133.41440001
         },
         "MEXC": {
-          "perp_volume_usd": 13054278.989,
-          "open_interest_usd": 16161472.739999998
+          "perp_volume_usd": 23514646.509,
+          "open_interest_usd": 17247501.495
         }
       }
     },
@@ -303,19 +303,19 @@
       "symbol": "XMR",
       "name": "Monero",
       "rank": 13,
-      "market_cap_usd": 6611035857.378672,
+      "market_cap_usd": 6738782478.281574,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 24862560.88515999,
-          "open_interest_usd": 41340613.676340036
+          "perp_volume_usd": 22600433.01770002,
+          "open_interest_usd": 40202386.4871
         },
         "Bitget": {
-          "perp_volume_usd": 2050326.6994,
-          "open_interest_usd": 5633162.533200011
+          "perp_volume_usd": 2304369.4986,
+          "open_interest_usd": 5333034.045999999
         },
         "Gate": {
-          "perp_volume_usd": 1387874.0,
-          "open_interest_usd": 15339847.29
+          "perp_volume_usd": 1408975.0,
+          "open_interest_usd": 10312424.956
         }
       }
     },
@@ -323,27 +323,27 @@
       "symbol": "LINK",
       "name": "Chainlink",
       "rank": 14,
-      "market_cap_usd": 5208648851.555303,
+      "market_cap_usd": 5406870358.104285,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 4400334.444309998,
-          "open_interest_usd": 19218882.787480004
+          "perp_volume_usd": 4711887.6853100015,
+          "open_interest_usd": 19985375.912240002
         },
         "OKX": {
-          "perp_volume_usd": 28752364.9573,
-          "open_interest_usd": 14226655.981599998
+          "perp_volume_usd": 32210944.8498,
+          "open_interest_usd": 14485870.985399997
         },
         "Bitget": {
-          "perp_volume_usd": 4971948.114,
-          "open_interest_usd": 23538946.104
+          "perp_volume_usd": 8709205.122,
+          "open_interest_usd": 24289719.399
         },
         "Gate": {
-          "perp_volume_usd": 72799354.0,
-          "open_interest_usd": 33972058.992
+          "perp_volume_usd": 78246108.0,
+          "open_interest_usd": 39485170.872
         },
         "MEXC": {
-          "perp_volume_usd": 17836033.5263,
-          "open_interest_usd": 16474081.9908
+          "perp_volume_usd": 18152003.6881,
+          "open_interest_usd": 17545354.334200002
         }
       }
     },
@@ -351,7 +351,7 @@
       "symbol": "USDE",
       "name": "Ethena USDe",
       "rank": 15,
-      "market_cap_usd": 4889691755.826854,
+      "market_cap_usd": 4866155787.18274,
       "exchanges": {
         "MEXC": {
           "perp_volume_usd": 0.0,
@@ -363,27 +363,27 @@
       "symbol": "ADA",
       "name": "Cardano",
       "rank": 16,
-      "market_cap_usd": 4316347588.3064995,
+      "market_cap_usd": 4495816796.605086,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 7746846.668359996,
-          "open_interest_usd": 17555297.119
+          "perp_volume_usd": 5448640.063280002,
+          "open_interest_usd": 17802254.97504
         },
         "OKX": {
-          "perp_volume_usd": 25864590.139,
-          "open_interest_usd": 17548820.292999998
+          "perp_volume_usd": 35333105.08,
+          "open_interest_usd": 17951170.755
         },
         "Bitget": {
-          "perp_volume_usd": 13009405.8562,
-          "open_interest_usd": 19987557.5398
+          "perp_volume_usd": 9708137.6065,
+          "open_interest_usd": 20845579.531999998
         },
         "Gate": {
-          "perp_volume_usd": 11018964.0,
-          "open_interest_usd": 39323144.904
+          "perp_volume_usd": 15084922.0,
+          "open_interest_usd": 39133554.48
         },
         "MEXC": {
-          "perp_volume_usd": 9624839.2662,
-          "open_interest_usd": 18867425.031
+          "perp_volume_usd": 7132727.6698,
+          "open_interest_usd": 18516246.952
         }
       }
     },
@@ -391,34 +391,34 @@
       "symbol": "DAI",
       "name": "Dai",
       "rank": 17,
-      "market_cap_usd": 4206534857.553286,
+      "market_cap_usd": 4202967822.8460336,
       "exchanges": {}
     },
     {
       "symbol": "XLM",
       "name": "Stellar",
       "rank": 18,
-      "market_cap_usd": 4186886794.38856,
+      "market_cap_usd": 4163878268.940203,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 1009560.6732099998,
-          "open_interest_usd": 3392612.3106
+          "perp_volume_usd": 903272.42876,
+          "open_interest_usd": 3326379.78393
         },
         "OKX": {
-          "perp_volume_usd": 6869787.5004,
-          "open_interest_usd": 6378800.986799998
+          "perp_volume_usd": 7850981.808,
+          "open_interest_usd": 6201513.519999999
         },
         "Bitget": {
-          "perp_volume_usd": 2365720.0202,
-          "open_interest_usd": 11137940.94182
+          "perp_volume_usd": 2419746.94162,
+          "open_interest_usd": 11184382.232549999
         },
         "Gate": {
-          "perp_volume_usd": 17205519.0,
-          "open_interest_usd": 30169578.2784
+          "perp_volume_usd": 17023063.0,
+          "open_interest_usd": 28559212.416
         },
         "MEXC": {
-          "perp_volume_usd": 4624948.4006,
-          "open_interest_usd": 6212658.4212
+          "perp_volume_usd": 3795327.7457,
+          "open_interest_usd": 7231645.8872
         }
       }
     },
@@ -426,27 +426,27 @@
       "symbol": "BCH",
       "name": "Bitcoin Cash",
       "rank": 19,
-      "market_cap_usd": 3582200118.1776595,
+      "market_cap_usd": 3648774861.825675,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 1671984.6968999999,
-          "open_interest_usd": 3176948.1377400006
+          "perp_volume_usd": 895863.9617499996,
+          "open_interest_usd": 2922591.25626
         },
         "OKX": {
-          "perp_volume_usd": 20680619.7073,
-          "open_interest_usd": 15342067.765499994
+          "perp_volume_usd": 19978745.976,
+          "open_interest_usd": 15510236.195999997
         },
         "Bitget": {
-          "perp_volume_usd": 2030605.6936,
-          "open_interest_usd": 8905913.15999999
+          "perp_volume_usd": 1977651.0777,
+          "open_interest_usd": 8964114.222199991
         },
         "Gate": {
-          "perp_volume_usd": 22826864.0,
-          "open_interest_usd": 26571091.8512
+          "perp_volume_usd": 23688638.0,
+          "open_interest_usd": 27417177.9632
         },
         "MEXC": {
-          "perp_volume_usd": 1460012.9129,
-          "open_interest_usd": 33712897.3566
+          "perp_volume_usd": 1280299.3994,
+          "open_interest_usd": 34285557.8898
         }
       }
     },
@@ -454,27 +454,27 @@
       "symbol": "LTC",
       "name": "Litecoin",
       "rank": 20,
-      "market_cap_usd": 3048660046.98574,
+      "market_cap_usd": 3272558268.6929326,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 8415670.394519996,
-          "open_interest_usd": 10410782.710499998
+          "perp_volume_usd": 8115143.2632300025,
+          "open_interest_usd": 13633109.859599998
         },
         "OKX": {
-          "perp_volume_usd": 45273762.475999996,
-          "open_interest_usd": 15620586.127999997
+          "perp_volume_usd": 60883932.712000005,
+          "open_interest_usd": 17379749.818
         },
         "Bitget": {
-          "perp_volume_usd": 6475094.739,
-          "open_interest_usd": 14914242.980000012
+          "perp_volume_usd": 9297293.987,
+          "open_interest_usd": 16644978.803999998
         },
         "Gate": {
-          "perp_volume_usd": 66936677.0,
-          "open_interest_usd": 116754967.05600001
+          "perp_volume_usd": 91408929.0,
+          "open_interest_usd": 127438101.44
         },
         "MEXC": {
-          "perp_volume_usd": 9160314.5082,
-          "open_interest_usd": 20765040.093
+          "perp_volume_usd": 13095888.4606,
+          "open_interest_usd": 22543456.908000004
         }
       }
     },
@@ -482,82 +482,82 @@
       "symbol": "NEAR",
       "name": "NEAR Protocol",
       "rank": 21,
-      "market_cap_usd": 3009703386.472755,
+      "market_cap_usd": 3092538333.7452955,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 63018446.60392005,
-          "open_interest_usd": 62053885.63170002
+          "perp_volume_usd": 52947235.24918002,
+          "open_interest_usd": 64721587.43568001
         },
         "OKX": {
-          "perp_volume_usd": 74109733.073,
-          "open_interest_usd": 30634234.796
+          "perp_volume_usd": 71387739.07699999,
+          "open_interest_usd": 31120506.512000006
         },
         "Bitget": {
-          "perp_volume_usd": 22196196.5307,
-          "open_interest_usd": 34322747.251099996
+          "perp_volume_usd": 16293316.1682,
+          "open_interest_usd": 35594109.528
         },
         "Gate": {
-          "perp_volume_usd": 123149846.0,
-          "open_interest_usd": 96013352.07200001
+          "perp_volume_usd": 125833823.0,
+          "open_interest_usd": 101462753.5056
         },
         "MEXC": {
-          "perp_volume_usd": 26431313.8,
-          "open_interest_usd": 25002821.627
+          "perp_volume_usd": 17440735.633,
+          "open_interest_usd": 20322988.938
+        }
+      }
+    },
+    {
+      "symbol": "CC",
+      "name": "Canton",
+      "rank": 22,
+      "market_cap_usd": 2962136245.049451,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 1101432.955814,
+          "open_interest_usd": 3497992.54254
+        },
+        "OKX": {
+          "perp_volume_usd": 2688978.3501,
+          "open_interest_usd": 2816898.1876
+        },
+        "Bitget": {
+          "perp_volume_usd": 536705.97794,
+          "open_interest_usd": 531539.5247000001
+        },
+        "Gate": {
+          "perp_volume_usd": 252849.0,
+          "open_interest_usd": 400621.026
+        },
+        "MEXC": {
+          "perp_volume_usd": 315144.719,
+          "open_interest_usd": 585701.2405999999
         }
       }
     },
     {
       "symbol": "RLUSD",
       "name": "Ripple USD",
-      "rank": 22,
-      "market_cap_usd": 2926220287.6814275,
-      "exchanges": {}
-    },
-    {
-      "symbol": "CC",
-      "name": "Canton",
       "rank": 23,
-      "market_cap_usd": 2809155210.568643,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 676772.6622329996,
-          "open_interest_usd": 3354155.96359
-        },
-        "OKX": {
-          "perp_volume_usd": 1816354.54,
-          "open_interest_usd": 2747581.3533
-        },
-        "Bitget": {
-          "perp_volume_usd": 193332.35869,
-          "open_interest_usd": 503230.89083999995
-        },
-        "Gate": {
-          "perp_volume_usd": 90995.0,
-          "open_interest_usd": 385375.482
-        },
-        "MEXC": {
-          "perp_volume_usd": 287405.2786,
-          "open_interest_usd": 516149.3568
-        }
-      }
+      "market_cap_usd": 2904510322.237486,
+      "exchanges": {}
     },
     {
       "symbol": "XAUT",
       "name": "Tether Gold",
       "rank": 24,
-      "market_cap_usd": 2753522603.819486,
+      "market_cap_usd": 2752140037.3802404,
       "exchanges": {
         "Bitget": {
-          "perp_volume_usd": 12243398.5545,
-          "open_interest_usd": 38055482.8516003
+          "perp_volume_usd": 11243849.345,
+          "open_interest_usd": 38364976.34180028
         },
         "Gate": {
-          "perp_volume_usd": 45357109.0,
-          "open_interest_usd": 141212836.05104
+          "perp_volume_usd": 37467528.0,
+          "open_interest_usd": 141193702.2608
         },
         "MEXC": {
-          "perp_volume_usd": 98299923.93056,
-          "open_interest_usd": 166729384.09925
+          "perp_volume_usd": 107153190.05378,
+          "open_interest_usd": 173084008.14431998
         }
       }
     },
@@ -565,69 +565,69 @@
       "symbol": "USDG",
       "name": "Global Dollar",
       "rank": 25,
-      "market_cap_usd": 2579030064.995319,
+      "market_cap_usd": 2581290586.4062057,
+      "exchanges": {}
+    },
+    {
+      "symbol": "PYUSD",
+      "name": "PayPal USD",
+      "rank": 26,
+      "market_cap_usd": 2521666306.007225,
       "exchanges": {}
     },
     {
       "symbol": "AVAX",
       "name": "Avalanche",
-      "rank": 26,
-      "market_cap_usd": 2446961410.4503074,
+      "rank": 27,
+      "market_cap_usd": 2502443931.278753,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 2503885.186307001,
-          "open_interest_usd": 7792608.700362
+          "perp_volume_usd": 3028813.9923639996,
+          "open_interest_usd": 8308698.195343999
         },
         "OKX": {
-          "perp_volume_usd": 12458272.9156,
-          "open_interest_usd": 7368363.7716
+          "perp_volume_usd": 14447755.279999997,
+          "open_interest_usd": 7298526.4799999995
         },
         "Bitget": {
-          "perp_volume_usd": 3134085.3389,
-          "open_interest_usd": 12436508.610500002
+          "perp_volume_usd": 2965078.0793,
+          "open_interest_usd": 12823723.061700003
         },
         "Gate": {
-          "perp_volume_usd": 25342397.0,
-          "open_interest_usd": 25740967.488
+          "perp_volume_usd": 33000137.0,
+          "open_interest_usd": 25901264.4
         },
         "MEXC": {
-          "perp_volume_usd": 5982456.6224,
-          "open_interest_usd": 16419849.923400002
+          "perp_volume_usd": 8956251.2788,
+          "open_interest_usd": 16691364.593400002
         }
       }
-    },
-    {
-      "symbol": "PYUSD",
-      "name": "PayPal USD",
-      "rank": 27,
-      "market_cap_usd": 2437750580.071265,
-      "exchanges": {}
     },
     {
       "symbol": "UNI",
       "name": "Uniswap",
       "rank": 28,
-      "market_cap_usd": 2331141434.731857,
+      "market_cap_usd": 2407735172.026331,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 4988690.229150001,
-          "open_interest_usd": 15284815.498399999
+          "perp_volume_usd": 7579554.271520001,
+          "open_interest_usd": 14360428.76188
         },
         "OKX": {
-          "perp_volume_usd": 36979783.736999996,
-          "open_interest_usd": 18701160.843
+          "perp_volume_usd": 39108418.804,
+          "open_interest_usd": 19447869.161
         },
         "Bitget": {
-          "perp_volume_usd": 3118864.488,
-          "open_interest_usd": 10510253.342
+          "perp_volume_usd": 5501245.068,
+          "open_interest_usd": 11049970.792
         },
         "Gate": {
-          "perp_volume_usd": 52549133.0,
-          "open_interest_usd": 46491646.224
+          "perp_volume_usd": 61772271.0,
+          "open_interest_usd": 49715457.791999996
         },
         "MEXC": {
-          "perp_volume_usd": 12281505.8507,
-          "open_interest_usd": 10690246.1323
+          "perp_volume_usd": 12026330.2495,
+          "open_interest_usd": 11096572.748800002
         }
       }
     },
@@ -635,27 +635,27 @@
       "symbol": "SUI",
       "name": "Sui",
       "rank": 29,
-      "market_cap_usd": 2239145216.9986644,
+      "market_cap_usd": 2237387997.044191,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 4433316.263029001,
-          "open_interest_usd": 11866817.072010001
+          "perp_volume_usd": 4209043.358298995,
+          "open_interest_usd": 12057728.409824
         },
         "OKX": {
-          "perp_volume_usd": 30000914.5632,
-          "open_interest_usd": 14036718.8745
+          "perp_volume_usd": 38142550.1184,
+          "open_interest_usd": 13886705.28
         },
         "Bitget": {
-          "perp_volume_usd": 10730676.85782,
-          "open_interest_usd": 25633660.025970012
+          "perp_volume_usd": 15918548.36043,
+          "open_interest_usd": 26118232.841250006
         },
         "Gate": {
-          "perp_volume_usd": 74687753.0,
-          "open_interest_usd": 45030600.1344
+          "perp_volume_usd": 86726366.0,
+          "open_interest_usd": 45477905.1
         },
         "MEXC": {
-          "perp_volume_usd": 32441259.664,
-          "open_interest_usd": 41440488.6336
+          "perp_volume_usd": 35335367.0012,
+          "open_interest_usd": 43242453.2736
         }
       }
     },
@@ -663,71 +663,71 @@
       "symbol": "GRAM",
       "name": "Gram (prev. Toncoin)",
       "rank": 30,
-      "market_cap_usd": 2084445551.5775838,
+      "market_cap_usd": 2079931740.8865106,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 1828558.8682000004,
-          "open_interest_usd": 6334337.8164
+          "perp_volume_usd": 1991621.21579,
+          "open_interest_usd": 6414447.455672001
         },
         "OKX": {
-          "perp_volume_usd": 7366806.2385,
-          "open_interest_usd": 4759076.811799999
+          "perp_volume_usd": 10022692.570799999,
+          "open_interest_usd": 4576590.2364
         },
         "Bitget": {
-          "perp_volume_usd": 1179481.58056,
-          "open_interest_usd": 2198070.416819996
+          "perp_volume_usd": 1986331.04735,
+          "open_interest_usd": 2129332.142869997
         },
         "Gate": {
-          "perp_volume_usd": 596010.0,
-          "open_interest_usd": 4075697.5392
+          "perp_volume_usd": 1028390.0,
+          "open_interest_usd": 2811117.1999999997
         },
         "MEXC": {
-          "perp_volume_usd": 283906.485,
-          "open_interest_usd": 1760453.464
-        }
-      }
-    },
-    {
-      "symbol": "USD1",
-      "name": "World Liberty Financial USD",
-      "rank": 31,
-      "market_cap_usd": 2036331249.1891937,
-      "exchanges": {
-        "Gate": {
-          "perp_volume_usd": 27777.0,
-          "open_interest_usd": 173747.6114
-        },
-        "MEXC": {
-          "perp_volume_usd": 0.0,
-          "open_interest_usd": 0.0
+          "perp_volume_usd": 692210.913,
+          "open_interest_usd": 1663597.5999999999
         }
       }
     },
     {
       "symbol": "HBAR",
       "name": "Hedera",
-      "rank": 32,
-      "market_cap_usd": 2015061447.0989032,
+      "rank": 31,
+      "market_cap_usd": 2033169427.2071517,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 690234.4389529997,
-          "open_interest_usd": 3804967.3836499997
+          "perp_volume_usd": 670969.1747920003,
+          "open_interest_usd": 3864315.46228
         },
         "OKX": {
-          "perp_volume_usd": 4296142.920299999,
-          "open_interest_usd": 4226747.6866999995
+          "perp_volume_usd": 5969566.736400001,
+          "open_interest_usd": 4089241.0764
         },
         "Bitget": {
-          "perp_volume_usd": 1574259.28807,
-          "open_interest_usd": 6859907.895149999
+          "perp_volume_usd": 2159755.56317,
+          "open_interest_usd": 6781167.462300001
         },
         "Gate": {
-          "perp_volume_usd": 4146218.0,
-          "open_interest_usd": 12784438.127999999
+          "perp_volume_usd": 673692.0,
+          "open_interest_usd": 12206395.952000001
         },
         "MEXC": {
-          "perp_volume_usd": 4702600.85836,
-          "open_interest_usd": 6341947.81605
+          "perp_volume_usd": 3344026.76186,
+          "open_interest_usd": 7172735.9655
+        }
+      }
+    },
+    {
+      "symbol": "USD1",
+      "name": "World Liberty Financial USD",
+      "rank": 32,
+      "market_cap_usd": 2012894538.711854,
+      "exchanges": {
+        "Gate": {
+          "perp_volume_usd": 1966.0,
+          "open_interest_usd": 173842.1632
+        },
+        "MEXC": {
+          "perp_volume_usd": 0.0,
+          "open_interest_usd": 0.0
         }
       }
     },
@@ -735,47 +735,51 @@
       "symbol": "SHIB",
       "name": "Shiba Inu",
       "rank": 33,
-      "market_cap_usd": 1819209809.830042,
+      "market_cap_usd": 1862205044.784889,
       "exchanges": {
         "OKX": {
-          "perp_volume_usd": 5450292.020500001,
-          "open_interest_usd": 4394977.379999999
+          "perp_volume_usd": 7073831.8918,
+          "open_interest_usd": 4532453.182
         },
         "Bitget": {
-          "perp_volume_usd": 898114.63913,
-          "open_interest_usd": 4580685.587879103
+          "perp_volume_usd": 1465150.90757,
+          "open_interest_usd": 4786976.063808015
         },
         "Gate": {
-          "perp_volume_usd": 2810870.0,
-          "open_interest_usd": 1462092.26472
+          "perp_volume_usd": 2863172.0,
+          "open_interest_usd": 1494685.3989600001
         },
         "MEXC": {
-          "perp_volume_usd": 1330876.788721,
-          "open_interest_usd": 2559035.91902
+          "perp_volume_usd": 1424370.849636,
+          "open_interest_usd": 1817336.9569320001
         }
       }
     },
     {
-      "symbol": "CRO",
-      "name": "Cronos",
+      "symbol": "TAO",
+      "name": "Bittensor",
       "rank": 34,
-      "market_cap_usd": 1756469080.652095,
+      "market_cap_usd": 1778916809.0259626,
       "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 5210081.80316,
+          "open_interest_usd": 14463228.8144
+        },
         "OKX": {
-          "perp_volume_usd": 6322133.522499999,
-          "open_interest_usd": 777205.9615
+          "perp_volume_usd": 20277164.8512,
+          "open_interest_usd": 10107293.8752
         },
         "Bitget": {
-          "perp_volume_usd": 938005.69312,
-          "open_interest_usd": 1148550.78749
+          "perp_volume_usd": 5848901.33622,
+          "open_interest_usd": 13397684.474879986
         },
         "Gate": {
-          "perp_volume_usd": 89883.0,
-          "open_interest_usd": 393135.5256
+          "perp_volume_usd": 10620171.0,
+          "open_interest_usd": 14159725.008
         },
         "MEXC": {
-          "perp_volume_usd": 1016221.2501,
-          "open_interest_usd": 1494164.651
+          "perp_volume_usd": 23169737.4804,
+          "open_interest_usd": 33795007.4924
         }
       }
     },
@@ -783,34 +787,30 @@
       "symbol": "U",
       "name": "United Stables",
       "rank": 35,
-      "market_cap_usd": 1721838143.2459512,
+      "market_cap_usd": 1743803361.5307238,
       "exchanges": {}
     },
     {
-      "symbol": "TAO",
-      "name": "Bittensor",
+      "symbol": "CRO",
+      "name": "Cronos",
       "rank": 36,
-      "market_cap_usd": 1679517045.8935215,
+      "market_cap_usd": 1724223309.7818491,
       "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 14026982.694,
-          "open_interest_usd": 13253880.18306
-        },
         "OKX": {
-          "perp_volume_usd": 24680167.9614,
-          "open_interest_usd": 10300653.211199999
+          "perp_volume_usd": 1123475.8576999998,
+          "open_interest_usd": 651247.2100999999
         },
         "Bitget": {
-          "perp_volume_usd": 10183551.49568,
-          "open_interest_usd": 12297976.40099999
+          "perp_volume_usd": 327466.2504,
+          "open_interest_usd": 1140609.82761
         },
         "Gate": {
-          "perp_volume_usd": 16091363.0,
-          "open_interest_usd": 13427943.696
+          "perp_volume_usd": 29213.0,
+          "open_interest_usd": 386492.50904
         },
         "MEXC": {
-          "perp_volume_usd": 29205891.7541,
-          "open_interest_usd": 36634007.1916
+          "perp_volume_usd": 491532.4787,
+          "open_interest_usd": 1566977.916
         }
       }
     },
@@ -818,19 +818,19 @@
       "symbol": "OKB",
       "name": "OKB",
       "rank": 37,
-      "market_cap_usd": 1664641005.5423543,
+      "market_cap_usd": 1689122410.9648182,
       "exchanges": {
         "OKX": {
-          "perp_volume_usd": 16978824.050400004,
-          "open_interest_usd": 15168888.8255
+          "perp_volume_usd": 17481133.854,
+          "open_interest_usd": 16082335.9494
         },
         "Gate": {
-          "perp_volume_usd": 620646.0,
-          "open_interest_usd": 986666.4280000002
+          "perp_volume_usd": 632079.0,
+          "open_interest_usd": 1194553.1720000003
         },
         "MEXC": {
-          "perp_volume_usd": 247774.837,
-          "open_interest_usd": 200936.48400000003
+          "perp_volume_usd": 398655.016,
+          "open_interest_usd": 210561.78500000003
         }
       }
     },
@@ -838,198 +838,198 @@
       "symbol": "PAXG",
       "name": "PAX Gold",
       "rank": 38,
-      "market_cap_usd": 1606048005.7845106,
+      "market_cap_usd": 1604896514.8543181,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 1871902.202800001,
-          "open_interest_usd": 18566534.6808
+          "perp_volume_usd": 5518840.1375,
+          "open_interest_usd": 18568800.452999998
         },
         "Bitget": {
-          "perp_volume_usd": 8505586.34763,
-          "open_interest_usd": 11678693.142890146
+          "perp_volume_usd": 5808954.37972,
+          "open_interest_usd": 11299290.573029965
         },
         "Gate": {
-          "perp_volume_usd": 23842075.0,
-          "open_interest_usd": 19455740.75032
+          "perp_volume_usd": 21652960.0,
+          "open_interest_usd": 18350536.898280002
         },
         "MEXC": {
-          "perp_volume_usd": 1033496.20216,
-          "open_interest_usd": 10666090.82784
-        }
-      }
-    },
-    {
-      "symbol": "USDD",
-      "name": "USDD",
-      "rank": 39,
-      "market_cap_usd": 1457228067.5730364,
-      "exchanges": {}
-    },
-    {
-      "symbol": "PIEVERSE",
-      "name": "Pieverse",
-      "rank": 40,
-      "market_cap_usd": 1434471145.431256,
-      "exchanges": {
-        "OKX": {
-          "perp_volume_usd": 43352708.0819,
-          "open_interest_usd": 23583229.7212
-        },
-        "Bitget": {
-          "perp_volume_usd": 3228988.3618,
-          "open_interest_usd": 10139516.39759
-        },
-        "Gate": {
-          "perp_volume_usd": 20267710.0,
-          "open_interest_usd": 33038197.085999995
-        },
-        "MEXC": {
-          "perp_volume_usd": 2482722.451,
-          "open_interest_usd": 7470393.0
+          "perp_volume_usd": 566890.34791,
+          "open_interest_usd": 10468160.63034
         }
       }
     },
     {
       "symbol": "PEPE",
       "name": "Pepe",
-      "rank": 41,
-      "market_cap_usd": 1410955019.779351,
+      "rank": 39,
+      "market_cap_usd": 1461458241.6616623,
       "exchanges": {
         "OKX": {
-          "perp_volume_usd": 101194047.0018,
-          "open_interest_usd": 25168665.94520001
+          "perp_volume_usd": 128188314.6626,
+          "open_interest_usd": 24215265.290000007
         },
         "Bitget": {
-          "perp_volume_usd": 14920843.9822951,
-          "open_interest_usd": 20838125.592917692
+          "perp_volume_usd": 27035326.0855356,
+          "open_interest_usd": 22110751.542124867
         },
         "Gate": {
-          "perp_volume_usd": 52120540.0,
-          "open_interest_usd": 64153971.0
+          "perp_volume_usd": 73423401.0,
+          "open_interest_usd": 65835347.2
         },
         "MEXC": {
-          "perp_volume_usd": 25091090.499,
-          "open_interest_usd": 43021547.142
+          "perp_volume_usd": 29404501.642,
+          "open_interest_usd": 29826003.900000002
         }
       }
+    },
+    {
+      "symbol": "USDD",
+      "name": "USDD",
+      "rank": 40,
+      "market_cap_usd": 1452744578.0243852,
+      "exchanges": {}
     },
     {
       "symbol": "QNT",
       "name": "Quant",
-      "rank": 42,
-      "market_cap_usd": 1380880204.466312,
+      "rank": 41,
+      "market_cap_usd": 1380725188.3870785,
       "exchanges": {
         "OKX": {
-          "perp_volume_usd": 299860.87200000003,
-          "open_interest_usd": 254708.97
+          "perp_volume_usd": 673313.248,
+          "open_interest_usd": 289847.712
         },
         "Bitget": {
-          "perp_volume_usd": 1611441.0328,
-          "open_interest_usd": 3230617.4486999987
+          "perp_volume_usd": 1989267.016,
+          "open_interest_usd": 3025930.6724999975
         },
         "Gate": {
-          "perp_volume_usd": 325700.0,
-          "open_interest_usd": 931149.2520000001
+          "perp_volume_usd": 508865.0,
+          "open_interest_usd": 1005428.5199999999
         },
         "MEXC": {
-          "perp_volume_usd": 9682048.6441,
-          "open_interest_usd": 6221665.9399999995
-        }
-      }
-    },
-    {
-      "symbol": "M",
-      "name": "MemeCore",
-      "rank": 43,
-      "market_cap_usd": 1373352210.9231098,
-      "exchanges": {
-        "Bitget": {
-          "perp_volume_usd": 237337.2499,
-          "open_interest_usd": 944918.3069999999
-        },
-        "Gate": {
-          "perp_volume_usd": 100995.0,
-          "open_interest_usd": 1060782.222
-        },
-        "MEXC": {
-          "perp_volume_usd": 117282.8751,
-          "open_interest_usd": 43579.179000000004
-        }
-      }
-    },
-    {
-      "symbol": "ENA",
-      "name": "Ethena",
-      "rank": 44,
-      "market_cap_usd": 1362702949.4606152,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 9429748.536924992,
-          "open_interest_usd": 33920848.97418
-        },
-        "OKX": {
-          "perp_volume_usd": 31663468.9602,
-          "open_interest_usd": 10565770.2377
-        },
-        "Bitget": {
-          "perp_volume_usd": 11706574.95824,
-          "open_interest_usd": 18799083.36012
-        },
-        "Gate": {
-          "perp_volume_usd": 4543787.0,
-          "open_interest_usd": 42281043.7632
-        },
-        "MEXC": {
-          "perp_volume_usd": 11068657.2796,
-          "open_interest_usd": 12482347.259200001
+          "perp_volume_usd": 17737767.6858,
+          "open_interest_usd": 5099880.9932
         }
       }
     },
     {
       "symbol": "AAVE",
       "name": "Aave",
-      "rank": 45,
-      "market_cap_usd": 1307075629.5841527,
+      "rank": 42,
+      "market_cap_usd": 1352690028.5626135,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 6181020.113219992,
-          "open_interest_usd": 33912941.678880006
+          "perp_volume_usd": 5746146.770470001,
+          "open_interest_usd": 34384627.25400001
         },
         "OKX": {
-          "perp_volume_usd": 23535831.203500003,
-          "open_interest_usd": 11896721.158000007
+          "perp_volume_usd": 22595178.318299998,
+          "open_interest_usd": 12546509.434200006
         },
         "Bitget": {
-          "perp_volume_usd": 3142274.762,
-          "open_interest_usd": 15340291.516
+          "perp_volume_usd": 4190013.976,
+          "open_interest_usd": 15814614.375999998
         },
         "Gate": {
-          "perp_volume_usd": 43313944.0,
-          "open_interest_usd": 39515398.9776
+          "perp_volume_usd": 35377814.0,
+          "open_interest_usd": 41403747.686400004
         },
         "MEXC": {
-          "perp_volume_usd": 6673563.4886,
-          "open_interest_usd": 5487828.2256000005
+          "perp_volume_usd": 7078631.7032,
+          "open_interest_usd": 5954241.5856
+        }
+      }
+    },
+    {
+      "symbol": "ENA",
+      "name": "Ethena",
+      "rank": 43,
+      "market_cap_usd": 1321433294.7127736,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 18519368.20855199,
+          "open_interest_usd": 30377935.690511998
+        },
+        "OKX": {
+          "perp_volume_usd": 46122193.425000004,
+          "open_interest_usd": 10282332.141
+        },
+        "Bitget": {
+          "perp_volume_usd": 22344112.05925,
+          "open_interest_usd": 17528595.799900003
+        },
+        "Gate": {
+          "perp_volume_usd": 11630301.0,
+          "open_interest_usd": 42123742.592
+        },
+        "MEXC": {
+          "perp_volume_usd": 16810173.647,
+          "open_interest_usd": 14288948.5851
+        }
+      }
+    },
+    {
+      "symbol": "PIEVERSE",
+      "name": "Pieverse",
+      "rank": 44,
+      "market_cap_usd": 1314913536.9083397,
+      "exchanges": {
+        "OKX": {
+          "perp_volume_usd": 39243543.444000006,
+          "open_interest_usd": 20836451.210400008
+        },
+        "Bitget": {
+          "perp_volume_usd": 4014871.89107,
+          "open_interest_usd": 9035353.19544
+        },
+        "Gate": {
+          "perp_volume_usd": 12761755.0,
+          "open_interest_usd": 29827454.58
+        },
+        "MEXC": {
+          "perp_volume_usd": 2148261.056,
+          "open_interest_usd": 8579999.889999999
         }
       }
     },
     {
       "symbol": "JST",
       "name": "JUST",
-      "rank": 46,
-      "market_cap_usd": 1219381280.9391432,
+      "rank": 45,
+      "market_cap_usd": 1271192485.8726897,
       "exchanges": {
         "Bitget": {
-          "perp_volume_usd": 162587.246,
-          "open_interest_usd": 2358135.90615
+          "perp_volume_usd": 396335.5918,
+          "open_interest_usd": 2462074.3036499997
         },
         "Gate": {
-          "perp_volume_usd": 43787.0,
-          "open_interest_usd": 394245.02400000003
+          "perp_volume_usd": 61519.0,
+          "open_interest_usd": 397468.35000000003
         },
         "MEXC": {
-          "perp_volume_usd": 352870.438,
-          "open_interest_usd": 6090239.000999999
+          "perp_volume_usd": 307970.569,
+          "open_interest_usd": 6329608.488
+        }
+      }
+    },
+    {
+      "symbol": "M",
+      "name": "MemeCore",
+      "rank": 46,
+      "market_cap_usd": 1247626595.306341,
+      "exchanges": {
+        "Bitget": {
+          "perp_volume_usd": 559717.6528,
+          "open_interest_usd": 857664.9438
+        },
+        "Gate": {
+          "perp_volume_usd": 379683.0,
+          "open_interest_usd": 956975.472
+        },
+        "MEXC": {
+          "perp_volume_usd": 129315.0784,
+          "open_interest_usd": 31160.892
         }
       }
     },
@@ -1037,27 +1037,27 @@
       "symbol": "VVV",
       "name": "Venice Token",
       "rank": 47,
-      "market_cap_usd": 1056758276.3818033,
+      "market_cap_usd": 1205387936.6720195,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 12422835.596989997,
-          "open_interest_usd": 48872342.18669999
+          "perp_volume_usd": 13363963.100030007,
+          "open_interest_usd": 53925173.08625999
         },
         "OKX": {
-          "perp_volume_usd": 11798879.679199997,
-          "open_interest_usd": 6670846.5792
+          "perp_volume_usd": 13665984.6384,
+          "open_interest_usd": 7204122.3312
         },
         "Bitget": {
-          "perp_volume_usd": 1626500.64175,
-          "open_interest_usd": 3232990.56044
+          "perp_volume_usd": 2240725.13134,
+          "open_interest_usd": 3656025.22521
         },
         "Gate": {
-          "perp_volume_usd": 4212440.0,
-          "open_interest_usd": 33421614.119999997
+          "perp_volume_usd": 7278964.0,
+          "open_interest_usd": 40535231.4432
         },
         "MEXC": {
-          "perp_volume_usd": 3007999.5395,
-          "open_interest_usd": 3512968.454800001
+          "perp_volume_usd": 3665771.3078,
+          "open_interest_usd": 2949915.2704000003
         }
       }
     },
@@ -1065,27 +1065,27 @@
       "symbol": "ASTER",
       "name": "Aster",
       "rank": 48,
-      "market_cap_usd": 1022558496.6051345,
+      "market_cap_usd": 1069348550.0241245,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 1740133.9059600004,
-          "open_interest_usd": 7780556.7041
+          "perp_volume_usd": 2083232.4038700003,
+          "open_interest_usd": 8072113.070099999
         },
         "OKX": {
-          "perp_volume_usd": 3739420.0784,
-          "open_interest_usd": 4202797.312
+          "perp_volume_usd": 4900627.245,
+          "open_interest_usd": 4560163.5236
         },
         "Bitget": {
-          "perp_volume_usd": 493353.8051,
-          "open_interest_usd": 7302498.0
+          "perp_volume_usd": 1445377.4534,
+          "open_interest_usd": 7945618.9120000005
         },
         "Gate": {
-          "perp_volume_usd": 442959.0,
-          "open_interest_usd": 6517275.0
+          "perp_volume_usd": 455668.0,
+          "open_interest_usd": 3564667.362
         },
         "MEXC": {
-          "perp_volume_usd": 3129377.3782,
-          "open_interest_usd": 3362407.9937
+          "perp_volume_usd": 6729700.639,
+          "open_interest_usd": 5216178.5046
         }
       }
     },
@@ -1093,79 +1093,79 @@
       "symbol": "PUMP",
       "name": "Pump.fun",
       "rank": 49,
-      "market_cap_usd": 1012766559.5527006,
+      "market_cap_usd": 1062030100.4249974,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 13548621.601330003,
-          "open_interest_usd": 40011888.790836
+          "perp_volume_usd": 13333198.200864999,
+          "open_interest_usd": 41399219.138804
         },
         "OKX": {
-          "perp_volume_usd": 36615193.629999995,
-          "open_interest_usd": 11186346.673999999
+          "perp_volume_usd": 40037166.786,
+          "open_interest_usd": 11859161.376
         },
         "Bitget": {
-          "perp_volume_usd": 5046715.054046,
-          "open_interest_usd": 7652940.2450749995
+          "perp_volume_usd": 8721643.682232,
+          "open_interest_usd": 8543180.39202
         },
         "Gate": {
-          "perp_volume_usd": 30683525.0,
-          "open_interest_usd": 1816759.1639999999
-        }
-      }
-    },
-    {
-      "symbol": "ONDO",
-      "name": "Ondo",
-      "rank": 50,
-      "market_cap_usd": 966650560.5190107,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 3941239.8325500013,
-          "open_interest_usd": 7987812.74996
-        },
-        "OKX": {
-          "perp_volume_usd": 10239390.996,
-          "open_interest_usd": 5689180.998
-        },
-        "Bitget": {
-          "perp_volume_usd": 4613456.68978,
-          "open_interest_usd": 9697466.19122
-        },
-        "Gate": {
-          "perp_volume_usd": 15477125.0,
-          "open_interest_usd": 12115544.132399999
-        },
-        "MEXC": {
-          "perp_volume_usd": 4605411.769,
-          "open_interest_usd": 6810347.124
+          "perp_volume_usd": 35818258.0,
+          "open_interest_usd": 1999148.248
         }
       }
     },
     {
       "symbol": "SKY",
       "name": "Sky",
-      "rank": 51,
-      "market_cap_usd": 964571284.1541727,
+      "rank": 50,
+      "market_cap_usd": 990191798.799818,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 289355.3851589999,
-          "open_interest_usd": 3048927.61261
+          "perp_volume_usd": 255185.668927,
+          "open_interest_usd": 3110917.74514
         },
         "OKX": {
-          "perp_volume_usd": 486681.03,
-          "open_interest_usd": 1762201.155
+          "perp_volume_usd": 660328.8119999999,
+          "open_interest_usd": 1754254.359
         },
         "Bitget": {
-          "perp_volume_usd": 177326.61723,
-          "open_interest_usd": 1257176.86984
+          "perp_volume_usd": 332056.08062,
+          "open_interest_usd": 1214762.88304
         },
         "Gate": {
-          "perp_volume_usd": 32632.0,
-          "open_interest_usd": 130618.818
+          "perp_volume_usd": 24463.0,
+          "open_interest_usd": 127446.06599999999
         },
         "MEXC": {
-          "perp_volume_usd": 137855.334,
-          "open_interest_usd": 292173.4746
+          "perp_volume_usd": 151982.9539,
+          "open_interest_usd": 299614.6874
+        }
+      }
+    },
+    {
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "rank": 51,
+      "market_cap_usd": 987670727.0156127,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 2641899.6643700013,
+          "open_interest_usd": 8247812.02364
+        },
+        "OKX": {
+          "perp_volume_usd": 9797812.988,
+          "open_interest_usd": 6024440.664
+        },
+        "Bitget": {
+          "perp_volume_usd": 4629233.06832,
+          "open_interest_usd": 9970286.33835
+        },
+        "Gate": {
+          "perp_volume_usd": 15946378.0,
+          "open_interest_usd": 13267296.0576
+        },
+        "MEXC": {
+          "perp_volume_usd": 6145829.769,
+          "open_interest_usd": 7681836.302
         }
       }
     },
@@ -1173,83 +1173,83 @@
       "symbol": "DOT",
       "name": "Polkadot",
       "rank": 52,
-      "market_cap_usd": 931845628.0296952,
+      "market_cap_usd": 939253698.7931509,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 1572156.9785909995,
-          "open_interest_usd": 3889635.122594
+          "perp_volume_usd": 986702.1028960003,
+          "open_interest_usd": 4069022.833796
         },
         "OKX": {
-          "perp_volume_usd": 10778364.5184,
-          "open_interest_usd": 6474468.792
+          "perp_volume_usd": 12251152.216200002,
+          "open_interest_usd": 6464231.178
         },
         "Bitget": {
-          "perp_volume_usd": 2088298.539,
-          "open_interest_usd": 9654688.276
+          "perp_volume_usd": 2424241.511,
+          "open_interest_usd": 9746112.012
         },
         "Gate": {
-          "perp_volume_usd": 1552703.0,
-          "open_interest_usd": 18078459.864
+          "perp_volume_usd": 1971880.0,
+          "open_interest_usd": 18226419.12
         },
         "MEXC": {
-          "perp_volume_usd": 3446037.92065,
-          "open_interest_usd": 5641272.91056
-        }
-      }
-    },
-    {
-      "symbol": "ALGO",
-      "name": "Algorand",
-      "rank": 53,
-      "market_cap_usd": 847448257.3370979,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 2145203.376053,
-          "open_interest_usd": 4719319.409976
-        },
-        "OKX": {
-          "perp_volume_usd": 10572206.757000001,
-          "open_interest_usd": 6789800.1145
-        },
-        "Bitget": {
-          "perp_volume_usd": 4378902.600728,
-          "open_interest_usd": 5717474.145396002
-        },
-        "Gate": {
-          "perp_volume_usd": 708094.0,
-          "open_interest_usd": 971938.4224
-        },
-        "MEXC": {
-          "perp_volume_usd": 3853218.53915,
-          "open_interest_usd": 4337170.47645
+          "perp_volume_usd": 4330339.4353,
+          "open_interest_usd": 5531700.505450001
         }
       }
     },
     {
       "symbol": "MORPHO",
       "name": "Morpho",
-      "rank": 54,
-      "market_cap_usd": 846967882.4855647,
+      "rank": 53,
+      "market_cap_usd": 904994799.48256,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 736438.79673,
-          "open_interest_usd": 2692307.1921599996
+          "perp_volume_usd": 566758.9376399999,
+          "open_interest_usd": 2888966.6063
         },
         "OKX": {
-          "perp_volume_usd": 640432.7749999999,
-          "open_interest_usd": 1936054.6149999998
+          "perp_volume_usd": 734985.24,
+          "open_interest_usd": 2077630.7928
         },
         "Bitget": {
-          "perp_volume_usd": 460506.0001,
-          "open_interest_usd": 1262575.4346999999
+          "perp_volume_usd": 1000375.4204,
+          "open_interest_usd": 1339104.1500000001
         },
         "Gate": {
-          "perp_volume_usd": 91899.0,
-          "open_interest_usd": 514287.5676
+          "perp_volume_usd": 121346.0,
+          "open_interest_usd": 554250.0736
         },
         "MEXC": {
-          "perp_volume_usd": 239392.6085,
-          "open_interest_usd": 9207993.302900001
+          "perp_volume_usd": 276740.2668,
+          "open_interest_usd": 10168722.4408
+        }
+      }
+    },
+    {
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "rank": 54,
+      "market_cap_usd": 896188606.0986171,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 4231442.876904997,
+          "open_interest_usd": 4681297.606136
+        },
+        "OKX": {
+          "perp_volume_usd": 15593907.6958,
+          "open_interest_usd": 7147720.4101
+        },
+        "Bitget": {
+          "perp_volume_usd": 7332769.637859,
+          "open_interest_usd": 6124997.35596
+        },
+        "Gate": {
+          "perp_volume_usd": 762467.0,
+          "open_interest_usd": 1033224.586
+        },
+        "MEXC": {
+          "perp_volume_usd": 6367586.23118,
+          "open_interest_usd": 6558463.302999999
         }
       }
     },
@@ -1257,11 +1257,11 @@
       "symbol": "BGB",
       "name": "Bitget Token",
       "rank": 55,
-      "market_cap_usd": 842584191.1074201,
+      "market_cap_usd": 851706277.6366352,
       "exchanges": {
         "Bitget": {
-          "perp_volume_usd": 825141.6825,
-          "open_interest_usd": 9452813.0164
+          "perp_volume_usd": 800049.0049,
+          "open_interest_usd": 9518866.7256
         }
       }
     },
@@ -1269,131 +1269,131 @@
       "symbol": "ICP",
       "name": "Internet Computer",
       "rank": 56,
-      "market_cap_usd": 767020072.3351346,
+      "market_cap_usd": 808424887.291197,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 1422948.3779799996,
-          "open_interest_usd": 1350220.7067600002
+          "perp_volume_usd": 1637078.373680001,
+          "open_interest_usd": 1439016.88472
         },
         "OKX": {
-          "perp_volume_usd": 4789157.1638400005,
-          "open_interest_usd": 3255112.7848800006
+          "perp_volume_usd": 5555316.892200001,
+          "open_interest_usd": 3531018.2129000006
         },
         "Bitget": {
-          "perp_volume_usd": 1003602.94897,
-          "open_interest_usd": 3041246.4918099996
+          "perp_volume_usd": 1546124.3278,
+          "open_interest_usd": 3184000.66815
         },
         "Gate": {
-          "perp_volume_usd": 4231657.0,
-          "open_interest_usd": 3564940.453632
+          "perp_volume_usd": 6164606.0,
+          "open_interest_usd": 4208854.3206400005
         },
         "MEXC": {
-          "perp_volume_usd": 2067598.19808,
-          "open_interest_usd": 4350938.52816
-        }
-      }
-    },
-    {
-      "symbol": "WLD",
-      "name": "Worldcoin",
-      "rank": 57,
-      "market_cap_usd": 733003007.3500254,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 4277966.659733002,
-          "open_interest_usd": 19181889.784757998
-        },
-        "OKX": {
-          "perp_volume_usd": 33813646.7704,
-          "open_interest_usd": 12989388.247200001
-        },
-        "Bitget": {
-          "perp_volume_usd": 4968820.1274,
-          "open_interest_usd": 9636248.0744
-        },
-        "Gate": {
-          "perp_volume_usd": 37379807.0,
-          "open_interest_usd": 23427453.024
-        },
-        "MEXC": {
-          "perp_volume_usd": 17787593.3924,
-          "open_interest_usd": 12000359.3801
-        }
-      }
-    },
-    {
-      "symbol": "MNT",
-      "name": "Mantle",
-      "rank": 58,
-      "market_cap_usd": 723045458.8710079,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 549108.0175550003,
-          "open_interest_usd": 867386.1485840001
-        },
-        "Gate": {
-          "perp_volume_usd": 178930.0,
-          "open_interest_usd": 369609.708
-        },
-        "MEXC": {
-          "perp_volume_usd": 463779.508,
-          "open_interest_usd": 425647.18
+          "perp_volume_usd": 2303816.54731,
+          "open_interest_usd": 5038509.11844
         }
       }
     },
     {
       "symbol": "ETC",
       "name": "Ethereum Classic",
-      "rank": 59,
-      "market_cap_usd": 720514545.6270134,
+      "rank": 57,
+      "market_cap_usd": 735382004.0968349,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 477291.9187170002,
-          "open_interest_usd": 1062932.55041
+          "perp_volume_usd": 307900.5048219999,
+          "open_interest_usd": 1164817.2441599998
         },
         "OKX": {
-          "perp_volume_usd": 10575365.736,
-          "open_interest_usd": 3813130.7604000005
+          "perp_volume_usd": 7118909.7984,
+          "open_interest_usd": 3820496.0256
         },
         "Bitget": {
-          "perp_volume_usd": 1231648.832,
-          "open_interest_usd": 4788215.151
+          "perp_volume_usd": 1082818.863,
+          "open_interest_usd": 4894895.706
         },
         "Gate": {
-          "perp_volume_usd": 12756205.0,
-          "open_interest_usd": 14063129.850000001
+          "perp_volume_usd": 9224136.0,
+          "open_interest_usd": 14774895.432
         },
         "MEXC": {
-          "perp_volume_usd": 2500161.1601,
-          "open_interest_usd": 2204266.974
+          "perp_volume_usd": 3068651.4087,
+          "open_interest_usd": 2272537.9677000004
+        }
+      }
+    },
+    {
+      "symbol": "WLD",
+      "name": "Worldcoin",
+      "rank": 58,
+      "market_cap_usd": 727122018.8026587,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 5242572.364516001,
+          "open_interest_usd": 18973520.188952003
+        },
+        "OKX": {
+          "perp_volume_usd": 42444894.24,
+          "open_interest_usd": 12426902.901
+        },
+        "Bitget": {
+          "perp_volume_usd": 8983724.5159,
+          "open_interest_usd": 9490834.1132
+        },
+        "Gate": {
+          "perp_volume_usd": 32697136.0,
+          "open_interest_usd": 23516452.551599998
+        },
+        "MEXC": {
+          "perp_volume_usd": 14774370.7799,
+          "open_interest_usd": 10731494.004
         }
       }
     },
     {
       "symbol": "ARB",
       "name": "Arbitrum",
-      "rank": 60,
-      "market_cap_usd": 676795896.336888,
+      "rank": 59,
+      "market_cap_usd": 698739210.5573606,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 2182555.65393,
-          "open_interest_usd": 4987567.292503999
+          "perp_volume_usd": 2717184.855388999,
+          "open_interest_usd": 4890489.57683
         },
         "OKX": {
-          "perp_volume_usd": 15290823.846,
-          "open_interest_usd": 7604317.102620002
+          "perp_volume_usd": 22297313.20844,
+          "open_interest_usd": 7642049.63924
         },
         "Bitget": {
-          "perp_volume_usd": 4173783.1349071,
-          "open_interest_usd": 7834041.307123203
+          "perp_volume_usd": 5000592.8530726,
+          "open_interest_usd": 7985694.202564004
         },
         "Gate": {
-          "perp_volume_usd": 3871296.0,
-          "open_interest_usd": 17732358.52192
+          "perp_volume_usd": 4514794.0,
+          "open_interest_usd": 17413507.49312
         },
         "MEXC": {
-          "perp_volume_usd": 7333646.12016,
-          "open_interest_usd": 5395779.888660001
+          "perp_volume_usd": 6738495.00469,
+          "open_interest_usd": 5052147.28564
+        }
+      }
+    },
+    {
+      "symbol": "MNT",
+      "name": "Mantle",
+      "rank": 60,
+      "market_cap_usd": 683828992.3755246,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 449392.054145,
+          "open_interest_usd": 846889.1068800001
+        },
+        "Gate": {
+          "perp_volume_usd": 334094.0,
+          "open_interest_usd": 345788.846
+        },
+        "MEXC": {
+          "perp_volume_usd": 386409.151,
+          "open_interest_usd": 416385.354
         }
       }
     },
@@ -1401,11 +1401,11 @@
       "symbol": "GT",
       "name": "GateToken",
       "rank": 61,
-      "market_cap_usd": 634036673.1866934,
+      "market_cap_usd": 642148702.6655705,
       "exchanges": {
         "Gate": {
-          "perp_volume_usd": 2416988.0,
-          "open_interest_usd": 1278095.408
+          "perp_volume_usd": 3317511.0,
+          "open_interest_usd": 1064306.4652
         }
       }
     },
@@ -1413,51 +1413,55 @@
       "symbol": "POL",
       "name": "Polygon (prev. MATIC)",
       "rank": 62,
-      "market_cap_usd": 617408792.5011541,
+      "market_cap_usd": 618265705.5452799,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 317023.1425969999,
-          "open_interest_usd": 2519899.059722
+          "perp_volume_usd": 371600.6869419997,
+          "open_interest_usd": 2570759.850808
         },
         "OKX": {
-          "perp_volume_usd": 1628276.3176000002,
-          "open_interest_usd": 3466995.2588000004
+          "perp_volume_usd": 1944331.3062,
+          "open_interest_usd": 3506530.7988
         },
         "Bitget": {
-          "perp_volume_usd": 474737.93253,
-          "open_interest_usd": 1711791.18983
+          "perp_volume_usd": 551910.56926,
+          "open_interest_usd": 1614323.15044
         },
         "Gate": {
-          "perp_volume_usd": 404930.0,
-          "open_interest_usd": 4302029.864
+          "perp_volume_usd": 314183.0,
+          "open_interest_usd": 2639853.468
         },
         "MEXC": {
-          "perp_volume_usd": 793406.3875,
-          "open_interest_usd": 6335474.7652
+          "perp_volume_usd": 967008.9417,
+          "open_interest_usd": 5184036.2665
         }
       }
     },
     {
-      "symbol": "PI",
-      "name": "Pi",
+      "symbol": "JUP",
+      "name": "Jupiter",
       "rank": 63,
-      "market_cap_usd": 611047652.5363638,
+      "market_cap_usd": 614203119.0892787,
       "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 1680149.928650001,
+          "open_interest_usd": 6422845.73368
+        },
         "OKX": {
-          "perp_volume_usd": 12755475.12734,
-          "open_interest_usd": 1511768.71792
+          "perp_volume_usd": 3303819.086,
+          "open_interest_usd": 3375987.4050000003
         },
         "Bitget": {
-          "perp_volume_usd": 4919480.30914,
-          "open_interest_usd": 2570690.8987
+          "perp_volume_usd": 1432256.6184,
+          "open_interest_usd": 3116748.6503999997
         },
         "Gate": {
-          "perp_volume_usd": 4640347.0,
-          "open_interest_usd": 1568830.59
+          "perp_volume_usd": 204688.0,
+          "open_interest_usd": 768965.82
         },
         "MEXC": {
-          "perp_volume_usd": 2980094.19845,
-          "open_interest_usd": 6172699.389359999
+          "perp_volume_usd": 2456362.033,
+          "open_interest_usd": 2184030.45
         }
       }
     },
@@ -1465,51 +1469,47 @@
       "symbol": "KAS",
       "name": "Kaspa",
       "rank": 64,
-      "market_cap_usd": 605671994.7601047,
+      "market_cap_usd": 612247011.9190512,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 1326054.6807790005,
-          "open_interest_usd": 1056139.1482199999
+          "perp_volume_usd": 601593.501854,
+          "open_interest_usd": 1119307.26336
         },
         "Bitget": {
-          "perp_volume_usd": 916733.42047,
-          "open_interest_usd": 5390712.03075
+          "perp_volume_usd": 1466210.72357,
+          "open_interest_usd": 5448809.49158
         },
         "Gate": {
-          "perp_volume_usd": 363285.0,
-          "open_interest_usd": 1627989.8699999999
+          "perp_volume_usd": 419283.0,
+          "open_interest_usd": 1238858.0
         },
         "MEXC": {
-          "perp_volume_usd": 2380524.57,
-          "open_interest_usd": 6914475.12
+          "perp_volume_usd": 1307353.77,
+          "open_interest_usd": 6003162.0600000005
         }
       }
     },
     {
-      "symbol": "JUP",
-      "name": "Jupiter",
+      "symbol": "PI",
+      "name": "Pi",
       "rank": 65,
-      "market_cap_usd": 598557308.9095384,
+      "market_cap_usd": 610392022.0651653,
       "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 2200342.5239200005,
-          "open_interest_usd": 6541995.68044
-        },
         "OKX": {
-          "perp_volume_usd": 4075556.4,
-          "open_interest_usd": 3279049.1999999997
+          "perp_volume_usd": 5841734.2061,
+          "open_interest_usd": 1491603.1117
         },
         "Bitget": {
-          "perp_volume_usd": 1411698.8033,
-          "open_interest_usd": 3020216.4293
+          "perp_volume_usd": 2580595.13052,
+          "open_interest_usd": 2428410.7377
         },
         "Gate": {
-          "perp_volume_usd": 292845.0,
-          "open_interest_usd": 741440.5248
+          "perp_volume_usd": 1987441.0,
+          "open_interest_usd": 1883202.529
         },
         "MEXC": {
-          "perp_volume_usd": 1287296.233,
-          "open_interest_usd": 2060566.2
+          "perp_volume_usd": 1262025.13292,
+          "open_interest_usd": 5451062.1165000005
         }
       }
     },
@@ -1517,35 +1517,51 @@
       "symbol": "NIGHT",
       "name": "Midnight",
       "rank": 66,
-      "market_cap_usd": 569159655.8670563,
+      "market_cap_usd": 576770626.1952049,
       "exchanges": {
         "OKX": {
-          "perp_volume_usd": 2386754.0628000004,
-          "open_interest_usd": 2617220.3072
+          "perp_volume_usd": 2650786.8175999997,
+          "open_interest_usd": 2675085.46
         },
         "Bitget": {
-          "perp_volume_usd": 246470.55037,
-          "open_interest_usd": 886562.4487500001
+          "perp_volume_usd": 579407.67574,
+          "open_interest_usd": 872889.11325
         },
         "Gate": {
-          "perp_volume_usd": 107379.0,
-          "open_interest_usd": 323251.8432
+          "perp_volume_usd": 158289.0,
+          "open_interest_usd": 292594.46640000003
         },
         "MEXC": {
-          "perp_volume_usd": 689913.439,
-          "open_interest_usd": 513736.20900000003
+          "perp_volume_usd": 568762.472,
+          "open_interest_usd": 605865.645
         }
       }
     },
     {
-      "symbol": "XDC",
-      "name": "XDC Network",
+      "symbol": "LIT",
+      "name": "Lighter",
       "rank": 67,
-      "market_cap_usd": 542293716.8314394,
+      "market_cap_usd": 550684951.7356071,
       "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 17920917.641000062,
+          "open_interest_usd": 60187780.9512
+        },
+        "OKX": {
+          "perp_volume_usd": 32149952.713600002,
+          "open_interest_usd": 13802298.8848
+        },
+        "Bitget": {
+          "perp_volume_usd": 1197069.846,
+          "open_interest_usd": 2887358.7399999998
+        },
         "Gate": {
-          "perp_volume_usd": 7127.0,
-          "open_interest_usd": 245670.74999999997
+          "perp_volume_usd": 2544486.0,
+          "open_interest_usd": 31586085.119999997
+        },
+        "MEXC": {
+          "perp_volume_usd": 9083601.26709,
+          "open_interest_usd": 2976116.74059
         }
       }
     },
@@ -1553,83 +1569,67 @@
       "symbol": "RENDER",
       "name": "Render",
       "rank": 68,
-      "market_cap_usd": 535864799.1592719,
+      "market_cap_usd": 549605661.1762464,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 854175.1587840001,
-          "open_interest_usd": 1156704.2165
+          "perp_volume_usd": 604216.8136159999,
+          "open_interest_usd": 1235606.215
         },
         "OKX": {
-          "perp_volume_usd": 1674296.64,
-          "open_interest_usd": 1665160.3199999998
+          "perp_volume_usd": 1371936.909,
+          "open_interest_usd": 1668592.59
         },
         "Bitget": {
-          "perp_volume_usd": 1007563.55342,
-          "open_interest_usd": 4437624.425399999
+          "perp_volume_usd": 914480.47523,
+          "open_interest_usd": 4483195.403299999
         },
         "Gate": {
-          "perp_volume_usd": 204376.0,
-          "open_interest_usd": 252596.851
+          "perp_volume_usd": 119960.0,
+          "open_interest_usd": 283682.1744
         },
         "MEXC": {
-          "perp_volume_usd": 1396503.551,
-          "open_interest_usd": 2889116.1599999997
+          "perp_volume_usd": 760248.787,
+          "open_interest_usd": 3163039.516
+        }
+      }
+    },
+    {
+      "symbol": "XDC",
+      "name": "XDC Network",
+      "rank": 69,
+      "market_cap_usd": 532686959.29425246,
+      "exchanges": {
+        "Gate": {
+          "perp_volume_usd": 6252.0,
+          "open_interest_usd": 243719.82
         }
       }
     },
     {
       "symbol": "ATOM",
       "name": "Cosmos",
-      "rank": 69,
-      "market_cap_usd": 502726610.4400039,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 607413.9882290001,
-          "open_interest_usd": 2238157.295688
-        },
-        "OKX": {
-          "perp_volume_usd": 2148835.968,
-          "open_interest_usd": 2247056.416
-        },
-        "Bitget": {
-          "perp_volume_usd": 927826.3425,
-          "open_interest_usd": 2959031.0568
-        },
-        "Gate": {
-          "perp_volume_usd": 310658.0,
-          "open_interest_usd": 2225815.254
-        },
-        "MEXC": {
-          "perp_volume_usd": 579481.8221,
-          "open_interest_usd": 1153992.3136
-        }
-      }
-    },
-    {
-      "symbol": "LIT",
-      "name": "Lighter",
       "rank": 70,
-      "market_cap_usd": 496899419.8096845,
+      "market_cap_usd": 502432115.6414308,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 9563881.813400017,
-          "open_interest_usd": 51833540.0286
+          "perp_volume_usd": 634899.5038379997,
+          "open_interest_usd": 2266887.361248
         },
         "OKX": {
-          "perp_volume_usd": 16796620.343000002,
-          "open_interest_usd": 12510841.432500001
+          "perp_volume_usd": 2951140.365,
+          "open_interest_usd": 2339187.6270000003
         },
         "Bitget": {
-          "perp_volume_usd": 447913.447,
-          "open_interest_usd": 2753964.472
+          "perp_volume_usd": 1055545.7892,
+          "open_interest_usd": 2944177.4844
         },
         "Gate": {
-          "perp_volume_usd": 1751427.0,
-          "open_interest_usd": 28598827.264
+          "perp_volume_usd": 326464.0,
+          "open_interest_usd": 1584805.56
         },
         "MEXC": {
-          "perp_volume_usd": 4395517.13665,
-          "open_interest_usd": 3172949.6981
+          "perp_volume_usd": 901917.0865,
+          "open_interest_usd": 1327458.6906
         }
       }
     },
@@ -1637,207 +1637,215 @@
       "symbol": "TUSD",
       "name": "TrueUSD",
       "rank": 71,
-      "market_cap_usd": 493774246.41812015,
+      "market_cap_usd": 493830547.2366558,
       "exchanges": {}
+    },
+    {
+      "symbol": "币安人生",
+      "name": "币安人生",
+      "rank": 72,
+      "market_cap_usd": 476550385.15035534,
+      "exchanges": {
+        "Gate": {
+          "perp_volume_usd": 62296.0,
+          "open_interest_usd": 407392.1618
+        }
+      }
     },
     {
       "symbol": "INJ",
       "name": "Injective",
-      "rank": 72,
-      "market_cap_usd": 477485383.3417316,
+      "rank": 73,
+      "market_cap_usd": 477852651.9740414,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 1967169.04753,
-          "open_interest_usd": 2308734.1864
+          "perp_volume_usd": 2262604.2061899994,
+          "open_interest_usd": 2414160.50832
         },
         "OKX": {
-          "perp_volume_usd": 8978225.5791,
-          "open_interest_usd": 3939753.1193999997
+          "perp_volume_usd": 11868919.7536,
+          "open_interest_usd": 3770022.2534
         },
         "Bitget": {
-          "perp_volume_usd": 2722405.8189,
-          "open_interest_usd": 7872152.364000004
+          "perp_volume_usd": 3483581.5633,
+          "open_interest_usd": 7728186.527600004
         },
         "Gate": {
-          "perp_volume_usd": 15325375.0,
-          "open_interest_usd": 26329743.748800002
+          "perp_volume_usd": 24267155.0,
+          "open_interest_usd": 27063523.769600004
         },
         "MEXC": {
-          "perp_volume_usd": 9676607.755,
-          "open_interest_usd": 21249341.568
+          "perp_volume_usd": 7850049.223,
+          "open_interest_usd": 19224181.417
         }
       }
     },
     {
       "symbol": "ZRO",
       "name": "LayerZero",
-      "rank": 73,
-      "market_cap_usd": 470767280.0092959,
+      "rank": 74,
+      "market_cap_usd": 474713283.1758566,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 2876299.651903999,
-          "open_interest_usd": 13862669.376756001
+          "perp_volume_usd": 1944373.50046,
+          "open_interest_usd": 13929415.499412002
         },
         "OKX": {
-          "perp_volume_usd": 4243094.5686,
-          "open_interest_usd": 3006032.1416999996
+          "perp_volume_usd": 4702999.8704,
+          "open_interest_usd": 3001533.028
         },
         "Bitget": {
-          "perp_volume_usd": 902331.6171,
-          "open_interest_usd": 1285685.6670000001
+          "perp_volume_usd": 998463.8516,
+          "open_interest_usd": 1244144.3699999999
         },
         "Gate": {
-          "perp_volume_usd": 2502635.0,
-          "open_interest_usd": 6261888.416
+          "perp_volume_usd": 2378216.0,
+          "open_interest_usd": 6187880.544
         },
         "MEXC": {
-          "perp_volume_usd": 1351627.6998,
-          "open_interest_usd": 11442261.499200001
+          "perp_volume_usd": 1417333.9587,
+          "open_interest_usd": 10829919.324
         }
       }
     },
     {
-      "symbol": "币安人生",
-      "name": "币安人生",
-      "rank": 74,
-      "market_cap_usd": 466607742.91325444,
-      "exchanges": {
-        "Gate": {
-          "perp_volume_usd": 56443.0,
-          "open_interest_usd": 396797.9872
-        }
-      }
-    },
-    {
-      "symbol": "KCS",
-      "name": "KuCoin Token",
+      "symbol": "CAKE",
+      "name": "Pancake",
       "rank": 75,
-      "market_cap_usd": 459610489.7679837,
-      "exchanges": {}
+      "market_cap_usd": 443085834.86542016,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 193990.96697,
+          "open_interest_usd": 779924.1732999999
+        },
+        "Bitget": {
+          "perp_volume_usd": 344154.4966,
+          "open_interest_usd": 1319333.50092
+        },
+        "Gate": {
+          "perp_volume_usd": 54898.0,
+          "open_interest_usd": 267905.9012
+        },
+        "MEXC": {
+          "perp_volume_usd": 320214.7477,
+          "open_interest_usd": 4563616.9796
+        }
+      }
     },
     {
       "symbol": "EURC",
       "name": "EURC",
       "rank": 76,
-      "market_cap_usd": 434436189.9713383,
+      "market_cap_usd": 434759563.8757234,
       "exchanges": {}
     },
     {
-      "symbol": "CAKE",
-      "name": "Pancake",
+      "symbol": "KCS",
+      "name": "KuCoin Token",
       "rank": 77,
-      "market_cap_usd": 430141389.70135415,
+      "market_cap_usd": 399416834.4416818,
+      "exchanges": {}
+    },
+    {
+      "symbol": "STRK",
+      "name": "Starknet",
+      "rank": 78,
+      "market_cap_usd": 359137607.2694114,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 315540.7918700002,
-          "open_interest_usd": 739811.7082400001
+          "perp_volume_usd": 23001234.178387996,
+          "open_interest_usd": 14268325.191919997
+        },
+        "OKX": {
+          "perp_volume_usd": 346440634.74674,
+          "open_interest_usd": 13449102.908049999
         },
         "Bitget": {
-          "perp_volume_usd": 114510.48856,
-          "open_interest_usd": 1510920.3593799998
+          "perp_volume_usd": 26556655.8082074,
+          "open_interest_usd": 3865739.8833525
         },
         "Gate": {
-          "perp_volume_usd": 64433.0,
-          "open_interest_usd": 270483.15822000004
+          "perp_volume_usd": 16206720.0,
+          "open_interest_usd": 4221233.75588
         },
         "MEXC": {
-          "perp_volume_usd": 240294.5597,
-          "open_interest_usd": 4145412.0645
+          "perp_volume_usd": 29387387.54075,
+          "open_interest_usd": 8480841.01746
+        }
+      }
+    },
+    {
+      "symbol": "FLR",
+      "name": "Flare",
+      "rank": 79,
+      "market_cap_usd": 355242110.61499995,
+      "exchanges": {
+        "Gate": {
+          "perp_volume_usd": 7471.0,
+          "open_interest_usd": 38682.083999999995
+        },
+        "MEXC": {
+          "perp_volume_usd": 114821.0509,
+          "open_interest_usd": 723735.6616
         }
       }
     },
     {
       "symbol": "BTT",
       "name": "BitTorrent [New]",
-      "rank": 78,
-      "market_cap_usd": 359025862.04236037,
+      "rank": 80,
+      "market_cap_usd": 354583735.0571082,
       "exchanges": {}
     },
     {
-      "symbol": "FLR",
-      "name": "Flare",
-      "rank": 79,
-      "market_cap_usd": 349324403.0215275,
+      "symbol": "DASH",
+      "name": "Dash",
+      "rank": 81,
+      "market_cap_usd": 352312097.7862984,
       "exchanges": {
-        "Gate": {
-          "perp_volume_usd": 6006.0,
-          "open_interest_usd": 39335.3658
+        "Hyperliquid": {
+          "perp_volume_usd": 473814.4652099999,
+          "open_interest_usd": 1288147.71888
         },
-        "MEXC": {
-          "perp_volume_usd": 105933.3233,
-          "open_interest_usd": 700411.1646
+        "OKX": {
+          "perp_volume_usd": 2990839.5148,
+          "open_interest_usd": 1789382.6631999998
+        },
+        "Bitget": {
+          "perp_volume_usd": 568096.9425,
+          "open_interest_usd": 3096828.3162
+        },
+        "Gate": {
+          "perp_volume_usd": 466279.0,
+          "open_interest_usd": 3714041.2032
         }
       }
     },
     {
       "symbol": "STX",
       "name": "Stacks",
-      "rank": 80,
-      "market_cap_usd": 346610239.1168646,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 270023.564729,
-          "open_interest_usd": 1250018.49588
-        },
-        "OKX": {
-          "perp_volume_usd": 984148.5029000001,
-          "open_interest_usd": 1174131.3054000002
-        },
-        "Bitget": {
-          "perp_volume_usd": 344483.1659,
-          "open_interest_usd": 2145039.3941200012
-        },
-        "Gate": {
-          "perp_volume_usd": 46256.0,
-          "open_interest_usd": 254236.8992
-        },
-        "MEXC": {
-          "perp_volume_usd": 264370.044,
-          "open_interest_usd": 954079.56
-        }
-      }
-    },
-    {
-      "symbol": "DASH",
-      "name": "Dash",
-      "rank": 81,
-      "market_cap_usd": 340063113.98597425,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 231095.1655,
-          "open_interest_usd": 1101450.2156800001
-        },
-        "OKX": {
-          "perp_volume_usd": 3435277.9372000005,
-          "open_interest_usd": 1680670.7836000002
-        },
-        "Bitget": {
-          "perp_volume_usd": 392861.9808,
-          "open_interest_usd": 2956779.3493999997
-        },
-        "Gate": {
-          "perp_volume_usd": 309972.0,
-          "open_interest_usd": 3816576.6912000007
-        }
-      }
-    },
-    {
-      "symbol": "VET",
-      "name": "VeChain",
       "rank": 82,
-      "market_cap_usd": 322293063.56275314,
+      "market_cap_usd": 346026242.4196371,
       "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 483966.802757,
+          "open_interest_usd": 1313969.642316
+        },
+        "OKX": {
+          "perp_volume_usd": 1451410.2467999998,
+          "open_interest_usd": 1300062.8147999998
+        },
         "Bitget": {
-          "perp_volume_usd": 86665.19497,
-          "open_interest_usd": 2214786.078582
+          "perp_volume_usd": 402448.8153,
+          "open_interest_usd": 2133589.0764800007
         },
         "Gate": {
-          "perp_volume_usd": 3021.0,
-          "open_interest_usd": 50610.6432
+          "perp_volume_usd": 58526.0,
+          "open_interest_usd": 257898.24
         },
         "MEXC": {
-          "perp_volume_usd": 332095.404553,
-          "open_interest_usd": 6757751.737555
+          "perp_volume_usd": 823909.93,
+          "open_interest_usd": 1298915.5620000002
         }
       }
     },
@@ -1845,27 +1853,27 @@
       "symbol": "ETHFI",
       "name": "ether.fi",
       "rank": 83,
-      "market_cap_usd": 319660312.0573849,
+      "market_cap_usd": 341976624.2126644,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 843479.7856560006,
-          "open_interest_usd": 7409903.608448001
+          "perp_volume_usd": 1431728.3662970006,
+          "open_interest_usd": 7753418.367904
         },
         "OKX": {
-          "perp_volume_usd": 3470214.7268,
-          "open_interest_usd": 2866276.4748
+          "perp_volume_usd": 3487612.2556,
+          "open_interest_usd": 3015476.9742
         },
         "Bitget": {
-          "perp_volume_usd": 415466.6268,
-          "open_interest_usd": 2876776.9664999973
+          "perp_volume_usd": 1172453.23867,
+          "open_interest_usd": 3053415.599079997
         },
         "Gate": {
-          "perp_volume_usd": 3641329.0,
-          "open_interest_usd": 12293976.049600001
+          "perp_volume_usd": 5736397.0,
+          "open_interest_usd": 13365459.87872
         },
         "MEXC": {
-          "perp_volume_usd": 778712.3792,
-          "open_interest_usd": 1504221.4341000002
+          "perp_volume_usd": 778511.7767,
+          "open_interest_usd": 1825653.0656
         }
       }
     },
@@ -1873,86 +1881,78 @@
       "symbol": "NEXO",
       "name": "Nexo",
       "rank": 84,
-      "market_cap_usd": 320476245.446383,
+      "market_cap_usd": 336385750.1389976,
       "exchanges": {}
     },
     {
       "symbol": "FIL",
       "name": "Filecoin",
       "rank": 85,
-      "market_cap_usd": 316029399.7322679,
+      "market_cap_usd": 332056993.3122758,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 386636.6707090001,
-          "open_interest_usd": 1991553.80266
+          "perp_volume_usd": 572191.2001679998,
+          "open_interest_usd": 2172459.998904
         },
         "OKX": {
-          "perp_volume_usd": 27152518.147499997,
-          "open_interest_usd": 7274762.14048
+          "perp_volume_usd": 33863538.33624,
+          "open_interest_usd": 7261630.67535
         },
         "Bitget": {
-          "perp_volume_usd": 2490554.75441,
-          "open_interest_usd": 4086883.9784399993
+          "perp_volume_usd": 3566232.02231,
+          "open_interest_usd": 4233369.50072
         },
         "Gate": {
-          "perp_volume_usd": 3112156.0,
-          "open_interest_usd": 22240241.668896
+          "perp_volume_usd": 4517439.0,
+          "open_interest_usd": 23321198.7699
+        }
+      }
+    },
+    {
+      "symbol": "VET",
+      "name": "VeChain",
+      "rank": 86,
+      "market_cap_usd": 329783481.93340814,
+      "exchanges": {
+        "Bitget": {
+          "perp_volume_usd": 193316.341179,
+          "open_interest_usd": 2177006.736754
+        },
+        "Gate": {
+          "perp_volume_usd": 1845.0,
+          "open_interest_usd": 52239.438799999996
+        },
+        "MEXC": {
+          "perp_volume_usd": 288696.576825,
+          "open_interest_usd": 6639469.878538
         }
       }
     },
     {
       "symbol": "PYTH",
       "name": "Pyth Network",
-      "rank": 86,
-      "market_cap_usd": 310436414.3926842,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 285950.383358,
-          "open_interest_usd": 1118016.36882
-        },
-        "OKX": {
-          "perp_volume_usd": 884597.0505,
-          "open_interest_usd": 1598904.2215000002
-        },
-        "Bitget": {
-          "perp_volume_usd": 752178.43299,
-          "open_interest_usd": 1228128.59078
-        },
-        "Gate": {
-          "perp_volume_usd": 38585.0,
-          "open_interest_usd": 598724.6144000001
-        },
-        "MEXC": {
-          "perp_volume_usd": 511425.6381,
-          "open_interest_usd": 845816.0515000001
-        }
-      }
-    },
-    {
-      "symbol": "STRK",
-      "name": "Starknet",
       "rank": 87,
-      "market_cap_usd": 305945481.9993788,
+      "market_cap_usd": 318070187.35702664,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 14897473.319814006,
-          "open_interest_usd": 11354456.203903997
+          "perp_volume_usd": 386457.5082829999,
+          "open_interest_usd": 1199318.99808
         },
         "OKX": {
-          "perp_volume_usd": 165873946.47296,
-          "open_interest_usd": 11478621.401279999
+          "perp_volume_usd": 990853.6704000001,
+          "open_interest_usd": 1623229.5614
         },
         "Bitget": {
-          "perp_volume_usd": 11335379.3732677,
-          "open_interest_usd": 2920938.340920603
+          "perp_volume_usd": 1119679.94797,
+          "open_interest_usd": 1153307.5468499998
         },
         "Gate": {
-          "perp_volume_usd": 7989611.0,
-          "open_interest_usd": 3300324.635
+          "perp_volume_usd": 43139.0,
+          "open_interest_usd": 456683.21599999996
         },
         "MEXC": {
-          "perp_volume_usd": 23827907.30575,
-          "open_interest_usd": 8632329.4659
+          "perp_volume_usd": 327257.4054,
+          "open_interest_usd": 900484.494
         }
       }
     },
@@ -1960,27 +1960,27 @@
       "symbol": "APT",
       "name": "Aptos",
       "rank": 88,
-      "market_cap_usd": 282861505.59429955,
+      "market_cap_usd": 294408759.4764183,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 741745.6634169999,
-          "open_interest_usd": 1810934.8791300002
+          "perp_volume_usd": 573483.7816169998,
+          "open_interest_usd": 1828738.87677
         },
         "OKX": {
-          "perp_volume_usd": 4439818.6206,
-          "open_interest_usd": 2220780.1288
+          "perp_volume_usd": 5079197.286400001,
+          "open_interest_usd": 2125208.0884000002
         },
         "Bitget": {
-          "perp_volume_usd": 4116031.4763094,
-          "open_interest_usd": 3085895.1803756
+          "perp_volume_usd": 2601582.2360718,
+          "open_interest_usd": 3248681.6536379997
         },
         "Gate": {
-          "perp_volume_usd": 8818403.0,
-          "open_interest_usd": 6042213.7536
+          "perp_volume_usd": 8846923.0,
+          "open_interest_usd": 7083900.669600001
         },
         "MEXC": {
-          "perp_volume_usd": 2906671.40244,
-          "open_interest_usd": 5442973.4268000005
+          "perp_volume_usd": 2130733.68181,
+          "open_interest_usd": 5152636.818
         }
       }
     },
@@ -1988,23 +1988,23 @@
       "symbol": "RAY",
       "name": "Raydium",
       "rank": 89,
-      "market_cap_usd": 278939226.9511559,
+      "market_cap_usd": 288911148.5250968,
       "exchanges": {
         "OKX": {
-          "perp_volume_usd": 1248856.2504,
-          "open_interest_usd": 1624121.8578
+          "perp_volume_usd": 1667483.8228,
+          "open_interest_usd": 1681071.0147
         },
         "Bitget": {
-          "perp_volume_usd": 471563.90927,
-          "open_interest_usd": 1177707.6378800003
+          "perp_volume_usd": 513497.70982,
+          "open_interest_usd": 1214431.7815800007
         },
         "Gate": {
-          "perp_volume_usd": 54388.0,
-          "open_interest_usd": 164250.49674
+          "perp_volume_usd": 39751.0,
+          "open_interest_usd": 167808.5661
         },
         "MEXC": {
-          "perp_volume_usd": 297234.34829,
-          "open_interest_usd": 698942.4333500001
+          "perp_volume_usd": 246622.38592,
+          "open_interest_usd": 631032.85252
         }
       }
     },
@@ -2012,23 +2012,23 @@
       "symbol": "BSV",
       "name": "Bitcoin SV",
       "rank": 90,
-      "market_cap_usd": 275802939.6789857,
+      "market_cap_usd": 281951178.9711965,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 2625983.3019299996,
-          "open_interest_usd": 741222.67296
+          "perp_volume_usd": 590063.0630399999,
+          "open_interest_usd": 722132.87256
         },
         "Bitget": {
-          "perp_volume_usd": 172827.2636,
-          "open_interest_usd": 1260715.4208
+          "perp_volume_usd": 579652.3365,
+          "open_interest_usd": 1251514.5584000002
         },
         "Gate": {
-          "perp_volume_usd": 175945.0,
-          "open_interest_usd": 323761.63800000004
+          "perp_volume_usd": 290476.0,
+          "open_interest_usd": 339902.673
         },
         "MEXC": {
-          "perp_volume_usd": 192700.4835,
-          "open_interest_usd": 314626.1811
+          "perp_volume_usd": 240639.1622,
+          "open_interest_usd": 301362.5475
         }
       }
     },
@@ -2036,134 +2036,134 @@
       "symbol": "AERO",
       "name": "Aero",
       "rank": 91,
-      "market_cap_usd": 262574726.86222228,
+      "market_cap_usd": 271237681.1382769,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 687879.8407500001,
-          "open_interest_usd": 5642091.4014
+          "perp_volume_usd": 1028615.27346,
+          "open_interest_usd": 5938284.8218
         },
         "OKX": {
-          "perp_volume_usd": 999344.848,
-          "open_interest_usd": 2533472.322
+          "perp_volume_usd": 2088182.9619999998,
+          "open_interest_usd": 2779531.5799999996
         },
         "Bitget": {
-          "perp_volume_usd": 308949.9418,
-          "open_interest_usd": 2041289.2536
+          "perp_volume_usd": 959264.3416,
+          "open_interest_usd": 1975365.0071999999
         },
         "Gate": {
-          "perp_volume_usd": 183003.0,
-          "open_interest_usd": 3451715.4688000004
+          "perp_volume_usd": 323447.0,
+          "open_interest_usd": 3873751.5103999996
         },
         "MEXC": {
-          "perp_volume_usd": 434352.16,
-          "open_interest_usd": 1318680.139
-        }
-      }
-    },
-    {
-      "symbol": "FDUSD",
-      "name": "First Digital USD",
-      "rank": 92,
-      "market_cap_usd": 254593088.638187,
-      "exchanges": {}
-    },
-    {
-      "symbol": "SUN",
-      "name": "Sun [New]",
-      "rank": 93,
-      "market_cap_usd": 252777754.49616155,
-      "exchanges": {
-        "Bitget": {
-          "perp_volume_usd": 21304.0049,
-          "open_interest_usd": 329860.917483
-        },
-        "Gate": {
-          "perp_volume_usd": 6990.0,
-          "open_interest_usd": 75930.67966280002
-        },
-        "MEXC": {
-          "perp_volume_usd": 227702.093,
-          "open_interest_usd": 10665711.945
+          "perp_volume_usd": 363745.76,
+          "open_interest_usd": 1266100.0939999998
         }
       }
     },
     {
       "symbol": "TRUMP",
       "name": "OFFICIAL TRUMP",
-      "rank": 94,
-      "market_cap_usd": 232606976.1571904,
+      "rank": 92,
+      "market_cap_usd": 266262526.4962275,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 10829037.856532002,
-          "open_interest_usd": 8673798.085799998
+          "perp_volume_usd": 4632200.431256995,
+          "open_interest_usd": 9651908.1959
         },
         "OKX": {
-          "perp_volume_usd": 153134330.86424,
-          "open_interest_usd": 11714061.667
+          "perp_volume_usd": 83429208.13795,
+          "open_interest_usd": 13491671.99425
         },
         "Bitget": {
-          "perp_volume_usd": 16835381.08886,
-          "open_interest_usd": 4049011.051800002
+          "perp_volume_usd": 6892732.54326,
+          "open_interest_usd": 4332754.804640001
         },
         "Gate": {
-          "perp_volume_usd": 23954622.0,
-          "open_interest_usd": 19174700.0256
+          "perp_volume_usd": 12483166.0,
+          "open_interest_usd": 19696269.926400002
         }
       }
     },
     {
-      "symbol": "SEI",
-      "name": "Sei",
-      "rank": 95,
-      "market_cap_usd": 225695849.24061924,
+      "symbol": "FDUSD",
+      "name": "First Digital USD",
+      "rank": 93,
+      "market_cap_usd": 253457911.40980196,
+      "exchanges": {}
+    },
+    {
+      "symbol": "SUN",
+      "name": "Sun [New]",
+      "rank": 94,
+      "market_cap_usd": 252307962.47659162,
       "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 299473.9705389999,
-          "open_interest_usd": 1065373.518168
-        },
-        "OKX": {
-          "perp_volume_usd": 976870.4634,
-          "open_interest_usd": 1061450.1585000001
-        },
         "Bitget": {
-          "perp_volume_usd": 664348.9263,
-          "open_interest_usd": 3447131.57214
+          "perp_volume_usd": 36156.58767,
+          "open_interest_usd": 348828.51340199995
         },
         "Gate": {
-          "perp_volume_usd": 99114.0,
-          "open_interest_usd": 3790173.88
+          "perp_volume_usd": 3901.0,
+          "open_interest_usd": 76591.649
         },
         "MEXC": {
-          "perp_volume_usd": 2107492.8366,
-          "open_interest_usd": 2514549.8756
+          "perp_volume_usd": 202677.265,
+          "open_interest_usd": 10661483.224
         }
       }
     },
     {
       "symbol": "TIA",
       "name": "Celestia",
-      "rank": 96,
-      "market_cap_usd": 221695664.4552781,
+      "rank": 95,
+      "market_cap_usd": 240524854.2226763,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 841835.7862770004,
-          "open_interest_usd": 2710707.758826
+          "perp_volume_usd": 688817.5880199999,
+          "open_interest_usd": 2850930.112
         },
         "OKX": {
-          "perp_volume_usd": 5285588.4868,
-          "open_interest_usd": 2312588.6062
+          "perp_volume_usd": 5685528.2824,
+          "open_interest_usd": 2347897.7015
         },
         "Bitget": {
-          "perp_volume_usd": 1803302.25083,
-          "open_interest_usd": 1765536.16624
+          "perp_volume_usd": 1145197.64603,
+          "open_interest_usd": 1859251.1718000001
         },
         "Gate": {
-          "perp_volume_usd": 11179599.0,
-          "open_interest_usd": 7432222.5624
+          "perp_volume_usd": 12080916.0,
+          "open_interest_usd": 8322577.4544
         },
         "MEXC": {
-          "perp_volume_usd": 5191159.1685,
-          "open_interest_usd": 3915089.8668
+          "perp_volume_usd": 4291899.0097,
+          "open_interest_usd": 4852543.8808
+        }
+      }
+    },
+    {
+      "symbol": "SEI",
+      "name": "Sei",
+      "rank": 96,
+      "market_cap_usd": 233589452.4894564,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 271641.72963,
+          "open_interest_usd": 1108910.846096
+        },
+        "OKX": {
+          "perp_volume_usd": 1260975.1044,
+          "open_interest_usd": 1128269.109
+        },
+        "Bitget": {
+          "perp_volume_usd": 1362826.58248,
+          "open_interest_usd": 3517940.308
+        },
+        "Gate": {
+          "perp_volume_usd": 97190.0,
+          "open_interest_usd": 4048291.4576
+        },
+        "MEXC": {
+          "perp_volume_usd": 1048389.0603,
+          "open_interest_usd": 2529871.2978
         }
       }
     },
@@ -2171,55 +2171,55 @@
       "symbol": "SPX",
       "name": "SPX6900",
       "rank": 97,
-      "market_cap_usd": 208991249.31325454,
+      "market_cap_usd": 228556962.51473892,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 411427.5780020001,
-          "open_interest_usd": 1523718.040536
+          "perp_volume_usd": 495124.9861520001,
+          "open_interest_usd": 1648519.50588
         },
         "OKX": {
-          "perp_volume_usd": 349328.896,
-          "open_interest_usd": 293652.128
+          "perp_volume_usd": 1032904.5096,
+          "open_interest_usd": 368067.5132
         },
         "Bitget": {
-          "perp_volume_usd": 111727.7913,
-          "open_interest_usd": 962611.2632
+          "perp_volume_usd": 272587.3277,
+          "open_interest_usd": 1029994.9664
         },
         "Gate": {
-          "perp_volume_usd": 415474.0,
-          "open_interest_usd": 670534.1279999999
+          "perp_volume_usd": 550340.0,
+          "open_interest_usd": 833962.452
         },
         "MEXC": {
-          "perp_volume_usd": 471517.6364,
-          "open_interest_usd": 1652563.808
+          "perp_volume_usd": 1592116.974,
+          "open_interest_usd": 2487012.108
         }
       }
     },
     {
-      "symbol": "FET",
-      "name": "Artificial Superintelligence Alliance",
+      "symbol": "STABLE",
+      "name": "Stable",
       "rank": 98,
-      "market_cap_usd": 206570730.01997036,
+      "market_cap_usd": 211489925.9426082,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 2454887.466123001,
-          "open_interest_usd": 2383696.405512
+          "perp_volume_usd": 135617.124758,
+          "open_interest_usd": 374983.988288
         },
         "OKX": {
-          "perp_volume_usd": 1651408.0425,
-          "open_interest_usd": 1326618.861
+          "perp_volume_usd": 370076.985,
+          "open_interest_usd": 210918.17799999999
         },
         "Bitget": {
-          "perp_volume_usd": 1818455.2753,
-          "open_interest_usd": 5390687.4778
+          "perp_volume_usd": 144826.97803,
+          "open_interest_usd": 265936.73019000003
         },
         "Gate": {
-          "perp_volume_usd": 4826504.0,
-          "open_interest_usd": 1424536.1472
+          "perp_volume_usd": 43308.0,
+          "open_interest_usd": 57232.5
         },
         "MEXC": {
-          "perp_volume_usd": 3337639.329,
-          "open_interest_usd": 4492918.836
+          "perp_volume_usd": 152551.1958,
+          "open_interest_usd": 104967.5032
         }
       }
     },
@@ -2227,87 +2227,95 @@
       "symbol": "BEAM",
       "name": "Beam",
       "rank": 99,
-      "market_cap_usd": 205181235.50577906,
+      "market_cap_usd": 210182853.15943527,
       "exchanges": {
         "Bitget": {
-          "perp_volume_usd": 468263.933467,
-          "open_interest_usd": 1220891.23456
+          "perp_volume_usd": 562936.842654,
+          "open_interest_usd": 1172172.227148
         }
       }
     },
     {
-      "symbol": "STABLE",
-      "name": "Stable",
+      "symbol": "FET",
+      "name": "Artificial Superintelligence Alliance",
       "rank": 100,
-      "market_cap_usd": 203911286.56473896,
+      "market_cap_usd": 210178732.23128474,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 110444.912743,
-          "open_interest_usd": 355698.192564
+          "perp_volume_usd": 3323352.307495,
+          "open_interest_usd": 2342046.248708
         },
         "OKX": {
-          "perp_volume_usd": 176393.25,
-          "open_interest_usd": 209727.0
+          "perp_volume_usd": 1868690.035,
+          "open_interest_usd": 1363447.5369999998
         },
         "Bitget": {
-          "perp_volume_usd": 119642.54158,
-          "open_interest_usd": 252519.39947
+          "perp_volume_usd": 1972743.1814,
+          "open_interest_usd": 5517684.624
         },
         "Gate": {
-          "perp_volume_usd": 49026.0,
-          "open_interest_usd": 46714.15
+          "perp_volume_usd": 5603289.0,
+          "open_interest_usd": 1366672.9858000001
         },
         "MEXC": {
-          "perp_volume_usd": 174817.56091,
-          "open_interest_usd": 132188.6944
+          "perp_volume_usd": 4018501.459,
+          "open_interest_usd": 5117578.2
         }
       }
     },
     {
-      "symbol": "CAP",
-      "name": "Cap",
+      "symbol": "CRV",
+      "name": "Curve DAO Token",
       "rank": 101,
-      "market_cap_usd": 201295798.01667345,
+      "market_cap_usd": 198902948.8913494,
       "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 2418289.152112,
+          "open_interest_usd": 2794028.2285440005
+        },
         "OKX": {
-          "perp_volume_usd": 6469855.2360000005,
-          "open_interest_usd": 5897951.658000001
+          "perp_volume_usd": 5448950.6376,
+          "open_interest_usd": 3421013.684
         },
         "Bitget": {
-          "perp_volume_usd": 766176.15539,
-          "open_interest_usd": 2819524.20838
+          "perp_volume_usd": 1544224.8688,
+          "open_interest_usd": 1503415.686
         },
         "Gate": {
-          "perp_volume_usd": 562248.0,
-          "open_interest_usd": 1051330.784
+          "perp_volume_usd": 360390.0,
+          "open_interest_usd": 986393.6073600001
         },
         "MEXC": {
-          "perp_volume_usd": 379989.9045,
-          "open_interest_usd": 457061.3278
+          "perp_volume_usd": 741144.83116,
+          "open_interest_usd": 1570950.8914400002
         }
       }
     },
     {
-      "symbol": "MON",
-      "name": "Monad",
+      "symbol": "PENGU",
+      "name": "Pudgy Penguins",
       "rank": 102,
-      "market_cap_usd": 198968654.1860847,
+      "market_cap_usd": 196353118.40829483,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 9167601.849117,
-          "open_interest_usd": 20992886.081979997
+          "perp_volume_usd": 424058.835807,
+          "open_interest_usd": 1682309.668312
         },
         "OKX": {
-          "perp_volume_usd": 30954882.99696,
-          "open_interest_usd": 2595765.32498
+          "perp_volume_usd": 5890338.591200001,
+          "open_interest_usd": 3628796.1332
         },
         "Bitget": {
-          "perp_volume_usd": 1217240.55902,
-          "open_interest_usd": 1162727.70575
+          "perp_volume_usd": 924696.478997,
+          "open_interest_usd": 3871868.31096
         },
         "Gate": {
-          "perp_volume_usd": 958747.0,
-          "open_interest_usd": 361528.3646
+          "perp_volume_usd": 7341224.0,
+          "open_interest_usd": 11340162.648
+        },
+        "MEXC": {
+          "perp_volume_usd": 1021540.73002,
+          "open_interest_usd": 1448379.0949600001
         }
       }
     },
@@ -2315,19 +2323,19 @@
       "symbol": "LUNC",
       "name": "Terra Classic",
       "rank": 103,
-      "market_cap_usd": 197178240.62020135,
+      "market_cap_usd": 195371609.62982884,
       "exchanges": {
         "Bitget": {
-          "perp_volume_usd": 133156.81089033,
-          "open_interest_usd": 845625.06817884
+          "perp_volume_usd": 206613.46087594,
+          "open_interest_usd": 873828.42103656
         },
         "Gate": {
-          "perp_volume_usd": 375503.0,
-          "open_interest_usd": 714341.1632
+          "perp_volume_usd": 173593.0,
+          "open_interest_usd": 698199.894
         },
         "MEXC": {
-          "perp_volume_usd": 851411.0663,
-          "open_interest_usd": 2494269.2775000003
+          "perp_volume_usd": 448265.5568,
+          "open_interest_usd": 2103504.8888
         }
       }
     },
@@ -2335,490 +2343,535 @@
       "symbol": "XTZ",
       "name": "Tezos",
       "rank": 104,
-      "market_cap_usd": 191333274.88786507,
+      "market_cap_usd": 194197145.28925657,
       "exchanges": {
         "OKX": {
-          "perp_volume_usd": 252270.0908,
-          "open_interest_usd": 779458.9621
+          "perp_volume_usd": 481126.2342,
+          "open_interest_usd": 801273.3302
         },
         "Bitget": {
-          "perp_volume_usd": 140375.9484,
-          "open_interest_usd": 470574.013
+          "perp_volume_usd": 232319.3859,
+          "open_interest_usd": 476157.6495
         },
         "Gate": {
-          "perp_volume_usd": 118565.0,
-          "open_interest_usd": 265896.3398
+          "perp_volume_usd": 90834.0,
+          "open_interest_usd": 294590.284
         },
         "MEXC": {
-          "perp_volume_usd": 187770.81667,
-          "open_interest_usd": 244152.97179
+          "perp_volume_usd": 202747.38023,
+          "open_interest_usd": 284770.39738000004
         }
       }
     },
     {
-      "symbol": "PENGU",
-      "name": "Pudgy Penguins",
+      "symbol": "CAP",
+      "name": "Cap",
       "rank": 105,
-      "market_cap_usd": 185454513.55657065,
+      "market_cap_usd": 191560847.64689952,
       "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 664917.9975640001,
-          "open_interest_usd": 1535732.306652
-        },
         "OKX": {
-          "perp_volume_usd": 6030487.102,
-          "open_interest_usd": 3340464.024
+          "perp_volume_usd": 13461419.756,
+          "open_interest_usd": 5841281.214
         },
         "Bitget": {
-          "perp_volume_usd": 887862.478379,
-          "open_interest_usd": 3685234.735195
+          "perp_volume_usd": 1836243.72559,
+          "open_interest_usd": 2754017.6049099998
         },
         "Gate": {
-          "perp_volume_usd": 7036068.0,
-          "open_interest_usd": 10729441.5912
+          "perp_volume_usd": 1679937.0,
+          "open_interest_usd": 971942.556
         },
         "MEXC": {
-          "perp_volume_usd": 3784613.24975,
-          "open_interest_usd": 1305511.62854
+          "perp_volume_usd": 810496.1448,
+          "open_interest_usd": 375746.7133
         }
       }
     },
     {
-      "symbol": "O",
-      "name": "o1.exchange",
+      "symbol": "MON",
+      "name": "Monad",
       "rank": 106,
-      "market_cap_usd": 184230941.523522,
-      "exchanges": {
-        "OKX": {
-          "perp_volume_usd": 103308751.455,
-          "open_interest_usd": 5680699.453
-        },
-        "Bitget": {
-          "perp_volume_usd": 34979377.9342,
-          "open_interest_usd": 4970243.4168
-        },
-        "Gate": {
-          "perp_volume_usd": 20749573.0,
-          "open_interest_usd": 7661620.672
-        },
-        "MEXC": {
-          "perp_volume_usd": 8635097.4322,
-          "open_interest_usd": 2458344.798
-        }
-      }
-    },
-    {
-      "symbol": "CRV",
-      "name": "Curve DAO Token",
-      "rank": 107,
-      "market_cap_usd": 183642506.1824885,
+      "market_cap_usd": 186860637.0097032,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 2319452.30911,
-          "open_interest_usd": 2783536.2669839994
+          "perp_volume_usd": 5547492.805631999,
+          "open_interest_usd": 19405622.116712
         },
         "OKX": {
-          "perp_volume_usd": 6317825.035,
-          "open_interest_usd": 3065011.0500000003
+          "perp_volume_usd": 16358076.5403,
+          "open_interest_usd": 2114310.4851
         },
         "Bitget": {
-          "perp_volume_usd": 775310.4029,
-          "open_interest_usd": 1347291.7702
+          "perp_volume_usd": 1431320.01774,
+          "open_interest_usd": 1029500.8186700001
         },
         "Gate": {
-          "perp_volume_usd": 372798.0,
-          "open_interest_usd": 1404943.7184
-        },
-        "MEXC": {
-          "perp_volume_usd": 1179157.61755,
-          "open_interest_usd": 1192318.7706499998
-        }
-      }
-    },
-    {
-      "symbol": "KITE",
-      "name": "Kite",
-      "rank": 108,
-      "market_cap_usd": 180000325.79311943,
-      "exchanges": {
-        "OKX": {
-          "perp_volume_usd": 1192203.9984000002,
-          "open_interest_usd": 950134.2297
-        },
-        "Bitget": {
-          "perp_volume_usd": 762049.74712,
-          "open_interest_usd": 1089336.28464
-        },
-        "Gate": {
-          "perp_volume_usd": 344369.0,
-          "open_interest_usd": 388485.03239999997
-        },
-        "MEXC": {
-          "perp_volume_usd": 1123432.0815,
-          "open_interest_usd": 564142.2947999999
+          "perp_volume_usd": 734709.0,
+          "open_interest_usd": 303276.096
         }
       }
     },
     {
       "symbol": "GNO",
       "name": "Gnosis",
-      "rank": 109,
-      "market_cap_usd": 178729747.76543656,
+      "rank": 107,
+      "market_cap_usd": 183303683.58429313,
       "exchanges": {}
     },
     {
       "symbol": "KAIA",
       "name": "Kaia",
-      "rank": 110,
-      "market_cap_usd": 173461757.0134879,
+      "rank": 108,
+      "market_cap_usd": 181786253.9510408,
       "exchanges": {
         "Bitget": {
-          "perp_volume_usd": 1836257.790989,
-          "open_interest_usd": 836603.112234
+          "perp_volume_usd": 2254781.822065,
+          "open_interest_usd": 831190.0594279999
         },
         "Gate": {
-          "perp_volume_usd": 697489.0,
-          "open_interest_usd": 620656.0696
+          "perp_volume_usd": 788576.0,
+          "open_interest_usd": 621849.8678
         },
         "MEXC": {
-          "perp_volume_usd": 740776.8742,
-          "open_interest_usd": 560157.8178
+          "perp_volume_usd": 513932.3796,
+          "open_interest_usd": 214887.40840000001
         }
       }
     },
     {
-      "symbol": "NFT",
-      "name": "AINFT",
-      "rank": 111,
-      "market_cap_usd": 163795572.26991552,
-      "exchanges": {}
+      "symbol": "KITE",
+      "name": "Kite",
+      "rank": 109,
+      "market_cap_usd": 170727202.55325043,
+      "exchanges": {
+        "OKX": {
+          "perp_volume_usd": 1914354.0249,
+          "open_interest_usd": 856555.2225
+        },
+        "Bitget": {
+          "perp_volume_usd": 1031470.39449,
+          "open_interest_usd": 1032855.92424
+        },
+        "Gate": {
+          "perp_volume_usd": 559750.0,
+          "open_interest_usd": 352453.75200000004
+        },
+        "MEXC": {
+          "perp_volume_usd": 982046.7046,
+          "open_interest_usd": 478752.24600000004
+        }
+      }
+    },
+    {
+      "symbol": "VIRTUAL",
+      "name": "Virtuals Protocol",
+      "rank": 110,
+      "market_cap_usd": 167428829.06116602,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 521312.2774430001,
+          "open_interest_usd": 1639782.9321299999
+        },
+        "OKX": {
+          "perp_volume_usd": 1280467.9722,
+          "open_interest_usd": 1064859.139
+        },
+        "Bitget": {
+          "perp_volume_usd": 472144.4933,
+          "open_interest_usd": 1429017.911
+        },
+        "Gate": {
+          "perp_volume_usd": 3737776.0,
+          "open_interest_usd": 3634117.872
+        },
+        "MEXC": {
+          "perp_volume_usd": 760073.095,
+          "open_interest_usd": 1033037.8520000001
+        }
+      }
     },
     {
       "symbol": "SENT",
       "name": "Sentient",
-      "rank": 112,
-      "market_cap_usd": 162794645.69812226,
+      "rank": 111,
+      "market_cap_usd": 165817532.43075883,
       "exchanges": {
         "OKX": {
-          "perp_volume_usd": 3558532.9579999996,
-          "open_interest_usd": 1019015.0869999999
+          "perp_volume_usd": 1282835.1,
+          "open_interest_usd": 980165.8
         },
         "Bitget": {
-          "perp_volume_usd": 796865.79691,
-          "open_interest_usd": 1217449.4752
+          "perp_volume_usd": 503377.55169,
+          "open_interest_usd": 1264381.4562
         },
         "Gate": {
-          "perp_volume_usd": 338760.0,
-          "open_interest_usd": 339388.32999999996
+          "perp_volume_usd": 103768.0,
+          "open_interest_usd": 346454.136
         },
         "MEXC": {
-          "perp_volume_usd": 422175.1984,
-          "open_interest_usd": 308908.1408
+          "perp_volume_usd": 203164.3486,
+          "open_interest_usd": 320239.6456
         }
       }
     },
     {
       "symbol": "WLFI",
       "name": "World Liberty Financial",
+      "rank": 112,
+      "market_cap_usd": 163697874.1801841,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 2727160.8187050014,
+          "open_interest_usd": 6496060.546794
+        },
+        "OKX": {
+          "perp_volume_usd": 9542386.33586,
+          "open_interest_usd": 3888652.4924100004
+        },
+        "Bitget": {
+          "perp_volume_usd": 1542455.76856,
+          "open_interest_usd": 1729102.77603
+        },
+        "Gate": {
+          "perp_volume_usd": 6395661.0,
+          "open_interest_usd": 12814077.024
+        },
+        "MEXC": {
+          "perp_volume_usd": 1421272.20071,
+          "open_interest_usd": 1666446.3050199999
+        }
+      }
+    },
+    {
+      "symbol": "O",
+      "name": "o1.exchange",
       "rank": 113,
-      "market_cap_usd": 163983832.076716,
+      "market_cap_usd": 163679181.77790284,
       "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 5300056.781764999,
-          "open_interest_usd": 5948142.134498
-        },
         "OKX": {
-          "perp_volume_usd": 15189250.33409,
-          "open_interest_usd": 4022678.0597200003
+          "perp_volume_usd": 74300227.162,
+          "open_interest_usd": 4931992.692
         },
         "Bitget": {
-          "perp_volume_usd": 3738592.11873,
-          "open_interest_usd": 1715629.25124
+          "perp_volume_usd": 32817493.3518,
+          "open_interest_usd": 4334627.6604
         },
         "Gate": {
-          "perp_volume_usd": 11980676.0,
-          "open_interest_usd": 11891883.9372
+          "perp_volume_usd": 16284743.0,
+          "open_interest_usd": 6873605.624
         },
         "MEXC": {
-          "perp_volume_usd": 1569911.08101,
-          "open_interest_usd": 1562172.4536599999
+          "perp_volume_usd": 8656948.5875,
+          "open_interest_usd": 2142730.31
         }
       }
     },
     {
-      "symbol": "DCR",
-      "name": "Decred",
+      "symbol": "NFT",
+      "name": "AINFT",
       "rank": 114,
-      "market_cap_usd": 161434212.10822734,
+      "market_cap_usd": 162377209.7987915,
       "exchanges": {}
-    },
-    {
-      "symbol": "VIRTUAL",
-      "name": "Virtuals Protocol",
-      "rank": 115,
-      "market_cap_usd": 160367390.67678288,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 310628.345931,
-          "open_interest_usd": 1507250.54571
-        },
-        "OKX": {
-          "perp_volume_usd": 1338524.433,
-          "open_interest_usd": 1078549.911
-        },
-        "Bitget": {
-          "perp_volume_usd": 636634.7836,
-          "open_interest_usd": 1371504.7383
-        },
-        "Gate": {
-          "perp_volume_usd": 3652781.0,
-          "open_interest_usd": 3311212.8000000003
-        },
-        "MEXC": {
-          "perp_volume_usd": 694162.584,
-          "open_interest_usd": 1720170.27
-        }
-      }
     },
     {
       "symbol": "BONK",
       "name": "Bonk",
-      "rank": 116,
-      "market_cap_usd": 154821938.3219629,
+      "rank": 115,
+      "market_cap_usd": 160372613.9195434,
       "exchanges": {
         "OKX": {
-          "perp_volume_usd": 1039576.9352,
-          "open_interest_usd": 851575.1852
+          "perp_volume_usd": 1176202.6639999999,
+          "open_interest_usd": 857687.3759999999
         },
         "Gate": {
-          "perp_volume_usd": 670313.0,
-          "open_interest_usd": 294836.49
-        }
-      }
-    },
-    {
-      "symbol": "PENDLE",
-      "name": "Pendle",
-      "rank": 117,
-      "market_cap_usd": 152158487.4417581,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 684099.1883799998,
-          "open_interest_usd": 3357326.55342
-        },
-        "OKX": {
-          "perp_volume_usd": 1504742.0568000001,
-          "open_interest_usd": 1942429.0614
-        },
-        "Bitget": {
-          "perp_volume_usd": 921470.692,
-          "open_interest_usd": 1650334.9357
-        },
-        "Gate": {
-          "perp_volume_usd": 118449.0,
-          "open_interest_usd": 373953.042
-        },
-        "MEXC": {
-          "perp_volume_usd": 741356.4562,
-          "open_interest_usd": 7072805.67
+          "perp_volume_usd": 895205.0,
+          "open_interest_usd": 307547.392
         }
       }
     },
     {
       "symbol": "CFX",
       "name": "Conflux",
-      "rank": 118,
-      "market_cap_usd": 150272636.1275073,
+      "rank": 116,
+      "market_cap_usd": 160207029.3461303,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 1520915.8740919998,
-          "open_interest_usd": 1115623.660528
+          "perp_volume_usd": 1288310.2117949994,
+          "open_interest_usd": 1266297.650332
         },
         "OKX": {
-          "perp_volume_usd": 7872321.8699,
-          "open_interest_usd": 1437609.8595
+          "perp_volume_usd": 8930797.4357,
+          "open_interest_usd": 1500778.1942
         },
         "Bitget": {
-          "perp_volume_usd": 3136452.97665,
-          "open_interest_usd": 1203795.0006
+          "perp_volume_usd": 3262021.85856,
+          "open_interest_usd": 1265240.97564
         },
         "Gate": {
-          "perp_volume_usd": 1214754.0,
-          "open_interest_usd": 680312.6
+          "perp_volume_usd": 1015666.0,
+          "open_interest_usd": 757438.3770000001
         },
         "MEXC": {
-          "perp_volume_usd": 1287262.30456,
-          "open_interest_usd": 471008.31057000003
-        }
-      }
-    },
-    {
-      "symbol": "SOON",
-      "name": "SOON",
-      "rank": 119,
-      "market_cap_usd": 149058692.9176805,
-      "exchanges": {
-        "OKX": {
-          "perp_volume_usd": 802054.9355,
-          "open_interest_usd": 2292586.7748000002
-        },
-        "Bitget": {
-          "perp_volume_usd": 152608.6489,
-          "open_interest_usd": 7393144.109999999
-        },
-        "Gate": {
-          "perp_volume_usd": 24620.0,
-          "open_interest_usd": 3000874.272
+          "perp_volume_usd": 585522.86265,
+          "open_interest_usd": 396886.10653999995
         }
       }
     },
     {
       "symbol": "LDO",
       "name": "Lido DAO",
-      "rank": 120,
-      "market_cap_usd": 148022141.29586974,
+      "rank": 117,
+      "market_cap_usd": 154316961.75362962,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 315978.920477,
-          "open_interest_usd": 3897962.431584
+          "perp_volume_usd": 307231.0323399999,
+          "open_interest_usd": 4055071.7211
         },
         "OKX": {
-          "perp_volume_usd": 1587579.2373,
-          "open_interest_usd": 1368170.0298
+          "perp_volume_usd": 1547785.3852,
+          "open_interest_usd": 1454142.7319999998
         },
         "Bitget": {
-          "perp_volume_usd": 398936.46672,
-          "open_interest_usd": 1426329.1090199999
+          "perp_volume_usd": 779506.95877,
+          "open_interest_usd": 1475519.77872
         },
         "Gate": {
-          "perp_volume_usd": 125465.0,
-          "open_interest_usd": 1751543.088
+          "perp_volume_usd": 81593.0,
+          "open_interest_usd": 1208352.9512
         },
         "MEXC": {
-          "perp_volume_usd": 853441.2668,
-          "open_interest_usd": 1195294.317
+          "perp_volume_usd": 1177089.8574,
+          "open_interest_usd": 1440839.862
+        }
+      }
+    },
+    {
+      "symbol": "DCR",
+      "name": "Decred",
+      "rank": 118,
+      "market_cap_usd": 152842726.7599432,
+      "exchanges": {}
+    },
+    {
+      "symbol": "ZBCN",
+      "name": "Zebec Network",
+      "rank": 119,
+      "market_cap_usd": 152854971.2845795,
+      "exchanges": {
+        "Gate": {
+          "perp_volume_usd": 36705.0,
+          "open_interest_usd": 58809.33439999999
         }
       }
     },
     {
       "symbol": "GRT",
       "name": "The Graph",
-      "rank": 121,
-      "market_cap_usd": 147880935.0525868,
+      "rank": 120,
+      "market_cap_usd": 152656856.57906473,
       "exchanges": {
         "OKX": {
-          "perp_volume_usd": 1011661.8213,
-          "open_interest_usd": 524785.4375
+          "perp_volume_usd": 601499.8,
+          "open_interest_usd": 503109.3375
         },
         "Bitget": {
-          "perp_volume_usd": 72131.278131,
-          "open_interest_usd": 1263176.018752
+          "perp_volume_usd": 140479.676585,
+          "open_interest_usd": 1291095.4116059998
         },
         "Gate": {
-          "perp_volume_usd": 19618.0,
-          "open_interest_usd": 74059.7328
+          "perp_volume_usd": 19585.0,
+          "open_interest_usd": 79072.326
         },
         "MEXC": {
-          "perp_volume_usd": 182544.06614,
-          "open_interest_usd": 413553.99204
+          "perp_volume_usd": 182669.23543,
+          "open_interest_usd": 399069.95982
         }
       }
     },
     {
-      "symbol": "FF",
-      "name": "Falcon Finance",
-      "rank": 122,
-      "market_cap_usd": 138101957.27321836,
+      "symbol": "PENDLE",
+      "name": "Pendle",
+      "rank": 121,
+      "market_cap_usd": 151660489.32532296,
       "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 627100.46546,
+          "open_interest_usd": 3460227.0992
+        },
+        "OKX": {
+          "perp_volume_usd": 2906565.5536,
+          "open_interest_usd": 1911977.5672
+        },
         "Bitget": {
-          "perp_volume_usd": 859456.00074,
-          "open_interest_usd": 5335181.58502
+          "perp_volume_usd": 1543829.562,
+          "open_interest_usd": 1654439.0333999998
         },
         "Gate": {
-          "perp_volume_usd": 651792.0,
-          "open_interest_usd": 7640010.8204
+          "perp_volume_usd": 93226.0,
+          "open_interest_usd": 390765.44
         },
         "MEXC": {
-          "perp_volume_usd": 376033.05131,
-          "open_interest_usd": 197912.39545
+          "perp_volume_usd": 768490.312,
+          "open_interest_usd": 7178571.6366
         }
       }
-    },
-    {
-      "symbol": "GOMINING",
-      "name": "GoМining",
-      "rank": 123,
-      "market_cap_usd": 136176042.510512,
-      "exchanges": {}
-    },
-    {
-      "symbol": "VSN",
-      "name": "Vision",
-      "rank": 124,
-      "market_cap_usd": 136045513.66793397,
-      "exchanges": {}
     },
     {
       "symbol": "IMX",
       "name": "Immutable",
-      "rank": 125,
-      "market_cap_usd": 134165005.95209154,
+      "rank": 122,
+      "market_cap_usd": 150311611.77056727,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 84846.880968,
-          "open_interest_usd": 387825.02294399997
+          "perp_volume_usd": 1092007.4268850002,
+          "open_interest_usd": 647734.719264
         },
         "OKX": {
-          "perp_volume_usd": 688614.74292,
-          "open_interest_usd": 791269.67322
+          "perp_volume_usd": 8567095.34868,
+          "open_interest_usd": 1346418.9019600002
         },
         "Bitget": {
-          "perp_volume_usd": 74683.04781,
-          "open_interest_usd": 550269.99
+          "perp_volume_usd": 1564477.12885,
+          "open_interest_usd": 795660.14892
         },
         "Gate": {
-          "perp_volume_usd": 26864.0,
-          "open_interest_usd": 111887.59919999998
+          "perp_volume_usd": 664482.0,
+          "open_interest_usd": 171946.8432
         },
         "MEXC": {
-          "perp_volume_usd": 189154.4981,
-          "open_interest_usd": 323753.6925
+          "perp_volume_usd": 1134554.0903,
+          "open_interest_usd": 397380.9938
+        }
+      }
+    },
+    {
+      "symbol": "SOON",
+      "name": "SOON",
+      "rank": 123,
+      "market_cap_usd": 147341837.88038898,
+      "exchanges": {
+        "OKX": {
+          "perp_volume_usd": 923240.709,
+          "open_interest_usd": 2284959.4566000006
+        },
+        "Bitget": {
+          "perp_volume_usd": 269529.3153,
+          "open_interest_usd": 7316539.1618
+        },
+        "Gate": {
+          "perp_volume_usd": 123363.0,
+          "open_interest_usd": 2970821.646
         }
       }
     },
     {
       "symbol": "OP",
       "name": "Optimism",
-      "rank": 126,
-      "market_cap_usd": 134558648.03195646,
+      "rank": 124,
+      "market_cap_usd": 144879274.10594508,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 715155.6903300001,
-          "open_interest_usd": 1204809.304692
+          "perp_volume_usd": 992084.5210949997,
+          "open_interest_usd": 1345821.1725119995
         },
         "OKX": {
-          "perp_volume_usd": 6026476.98324,
-          "open_interest_usd": 2727769.5429599998
+          "perp_volume_usd": 9532657.37788,
+          "open_interest_usd": 3040164.40833
         },
         "Bitget": {
-          "perp_volume_usd": 1036686.23465,
-          "open_interest_usd": 2596168.563080002
+          "perp_volume_usd": 1702150.20152,
+          "open_interest_usd": 2729464.680360002
         },
         "Gate": {
-          "perp_volume_usd": 8049146.0,
-          "open_interest_usd": 5079211.2882
+          "perp_volume_usd": 12964413.0,
+          "open_interest_usd": 5045331.263280001
         },
         "MEXC": {
-          "perp_volume_usd": 1425211.21076,
-          "open_interest_usd": 1674168.6250800001
+          "perp_volume_usd": 1486106.26612,
+          "open_interest_usd": 1506662.9935
+        }
+      }
+    },
+    {
+      "symbol": "RUNE",
+      "name": "THORChain",
+      "rank": 125,
+      "market_cap_usd": 138105875.94963148,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 228404.249974,
+          "open_interest_usd": 1807197.1212039997
+        },
+        "Bitget": {
+          "perp_volume_usd": 409781.11062,
+          "open_interest_usd": 1006432.3897599996
+        },
+        "Gate": {
+          "perp_volume_usd": 158909.0,
+          "open_interest_usd": 1075981.69
+        },
+        "MEXC": {
+          "perp_volume_usd": 224754.0371,
+          "open_interest_usd": 890511.7914
+        }
+      }
+    },
+    {
+      "symbol": "FF",
+      "name": "Falcon Finance",
+      "rank": 126,
+      "market_cap_usd": 137427097.09866354,
+      "exchanges": {
+        "Bitget": {
+          "perp_volume_usd": 998993.91134,
+          "open_interest_usd": 5253722.36016
+        },
+        "Gate": {
+          "perp_volume_usd": 577818.0,
+          "open_interest_usd": 7711530.6656
+        },
+        "MEXC": {
+          "perp_volume_usd": 333221.32905,
+          "open_interest_usd": 228591.11716
+        }
+      }
+    },
+    {
+      "symbol": "VSN",
+      "name": "Vision",
+      "rank": 127,
+      "market_cap_usd": 137278958.85699022,
+      "exchanges": {}
+    },
+    {
+      "symbol": "FLOKI",
+      "name": "FLOKI",
+      "rank": 128,
+      "market_cap_usd": 133155799.47720551,
+      "exchanges": {
+        "OKX": {
+          "perp_volume_usd": 1043573.585,
+          "open_interest_usd": 445340.04
+        },
+        "Bitget": {
+          "perp_volume_usd": 604413.97781767,
+          "open_interest_usd": 975757.4350766799
+        },
+        "Gate": {
+          "perp_volume_usd": 1494207.0,
+          "open_interest_usd": 333227.69920000003
+        },
+        "MEXC": {
+          "perp_volume_usd": 564289.13,
+          "open_interest_usd": 1268895.915
         }
       }
     },
     {
       "symbol": "MX",
       "name": "MX Token",
-      "rank": 127,
-      "market_cap_usd": 133460986.83465113,
+      "rank": 129,
+      "market_cap_usd": 131420471.69532774,
       "exchanges": {
         "MEXC": {
           "perp_volume_usd": 0.0,
@@ -2827,174 +2880,133 @@
       }
     },
     {
-      "symbol": "RUNE",
-      "name": "THORChain",
-      "rank": 128,
-      "market_cap_usd": 133281610.5447869,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 264579.225952,
-          "open_interest_usd": 1689038.4764180002
-        },
-        "Bitget": {
-          "perp_volume_usd": 377695.23877,
-          "open_interest_usd": 929068.1716399996
-        },
-        "Gate": {
-          "perp_volume_usd": 182926.0,
-          "open_interest_usd": 1039194.7931400001
-        },
-        "MEXC": {
-          "perp_volume_usd": 403051.3976,
-          "open_interest_usd": 1073240.4340000001
-        }
-      }
-    },
-    {
-      "symbol": "ZBCN",
-      "name": "Zebec Network",
-      "rank": 129,
-      "market_cap_usd": 127152479.20656449,
-      "exchanges": {
-        "Gate": {
-          "perp_volume_usd": 5008.0,
-          "open_interest_usd": 46873.9338
-        }
-      }
-    },
-    {
-      "symbol": "FLOKI",
-      "name": "FLOKI",
-      "rank": 130,
-      "market_cap_usd": 127058051.66376343,
-      "exchanges": {
-        "OKX": {
-          "perp_volume_usd": 706473.086,
-          "open_interest_usd": 491749.06
-        },
-        "Bitget": {
-          "perp_volume_usd": 99757.43647854,
-          "open_interest_usd": 1008992.6434294201
-        },
-        "Gate": {
-          "perp_volume_usd": 628354.0,
-          "open_interest_usd": 232425.6066
-        },
-        "MEXC": {
-          "perp_volume_usd": 552516.067,
-          "open_interest_usd": 965646.836
-        }
-      }
-    },
-    {
       "symbol": "JASMY",
       "name": "JasmyCoin",
-      "rank": 131,
-      "market_cap_usd": 125512125.76181498,
+      "rank": 130,
+      "market_cap_usd": 130528793.83464894,
       "exchanges": {
         "Bitget": {
-          "perp_volume_usd": 112265.22872,
-          "open_interest_usd": 703951.053528
+          "perp_volume_usd": 295220.903545,
+          "open_interest_usd": 708687.351711
         },
         "Gate": {
-          "perp_volume_usd": 40150.0,
-          "open_interest_usd": 85825.42930799999
+          "perp_volume_usd": 164265.0,
+          "open_interest_usd": 121020.84711599999
         },
         "MEXC": {
-          "perp_volume_usd": 366952.44904,
-          "open_interest_usd": 1026889.234
+          "perp_volume_usd": 396057.90472,
+          "open_interest_usd": 1317771.84
         }
       }
+    },
+    {
+      "symbol": "GOMINING",
+      "name": "GoМining",
+      "rank": 131,
+      "market_cap_usd": 129342448.34303102,
+      "exchanges": {}
     },
     {
       "symbol": "FIGHT",
       "name": "FIGHT",
       "rank": 132,
-      "market_cap_usd": 121541202.08358595,
+      "market_cap_usd": 126546492.27553365,
       "exchanges": {
         "Bitget": {
-          "perp_volume_usd": 8409913.379341,
-          "open_interest_usd": 12105842.411356999
+          "perp_volume_usd": 8687449.450545,
+          "open_interest_usd": 12497388.424852
         },
         "Gate": {
-          "perp_volume_usd": 7509770.0,
-          "open_interest_usd": 3698864.1788
+          "perp_volume_usd": 4645822.0,
+          "open_interest_usd": 3959835.0984
         },
         "MEXC": {
-          "perp_volume_usd": 5727392.21799,
-          "open_interest_usd": 15067478.671
-        }
-      }
-    },
-    {
-      "symbol": "PREDICT",
-      "name": "Predict.fun",
-      "rank": 133,
-      "market_cap_usd": 116708647.69989388,
-      "exchanges": {
-        "Gate": {
-          "perp_volume_usd": 1474907.0,
-          "open_interest_usd": 362771.17339999997
-        },
-        "MEXC": {
-          "perp_volume_usd": 598726.9387,
-          "open_interest_usd": 251995.2057
+          "perp_volume_usd": 4702227.50352,
+          "open_interest_usd": 12082558.98108
         }
       }
     },
     {
       "symbol": "XPL",
       "name": "Plasma",
-      "rank": 134,
-      "market_cap_usd": 119283979.31529452,
+      "rank": 133,
+      "market_cap_usd": 121195886.26680568,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 4259447.195664002,
-          "open_interest_usd": 8905216.593504
+          "perp_volume_usd": 3093899.5397760025,
+          "open_interest_usd": 8574076.03459
         },
         "OKX": {
-          "perp_volume_usd": 15653678.3796,
-          "open_interest_usd": 3492550.5347999996
+          "perp_volume_usd": 11159344.3266,
+          "open_interest_usd": 3636786.7377
         },
         "Bitget": {
-          "perp_volume_usd": 953201.65906,
-          "open_interest_usd": 2248234.3881
+          "perp_volume_usd": 1160676.42585,
+          "open_interest_usd": 2296392.36211
         },
         "Gate": {
-          "perp_volume_usd": 986783.0,
-          "open_interest_usd": 8358842.4304
+          "perp_volume_usd": 650023.0,
+          "open_interest_usd": 9003895.4432
         },
         "MEXC": {
-          "perp_volume_usd": 3314343.76662,
-          "open_interest_usd": 1454488.1583399998
+          "perp_volume_usd": 2557743.64006,
+          "open_interest_usd": 1178270.00172
         }
       }
     },
     {
       "symbol": "AR",
       "name": "Arweave",
-      "rank": 135,
-      "market_cap_usd": 118182407.96046889,
+      "rank": 134,
+      "market_cap_usd": 120819095.27205695,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 144459.051854,
-          "open_interest_usd": 282035.07112000004
+          "perp_volume_usd": 166324.689001,
+          "open_interest_usd": 278681.97406800004
         },
         "OKX": {
-          "perp_volume_usd": 558831.2396999999,
-          "open_interest_usd": 509818.96319999994
+          "perp_volume_usd": 790410.3012000001,
+          "open_interest_usd": 562451.0724000001
         },
         "Bitget": {
-          "perp_volume_usd": 220486.7176,
-          "open_interest_usd": 1503890.7908999997
+          "perp_volume_usd": 443854.5693,
+          "open_interest_usd": 1464598.9095
         },
         "Gate": {
-          "perp_volume_usd": 56688.0,
-          "open_interest_usd": 404606.11280000006
+          "perp_volume_usd": 49068.0,
+          "open_interest_usd": 407397.7158
         },
         "MEXC": {
-          "perp_volume_usd": 391139.6683,
-          "open_interest_usd": 1515940.3028000002
+          "perp_volume_usd": 475140.1456,
+          "open_interest_usd": 1572024.51
+        }
+      }
+    },
+    {
+      "symbol": "ENS",
+      "name": "Ethereum Name Service",
+      "rank": 135,
+      "market_cap_usd": 120760414.46093154,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 168005.790138,
+          "open_interest_usd": 423447.48210599995
+        },
+        "OKX": {
+          "perp_volume_usd": 857492.1339,
+          "open_interest_usd": 933036.7915
+        },
+        "Bitget": {
+          "perp_volume_usd": 714069.6582,
+          "open_interest_usd": 1256470.6608000002
+        },
+        "Gate": {
+          "perp_volume_usd": 41533.0,
+          "open_interest_usd": 65968.4976
+        },
+        "MEXC": {
+          "perp_volume_usd": 233656.3199,
+          "open_interest_usd": 349869.1
         }
       }
     },
@@ -3002,41 +3014,62 @@
       "symbol": "TEL",
       "name": "Telcoin",
       "rank": 136,
-      "market_cap_usd": 115045035.42422302,
+      "market_cap_usd": 120377291.07871811,
       "exchanges": {}
     },
     {
-      "symbol": "TRAC",
-      "name": "OriginTrail",
+      "symbol": "IOTA",
+      "name": "IOTA",
       "rank": 137,
-      "market_cap_usd": 112795769.29373212,
-      "exchanges": {}
-    },
-    {
-      "symbol": "ENS",
-      "name": "Ethereum Name Service",
-      "rank": 138,
-      "market_cap_usd": 114390303.1603419,
+      "market_cap_usd": 119299133.38743222,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 162856.864429,
-          "open_interest_usd": 407784.48308399995
+          "perp_volume_usd": 164985.677668,
+          "open_interest_usd": 266294.17148799996
         },
         "OKX": {
-          "perp_volume_usd": 1016487.9,
-          "open_interest_usd": 878675.8500000001
+          "perp_volume_usd": 496038.627,
+          "open_interest_usd": 379691.883
         },
         "Bitget": {
-          "perp_volume_usd": 528452.9472,
-          "open_interest_usd": 1264650.9972
+          "perp_volume_usd": 143945.524582,
+          "open_interest_usd": 942214.58319
         },
         "Gate": {
-          "perp_volume_usd": 88519.0,
-          "open_interest_usd": 74127.2084
+          "perp_volume_usd": 176034.0,
+          "open_interest_usd": 194783.18819999998
         },
         "MEXC": {
-          "perp_volume_usd": 211665.7369,
-          "open_interest_usd": 355568.5105
+          "perp_volume_usd": 135937.06302,
+          "open_interest_usd": 120078.756
+        }
+      }
+    },
+    {
+      "symbol": "S",
+      "name": "Sonic",
+      "rank": 138,
+      "market_cap_usd": 114133805.52659626,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 831443.0435570001,
+          "open_interest_usd": 446585.207742
+        },
+        "OKX": {
+          "perp_volume_usd": 6750933.4282,
+          "open_interest_usd": 923627.3804
+        },
+        "Bitget": {
+          "perp_volume_usd": 198065.50347,
+          "open_interest_usd": 576787.14792
+        },
+        "Gate": {
+          "perp_volume_usd": 233550.0,
+          "open_interest_usd": 180187.7979
+        },
+        "MEXC": {
+          "perp_volume_usd": 2293571.17487,
+          "open_interest_usd": 1835848.9840600002
         }
       }
     },
@@ -3044,275 +3077,246 @@
       "symbol": "ICNT",
       "name": "Impossible Cloud Network",
       "rank": 139,
-      "market_cap_usd": 110752836.67290743,
+      "market_cap_usd": 113953608.51765773,
       "exchanges": {
         "Bitget": {
-          "perp_volume_usd": 16416744.0059,
-          "open_interest_usd": 2748788.4532000003
+          "perp_volume_usd": 10908558.493,
+          "open_interest_usd": 2899774.8966
         },
         "Gate": {
-          "perp_volume_usd": 2163993.0,
-          "open_interest_usd": 495584.62799999997
+          "perp_volume_usd": 1718330.0,
+          "open_interest_usd": 713879.616
         },
         "MEXC": {
-          "perp_volume_usd": 4598704.4069,
-          "open_interest_usd": 1766520.5796
-        }
-      }
-    },
-    {
-      "symbol": "IOTA",
-      "name": "IOTA",
-      "rank": 140,
-      "market_cap_usd": 111776248.46397083,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 75157.053123,
-          "open_interest_usd": 242677.873468
-        },
-        "OKX": {
-          "perp_volume_usd": 386636.006,
-          "open_interest_usd": 353857.10000000003
-        },
-        "Bitget": {
-          "perp_volume_usd": 57394.448624,
-          "open_interest_usd": 874381.1044600002
-        },
-        "Gate": {
-          "perp_volume_usd": 119956.0,
-          "open_interest_usd": 200831.82714
-        },
-        "MEXC": {
-          "perp_volume_usd": 122254.27541,
-          "open_interest_usd": 119138.90184
-        }
-      }
-    },
-    {
-      "symbol": "KMNO",
-      "name": "Kamino",
-      "rank": 141,
-      "market_cap_usd": 109920678.76234923,
-      "exchanges": {
-        "OKX": {
-          "perp_volume_usd": 635613.579,
-          "open_interest_usd": 303564.702
-        },
-        "Bitget": {
-          "perp_volume_usd": 28413.7591,
-          "open_interest_usd": 309938.6949
-        },
-        "Gate": {
-          "perp_volume_usd": 3941.0,
-          "open_interest_usd": 31713.570600000003
-        },
-        "MEXC": {
-          "perp_volume_usd": 106425.299,
-          "open_interest_usd": 184800.32200000001
+          "perp_volume_usd": 2631454.9428,
+          "open_interest_usd": 1799759.367
         }
       }
     },
     {
       "symbol": "THETA",
       "name": "Theta Network",
-      "rank": 142,
-      "market_cap_usd": 109265478.25012507,
+      "rank": 140,
+      "market_cap_usd": 113327712.57611753,
       "exchanges": {
         "OKX": {
-          "perp_volume_usd": 189907.975,
-          "open_interest_usd": 221914.408
+          "perp_volume_usd": 273131.224,
+          "open_interest_usd": 239202.46720000004
         },
         "Bitget": {
-          "perp_volume_usd": 124685.5234,
-          "open_interest_usd": 638423.0580000001
+          "perp_volume_usd": 220464.7987,
+          "open_interest_usd": 630226.1121
         },
         "Gate": {
-          "perp_volume_usd": 36590.0,
-          "open_interest_usd": 53288.071200000006
+          "perp_volume_usd": 32605.0,
+          "open_interest_usd": 60495.6648
         },
         "MEXC": {
-          "perp_volume_usd": 175568.7999,
-          "open_interest_usd": 217215.72600000002
+          "perp_volume_usd": 157605.6551,
+          "open_interest_usd": 264572.0588
         }
       }
     },
     {
-      "symbol": "COMP",
-      "name": "Compound",
-      "rank": 143,
-      "market_cap_usd": 106473041.64364675,
+      "symbol": "PREDICT",
+      "name": "Predict.fun",
+      "rank": 141,
+      "market_cap_usd": 111392186.93323953,
       "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 224871.93347,
-          "open_interest_usd": 1100769.42592
-        },
-        "OKX": {
-          "perp_volume_usd": 480333.558,
-          "open_interest_usd": 730881.5950000001
-        },
-        "Bitget": {
-          "perp_volume_usd": 219449.7488,
-          "open_interest_usd": 1209012.3414
-        },
         "Gate": {
-          "perp_volume_usd": 24027.0,
-          "open_interest_usd": 313195.6352
+          "perp_volume_usd": 589365.0,
+          "open_interest_usd": 280075.18200000003
         },
         "MEXC": {
-          "perp_volume_usd": 173959.3859,
-          "open_interest_usd": 358732.8423
+          "perp_volume_usd": 502552.1828,
+          "open_interest_usd": 199271.9162
+        }
+      }
+    },
+    {
+      "symbol": "KMNO",
+      "name": "Kamino",
+      "rank": 142,
+      "market_cap_usd": 111245375.09925848,
+      "exchanges": {
+        "OKX": {
+          "perp_volume_usd": 514580.52800000005,
+          "open_interest_usd": 268624.016
+        },
+        "Bitget": {
+          "perp_volume_usd": 68212.3151,
+          "open_interest_usd": 321142.06614
+        },
+        "Gate": {
+          "perp_volume_usd": 5093.0,
+          "open_interest_usd": 31118.549600000002
+        },
+        "MEXC": {
+          "perp_volume_usd": 146605.932,
+          "open_interest_usd": 180064.472
+        }
+      }
+    },
+    {
+      "symbol": "TRAC",
+      "name": "OriginTrail",
+      "rank": 143,
+      "market_cap_usd": 109516934.60806723,
+      "exchanges": {}
+    },
+    {
+      "symbol": "COMP",
+      "name": "Compound",
+      "rank": 144,
+      "market_cap_usd": 107099384.52656527,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 328909.7940600002,
+          "open_interest_usd": 1072228.62586
+        },
+        "OKX": {
+          "perp_volume_usd": 640723.104,
+          "open_interest_usd": 700279.056
+        },
+        "Bitget": {
+          "perp_volume_usd": 329370.5136,
+          "open_interest_usd": 1183871.0580000004
+        },
+        "Gate": {
+          "perp_volume_usd": 58406.0,
+          "open_interest_usd": 323285.52
+        },
+        "MEXC": {
+          "perp_volume_usd": 257346.6132,
+          "open_interest_usd": 275595.8968
         }
       }
     },
     {
       "symbol": "AKT",
       "name": "Akash Network",
-      "rank": 144,
-      "market_cap_usd": 102495555.21214841,
+      "rank": 145,
+      "market_cap_usd": 105034334.5359582,
       "exchanges": {
         "Bitget": {
-          "perp_volume_usd": 71990.6243,
-          "open_interest_usd": 680644.2604799999
+          "perp_volume_usd": 49816.50317,
+          "open_interest_usd": 673757.2925999999
         },
         "Gate": {
-          "perp_volume_usd": 45408.0,
-          "open_interest_usd": 222326.771
+          "perp_volume_usd": 21587.0,
+          "open_interest_usd": 220166.4096
         },
         "MEXC": {
-          "perp_volume_usd": 181077.1937,
-          "open_interest_usd": 10130457.0101
+          "perp_volume_usd": 186512.9893,
+          "open_interest_usd": 10517280.0488
         }
       }
     },
     {
       "symbol": "WIF",
       "name": "dogwifhat",
-      "rank": 145,
-      "market_cap_usd": 102421366.11686647,
-      "exchanges": {
-        "Hyperliquid": {
-          "perp_volume_usd": 1103076.4889499992,
-          "open_interest_usd": 1482084.018662
-        },
-        "OKX": {
-          "perp_volume_usd": 3940896.0459000003,
-          "open_interest_usd": 2800655.3355
-        },
-        "Bitget": {
-          "perp_volume_usd": 1604607.62089,
-          "open_interest_usd": 2475835.9150800006
-        },
-        "Gate": {
-          "perp_volume_usd": 1843349.0,
-          "open_interest_usd": 842153.325
-        },
-        "MEXC": {
-          "perp_volume_usd": 1608578.077,
-          "open_interest_usd": 4489789.458
-        }
-      }
-    },
-    {
-      "symbol": "XCN",
-      "name": "Onyxcoin",
       "rank": 146,
-      "market_cap_usd": 102319518.92711292,
-      "exchanges": {
-        "Gate": {
-          "perp_volume_usd": 16218.0,
-          "open_interest_usd": 382996.74244
-        }
-      }
-    },
-    {
-      "symbol": "S",
-      "name": "Sonic",
-      "rank": 147,
-      "market_cap_usd": 100672806.82365009,
+      "market_cap_usd": 104593688.17936568,
       "exchanges": {
         "Hyperliquid": {
-          "perp_volume_usd": 142853.8003059999,
-          "open_interest_usd": 346881.144302
+          "perp_volume_usd": 1796161.5381980003,
+          "open_interest_usd": 1488608.1171
         },
         "OKX": {
-          "perp_volume_usd": 1250433.1464,
-          "open_interest_usd": 636784.068
+          "perp_volume_usd": 9440452.423999999,
+          "open_interest_usd": 2972142.6799999997
         },
         "Bitget": {
-          "perp_volume_usd": 192221.05223,
-          "open_interest_usd": 537269.25292
+          "perp_volume_usd": 4160909.51443,
+          "open_interest_usd": 2634657.3206400005
         },
         "Gate": {
-          "perp_volume_usd": 25203.0,
-          "open_interest_usd": 140126.74338
+          "perp_volume_usd": 3963484.0,
+          "open_interest_usd": 986356.9916000001
         },
         "MEXC": {
-          "perp_volume_usd": 366763.02361,
-          "open_interest_usd": 1424995.53938
+          "perp_volume_usd": 1820166.374,
+          "open_interest_usd": 3992144.786
         }
       }
     },
     {
       "symbol": "TWT",
       "name": "Trust Wallet Token",
-      "rank": 148,
-      "market_cap_usd": 97246365.51566155,
+      "rank": 147,
+      "market_cap_usd": 104078257.5001365,
       "exchanges": {
         "Gate": {
-          "perp_volume_usd": 60695.0,
-          "open_interest_usd": 73020.1992
+          "perp_volume_usd": 31323.0,
+          "open_interest_usd": 83848.98599999999
         },
         "MEXC": {
-          "perp_volume_usd": 137481.7311,
-          "open_interest_usd": 4656193.5126
+          "perp_volume_usd": 180002.9448,
+          "open_interest_usd": 4710902.6734
+        }
+      }
+    },
+    {
+      "symbol": "XCN",
+      "name": "Onyxcoin",
+      "rank": 148,
+      "market_cap_usd": 103169517.62756768,
+      "exchanges": {
+        "Gate": {
+          "perp_volume_usd": 81741.0,
+          "open_interest_usd": 342882.09308
+        }
+      }
+    },
+    {
+      "symbol": "PONS",
+      "name": "Pons",
+      "rank": 149,
+      "market_cap_usd": 98175744.81188433,
+      "exchanges": {
+        "Hyperliquid": {
+          "perp_volume_usd": 3560785.3221400003,
+          "open_interest_usd": 7743799.778
+        },
+        "OKX": {
+          "perp_volume_usd": 20671567.0434,
+          "open_interest_usd": 4786336.737
+        },
+        "Bitget": {
+          "perp_volume_usd": 3482543.13218,
+          "open_interest_usd": 1486930.49536
+        },
+        "Gate": {
+          "perp_volume_usd": 2239081.0,
+          "open_interest_usd": 28176321.348
+        },
+        "MEXC": {
+          "perp_volume_usd": 4320625.8,
+          "open_interest_usd": 1937425.21
         }
       }
     },
     {
       "symbol": "MANA",
       "name": "Decentraland",
-      "rank": 149,
-      "market_cap_usd": 92915105.20755535,
-      "exchanges": {
-        "OKX": {
-          "perp_volume_usd": 496894.06799999997,
-          "open_interest_usd": 379592.2416
-        },
-        "Bitget": {
-          "perp_volume_usd": 109778.502423,
-          "open_interest_usd": 793264.23723
-        },
-        "Gate": {
-          "perp_volume_usd": 31619.0,
-          "open_interest_usd": 101911.20374400001
-        },
-        "MEXC": {
-          "perp_volume_usd": 139380.76747,
-          "open_interest_usd": 194296.79808
-        }
-      }
-    },
-    {
-      "symbol": "A",
-      "name": "Vaulta",
       "rank": 150,
-      "market_cap_usd": 90482151.7230299,
+      "market_cap_usd": 95472366.17903018,
       "exchanges": {
         "OKX": {
-          "perp_volume_usd": 266278.5614,
-          "open_interest_usd": 506380.41750000004
+          "perp_volume_usd": 844226.6163999999,
+          "open_interest_usd": 384676.4568
         },
         "Bitget": {
-          "perp_volume_usd": 225187.42459,
-          "open_interest_usd": 407981.87476
+          "perp_volume_usd": 83841.825,
+          "open_interest_usd": 815831.579745
         },
         "Gate": {
-          "perp_volume_usd": 35922.0,
-          "open_interest_usd": 69900.65796
+          "perp_volume_usd": 9461.0,
+          "open_interest_usd": 104504.456588
         },
         "MEXC": {
-          "perp_volume_usd": 147681.8018,
-          "open_interest_usd": 1106331.52035
+          "perp_volume_usd": 114066.86459,
+          "open_interest_usd": 160119.01892
         }
       }
     }
